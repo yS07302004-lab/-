@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2026-11-28-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-11-28",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "限界まで追い込まないレジスタンストレーニングの効果",
+      "titleEn": "Effects of resistance training performed to repetition non-failure on exercise performance in healthy adults: a systematic review and meta-analysis",
+      "journal": "BMC Sports Science, Medicine and Rehabilitation",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1186/s13102-026-01861-z",
+      "summary": "SR&MA（RCT 20件、n=556、GRADE中等度）。限界の手前で止めても、限界まで追い込んでも、筋肥大・等尺性筋力・筋持久力・パワーは同程度だった。動的筋力（1RMなど）だけは、手前で止めた方がわずかに上だった（SMD 0.24）。",
+      "clinical": "「あと1〜3回できる」ところで止めれば十分。フォームが崩れにくく、疲労も残りにくい。",
+      "limitations": "各試験の人数が少なく、プログラムの中身もまちまち。筋肥大は有意差なしだが、数値はわずかに追い込み側に寄っていた（−0.15）。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Refalo ら（Sports Med 2023、SR&MA 15件）",
+            "url": "https://doi.org/10.1007/s40279-022-01784-y",
+            "point": "筋肥大で限界まで追い込む方がごくわずかに有利だった（ES 0.19, p=0.045）。ただし著者自身が、解析の前提次第で有意でなくなると注意している。"
+          }
+        ],
+        "interpretation": "エビデンスの強さは同程度。「筋力目的なら手前で止める、筋肥大目的なら限界にかなり近づける」と解釈するのが妥当。"
+      }
+    },
+    {
+      "id": "2026-11-28-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-11-28",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "レジスタンストレーニングの種類とリバウンドジャンプ指数（RSI）",
+      "titleEn": "Resistance Training and Drop Jump Derived Reactive Strength Index: A Systematic Review and Meta-Analysis of Training Modality Effects",
+      "journal": "Sports (Basel)",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083392/",
+      "summary": "SR&MA（30研究・48介入群、成人。対照群なしの前後比較）。トレーニング全体でRSIは向上した（g 0.42）。プライオメトリクス（g 0.59）と複合型（g 0.52）の改善が大きく、筋力トレーニングのみ（g 0.31）は有意ではなかった。ただし種類の間に統計的な差はない。",
+      "clinical": "切り返しや跳ね返る力を上げたいなら、筋トレだけでなくジャンプ系の種目も組み合わせる。",
+      "limitations": "対照群なしの比較で、測定の慣れの影響を除けていない。出版バイアスを補正すると効果は g 0.27 に縮んだ。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "対照群と比べたSR&MA（Sports Med 2023、61研究、n=2,576、GRADE中等度）",
+            "url": "https://doi.org/10.1007/s40279-023-01825-0",
+            "point": "プライオメトリクスはRSIを改善した（ES 0.54）。一方で、運動量をそろえた別の運動と比べると有意差はなかった（ES 0.29）。若年者は効果が小さめ（0.47）。"
+          }
+        ],
+        "interpretation": "エビデンスは2023年のレビューの方が強い。ジャンプ特有の効果か、運動量が増えた効果かは、まだ区別できていない。"
+      }
+    },
+    {
+      "id": "2026-11-28-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-11-28",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "月経周期に合わせた筋トレは効果を高めない：RCT",
+      "titleEn": "Menstrual Cycle Phase Does Not Influence Training-Induced Muscle Hypertrophy or Strength: A Randomized Controlled Trial",
+      "journal": "Medicine & Science in Sports & Exercise",
+      "year": "2026",
+      "design": "RCT",
+      "url": "https://doi.org/10.1249/MSS.0000000000004031",
+      "summary": "RCT（左右の脚に条件を割り付けた同一被験者内デザイン、若年女性24名、3周期分、総量はそろえた）。卵胞期に量を増やす、黄体期に量を増やす、ずっと一定の量、の3条件で、筋量・筋力の伸びに差はなかった。伸びを決めていたのはトレーニングの総量だった。",
+      "clinical": "「周期に合わせないと損」とは伝えなくてよい。体調に合わせた調整は、本人の好みとして尊重する。",
+      "limitations": "人数が少なく、トレーニング経験の浅い人の大腿四頭筋だけを調べた。小さな差は検出できない可能性があり、ピルを使っている人には当てはまらない。",
+      "whyChallenge": "SNSで広まっている「周期同期トレーニング」を、総量をそろえて検証した研究。「その差は量の違いで説明できないか？」と疑う習慣がつく。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Kissow ら（Sports Med 2022、Current Opinion）",
+            "url": "https://doi.org/10.1007/s40279-022-01679-y",
+            "point": "小規模RCTを根拠に「卵胞期を中心にしたトレーニングの方が有利かもしれない」と論じている。"
+          }
+        ],
+        "interpretation": "これは意見論文で、ホルモンで周期を確認し総量をそろえた今回のRCTの方が強い。"
+      }
+    },
+    {
       "id": "2026-11-20-1",
       "no": 1,
       "challenge": false,
