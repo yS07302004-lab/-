@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2026-11-29-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-11-29",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "保存療法に含まれる「文脈効果（プラセボ効果）」の大きさ",
+      "titleEn": "The importance of context (placebo effects) in conservative interventions for musculoskeletal pain: A systematic review and meta-analysis of randomized controlled trials",
+      "journal": "Eur J Pain",
+      "year": "2024",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1002/ejp.2222",
+      "summary": "SR&MA（64 RCT, n=4,314）／GRADE 非常に低い。偽の保存療法と無治療を比べると、痛みは100点満点で約5点（MD −5.32）、機能はSMD −0.22改善。小さいが、MCIDの約3割に当たる。",
+      "clinical": "説明・期待・触れ方などの文脈は上乗せ効果として使える。施術の効果を見積もるときは、約5点分は文脈で動くと考えておく。",
+      "limitations": "研究間のばらつきが大きく、メタ回帰でも理由を説明できていない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "同誌のコメントへの著者の回答（Response）",
+            "url": "https://doi.org/10.1002/ejp.2252",
+            "point": "同誌にコメントと著者の回答があるが、批判の中身は不明。"
+          },
+          {
+            "title": "Rossettini らの意見論文（2025）",
+            "url": "https://doi.org/10.3389/fpsyg.2025.1537242",
+            "point": "文脈因子は臨床では避けられないとしつつ、推定方法によっては過大に見積もると注意。"
+          }
+        ],
+        "interpretation": "量の推定は本SRの方が強い。「平均では小さいが、施術の一部として常に効いている」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-11-29-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-11-29",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "理学療法のロボット介入RCT、抄録の97%に「スピン」",
+      "titleEn": "Ninety-seven Percent of Trials Investigating Robotic Interventions in Physiotherapy Contained Abstract Spin: A Meta-Research Review",
+      "journal": "Cochrane Evid Synth Methods",
+      "year": "2026",
+      "design": "メタリサーチ",
+      "url": "https://doi.org/10.1002/cesm.70072",
+      "summary": "メタリサーチ（PEDro収載の160 RCT）。抄録の97%にスピンが1つ以上あった。多いのは「有害事象に触れない」（90%）と「主要アウトカムで有意差なしを前向きに解釈」（77%）。",
+      "clinical": "抄録の結論で判断せず、主要アウトカムに有意差があったかと、有害事象の記載を本文で確かめる。",
+      "limitations": "対象はロボット介入のみで、ほかの理学療法分野への当てはまりは不明。",
+      "opposing": {
+        "status": "なし",
+        "searched": "spin 評価の信頼性・批判・評価者間一致。補足：O'Leary 2023 はスピン判定法がまだ検証途上と認めている。正確な数字より「抄録は甘くなりがち」という傾向として受け取るのが妥当",
+        "items": [
+          {
+            "title": "O'Leary 2023",
+            "url": "https://doi.org/10.1186/s13104-023-06321-2",
+            "point": "スピン判定法がまだ検証途上と認めている。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-11-29-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-11-29",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "変形性関節症への運動療法の効果は「小さく一時的」",
+      "titleEn": "Effectiveness of exercise therapy for osteoarthritis: an overview of systematic reviews and randomised controlled trials",
+      "journal": "RMD Open",
+      "year": "2026",
+      "design": "アンブレラレビュー＋RCT統合",
+      "url": "https://doi.org/10.1136/rmdopen-2025-006275",
+      "summary": "アンブレラレビュー＋RCT統合（SR 5件 n=8,631、RCT 28件 n=4,360）。膝OAはプラセボ・無治療と比べて痛みの改善が小さく短期的（確実性 非常に低い）。大規模・長期の試験ほど効果が小さい。股OAはほぼ効果なし（中等度）。他の保存療法・注射・関節鏡とはほぼ同等。",
+      "clinical": "運動指導をやめるのではなく、痛みへの効果は控えめと伝えたうえで、健康面の利点や本人の希望も含めて一緒に決める。",
+      "limitations": "SRを著者が選んでいる、直接比較が少ない、併用治療を許した試験を含む。",
+      "whyChallenge": "第一選択の運動療法でさえ、比較の相手と盲検化しだいで効果の見え方が大きく変わる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Cochrane 2024（Lawford ら, 139試験）",
+            "url": "https://doi.org/10.1002/14651858.CD004376.pub4",
+            "point": "運動なしと比べ、痛み−13.1点（低）・機能−12.5点（中等度）で「おそらく改善」。ただしMCIDは明確に超えず、盲検化なしによる水増しも認めている。"
+          }
+        ],
+        "interpretation": "規模はCochrane、プラセボ比較の厳しさはRMD Openが上。「効果はあるが小さく、盲検化なしの試験で大きく見えている」が妥当。"
+      }
+    },
+    {
       "id": "2026-11-28-1",
       "no": 1,
       "challenge": false,
