@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2026-11-30-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-11-30",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "慢性頸部痛に対する個別化鍼治療の長期効果（RCT）",
+      "titleEn": "Long-Term Effects of Individualized Acupuncture for Chronic Neck Pain: A Randomized Controlled Trial",
+      "journal": "Annals of Internal Medicine",
+      "year": "2024",
+      "design": "シャム対照RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39222507/",
+      "summary": "4群の多施設RCT（高感受性経穴・低感受性経穴・シャム経穴・待機群）、n=716（解析683）、10回/4週、24週追跡、PEDro 6/10。4週時点のVAS（0〜100）の改善は高感受性群−12.2、シャム群−6.1（差−6.1）、待機群−2.2（差−9.9）。効果は24週まで続いたが、シャムとの差はMCIDに届かなかった。高感受性と低感受性の経穴の差はなし。",
+      "clinical": "反応点を選べば大きく効くとまでは言えない。運動療法などに上乗せする補助として、「小さいが持続する効果」と説明するのが妥当。",
+      "limitations": "待機群は盲検化なし。得気の感覚の違いで盲検が崩れた可能性。対象は中等度の痛みの中年者。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Fang 2024（SR&MA、18RCT）",
+            "url": "https://doi.org/10.1007/s11916-024-01267-x",
+            "point": "シャムと比べた疼痛は3か月で差なし（シャム比較は2〜3本のみ）、機能の改善はMCID未満。"
+          }
+        ],
+        "interpretation": "検出力では本RCTの方が強いが、両方とも「シャムとの差は小さい」点は一致している。"
+      }
+    },
+    {
+      "id": "2026-11-30-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-11-30",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "変形性膝関節症に対する高頻度の鍼とシャム鍼の比較（RCT）",
+      "titleEn": "Efficacy of Intensive Acupuncture Versus Sham Acupuncture in Knee Osteoarthritis: A Randomized Controlled Trial",
+      "journal": "Arthritis & Rheumatology",
+      "year": "2021",
+      "design": "シャム対照RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33174383/",
+      "summary": "3群の多施設シャム対照RCT（電気鍼・手技鍼・シャム、週3回×8週）、n=480（評価442）、患者・評価者・統計担当を盲検化。8週時点の反応率は電気鍼60.3%、シャム47.3%（差13.0%、有意）。手技鍼58.6%は8週時点で有意差なし（P=0.051）。効果は26週まで持続。",
+      "clinical": "週3回なら電気鍼に上乗せの効果がありそう。ただしシャムでも約半数が反応するので、文脈効果の大きさも踏まえて説明する。",
+      "limitations": "差は中くらい。中国の施設のみで、週3回×8週は日本の通院頻度と違う。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Hinman 2014（JAMA）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25268438/",
+            "point": "n=282。針の鍼・レーザー鍼とも12週・1年でシャムと差なし。"
+          }
+        ],
+        "interpretation": "違いは頻度と電気刺激の有無が大きそう。「頻度を高くして電気刺激を使えば小〜中の上乗せがありうる。普通の頻度ではシャムを超えるか不明確」と解釈するのが妥当。"
+      }
+    },
+    {
+      "id": "2026-11-30-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-11-30",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "変形性膝関節症への電気鍼：症状とMRI上の構造への効果（多施設RCT）",
+      "titleEn": "Electroacupuncture for knee osteoarthritis: a multicentre randomised controlled trial assessing symptomatic and structural efficacy",
+      "journal": "EClinicalMedicine",
+      "year": "2026",
+      "design": "シャム対照RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42232684/",
+      "summary": "多施設RCT（上海の6病院）、電気鍼とシャム鍼の比較、n=480、週3回×6週、30週追跡。6週時点のWOMAC総合スコアの改善は電気鍼−65.4、シャム−24.8（差40.6、95%CI 36.4〜44.8）。効果は30週まで持続。探索的なMRI評価では関節水腫・滑膜炎の指標が減り、軟骨厚がわずかに保たれた（効果量はごく小さい）。",
+      "clinical": "「軟骨が守られる」とはまだ言えない。説明できるのは症状改善の報告まで。",
+      "limitations": "原著は開けず、数値は二次情報（MIMSの記事・OrthoEvidence）から取った。シャムの方法・盲検化・WOMACの尺度範囲は不明。",
+      "whyChallenge": "同じ介入でも試験によって効果量が3倍違うとき、どこを見て判断するかの練習になる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "2件目の試験（高頻度の鍼 vs シャム、Arthritis Rheumatol 2021）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33174383/",
+            "point": "同じ週3回の電気鍼で、シャムとの差は反応率で13ポイント。"
+          },
+          {
+            "title": "Hinman 2014（JAMA）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25268438/",
+            "point": "シャムと差なし。"
+          }
+        ],
+        "interpretation": "差が大きすぎるので、盲検とシャムの方法を確かめるまでは既存の試験の方が信頼できる。直接の批判論文は見つからず（検索した範囲：Web検索、OrthoEvidence）。"
+      }
+    },
+    {
       "id": "2026-11-29-1",
       "no": 1,
       "challenge": false,
