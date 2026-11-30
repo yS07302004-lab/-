@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2026-12-01-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-01",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "成人の慢性腰痛に対する脊椎マニピュレーション療法（コクラン・レビュー2026年改訂版）",
+      "titleEn": "Spinal manipulative therapy for adults with chronic low back pain",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1002/14651858.CD008112.pub3",
+      "summary": "SR&MA（RCT 76件、11,866人。主な時点は1か月後。2011年版の改訂）。SMT（脊椎マニピュレーション療法：脊椎への手技。モビライゼーションを含む）は、シャム（偽の手技）と比べて痛みが0〜100点の尺度で約7点改善した（95%CI −12.5〜−1.5）。機能はSMD −0.41だった。他の保存療法と比べると、痛みは約5点の差で「ほぼ差なし」、機能はSMD −0.25と小さかった。エビデンスの確実性は低〜非常に低。",
+      "clinical": "慢性腰痛では、手技を運動など他の治療と同じくらいの選択肢の一つとして説明する。著者らが意味のある差としたのは10点で、シャムとの差（約7点）はそれに届いていない。",
+      "limitations": "シャム比較のRCTのうち、割り付けの隠蔽が適切だったのは24%だけ。I²（研究間のばらつきの大きさ）は94%と高い。有害事象を系統的に記録した研究は12件のみ。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "同じグループの前のSR（BMJ 2019、47 RCT・9,211人）",
+            "url": "https://doi.org/10.1136/bmj.l689",
+            "point": "シャムと比べた1か月後の痛みは「統計的に優れていない」とされていた（本文の数値とは一貫しない）。推奨療法との比較では痛みの差は小さく、MD −3.2で95%CIが0をまたいでいた。"
+          }
+        ],
+        "interpretation": "シャムとの差は研究が増えてようやく「小さいがある」側に寄った段階。「他の治療と同等程度で、小さな上乗せがあるかもしれない」と解釈するのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-01-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-01",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "頸部痛に対する胸椎マニピュレーションの効果：アンブレラレビュー",
+      "titleEn": "Effectiveness of Thoracic Spine Manipulation for the Management of Neck Pain: A Systematic Umbrella Review with Risk of Bias and Methodological and Reporting Quality",
+      "journal": "Healthcare",
+      "year": "2026",
+      "design": "アンブレラレビュー",
+      "url": "https://doi.org/10.3390/healthcare14020240",
+      "summary": "アンブレラレビュー（複数のSRをさらにまとめて質を評価したもの）。SR 7件、元の研究27件（RCT 23件）、1,394人。研究の重なりが大きいため、数値の合算はなし。TSM（胸椎マニピュレーション：胸椎へのスラスト手技）は、機械的頸部痛の短期改善に使える選択肢と言えそう。最も質の高いレビューでは、胸椎・頸椎モビライゼーションや標準的ケアより良かったが、頸椎マニピュレーションやプラセボには勝っていない。長期のデータはない。",
+      "clinical": "頸椎に直接スラストを入れにくい患者さんで、短期の痛みの軽減を狙って「胸椎から入る」選択肢。その後の運動につなげる前提で使う。",
+      "limitations": "AMSTAR 2（SRの質を評価する道具）で、7件中6件が「信頼性が極めて低い」。結論は弱い。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Cleland 2010（多施設RCT、n=140）",
+            "url": "https://doi.org/10.2522/ptj.20100123",
+            "point": "TSMが効く患者を見分けるCPR（臨床予測ルール）が支持されなかった。一方、TSMと運動の併用は運動だけより障害度の改善が大きく、その差は6か月後も続いた。収録レビューの一つ（Huisman）は「対照より有効とする根拠は不十分」としている。"
+          }
+        ],
+        "interpretation": "「短期に少し効く可能性はあるが、効く人を事前に選ぶ方法はない」と解釈するのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-01-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-01",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "急性腰痛への脊椎マニピュレーションと支援型セルフマネジメント（PACBACK試験）",
+      "titleEn": "Spinal Manipulation and Clinician-Supported Biopsychosocial Self-Management for Acute Back Pain: The PACBACK Randomized Clinical Trial",
+      "journal": "JAMA",
+      "year": "2026",
+      "design": "2×2要因RCT",
+      "url": "https://doi.org/10.1001/jama.2025.21990",
+      "summary": "2×2要因RCT（2種類の治療の有り無しを組み合わせて4群を比べるRCT）、n=1,000。対象は慢性化リスクが中〜高の急性〜亜急性腰痛。追跡は1年。SMTだけでは、NSAIDsなどのガイドラインに沿った医療ケアと比べて、障害度にも痛みにも有意な差がなかった（RMDQの差は−0.4、95%CI −1.2〜0.4）。差が出たのはSSM（臨床家が支える生物心理社会的セルフマネジメント）を含む群で、RMDQ −1.2と小さかった。痛み（NRS）はどの群でも差がなかった。",
+      "clinical": "急性腰痛でも、手技を入り口にしてセルフマネジメントの教育につなげる設計が大事。なお、SMT群は腰痛に関連する有害事象が少なかった（7%対15%）。",
+      "limitations": "患者も施術者も盲検化できない。COVID-19の影響で途中から割り付けの比率が変わった。差はどれも小さい。",
+      "whyChallenge": "1,000人規模のRCTで、手技そのものより「患者が自分で対処する力を支えること」が効いたという結果で、施術者の役割の考え方を揺さぶるため。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "JAMAへのLetter（Goldstein & Morehouse 2026）",
+            "url": "https://doi.org/10.1001/jama.2026.2704",
+            "point": "オステオパシー医師のマニピュレーションを含めずに「効果なし」とするのは早いと批判している。ただし、それで結果が変わるというデータは示していない。"
+          },
+          {
+            "title": "同じ試験の続報（JAMA Intern Med 2026）",
+            "url": "https://doi.org/10.1001/jamainternmed.2026.1893",
+            "point": "10〜12か月の腰痛の影響度でSMTは医療ケアと差がなかった。"
+          }
+        ],
+        "interpretation": "規模と質ではこのRCTが強く、「急性腰痛にSMT単独では上乗せが乏しい」と読むのが妥当。"
+      }
+    },
+    {
       "id": "2026-11-30-1",
       "no": 1,
       "challenge": false,
