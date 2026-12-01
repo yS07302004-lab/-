@@ -32,6 +32,90 @@
   },
   "papers": [
     {
+      "id": "2026-12-02-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-02",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "転位のある橈骨遠位端骨折：手術は機能を少し良くするが、高齢者では差がない",
+      "titleEn": "Operative management of displaced fractures of the distal radius is associated with improved function but not in older adults: systematic review and meta-analysis of randomized controlled trials",
+      "journal": "Bone & Joint Open",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41147259/",
+      "summary": "SR&MA、19RCT、n=2,178（65歳以上は7試験・773人）。手術（ORIF：切開して整復しプレート等で固定、など）は保存療法よりPRWE（患者が答える手関節の痛み・機能の評価。低いほど良い）とDASH（上肢全体の障害度の質問票）がやや良い（3か月PRWEのMD −8.70、95%CI −14.45〜−2.95）が、著者は臨床的に意味のある差ではないと判断。65歳以上では3・12か月とも有意差なし。合併症はOR 0.95で差なし。",
+      "clinical": "高齢者の転位型骨折でも保存療法は見劣りする選択ではないと説明できる。若年〜中年では手術が早期に少し有利な点も合わせて伝える。",
+      "limitations": "高齢者データは7試験のみで幅が広い（3か月PRWEのCI −18.13〜1.07）。可動域・握力は主要評価ではない。著者名はPubMed抄録ページで確認できず。",
+      "opposing": {
+        "status": "なし",
+        "searched": "65歳以上で手術が明確に優れるとしたRCT。補足：同方向のVOLCON試験（65歳以上n=100）も機能・合併症とも差なしだが、ROM（関節可動域）は手術群が5週・6か月で良かった。高齢者は機能面で保存を十分選べるが、早期回復を急ぐ活動的な人では個別判断",
+        "items": [
+          {
+            "title": "VOLCON試験（65歳以上n=100）",
+            "url": "https://doi.org/10.1186/s10195-022-00673-4",
+            "point": "機能・合併症とも差なしだが、ROMは手術群が5週・6か月で良かった。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-02-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-02",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "アキレス腱断裂：手術は再断裂を減らすが合併症が増え、機能は同等",
+      "titleEn": "Operative versus nonoperative management of acute Achilles tendon rupture: a systematic review and meta-analysis of clinical outcomes from randomized controlled trials",
+      "journal": "Annals of Medicine",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41243574/",
+      "summary": "SR&MA、14RCT、n=1,628。再断裂は手術2.7%、保存9.5%（open手術のRR 0.33）。open手術は合併症が多い（RR 3.03、創部トラブル・深部感染）。MI（低侵襲手術：小切開で縫合）は再断裂が少なく職場復帰も早めだが腓腹神経障害が多め。ATRS（アキレス腱断裂後の症状・活動の自己評価スコア）など機能は差なし。",
+      "clinical": "保存療法の患者には、再断裂リスクを下げるのは決められた早期機能的リハを守ることだと説明し、装具・荷重の段階を丁寧に管理する。",
+      "limitations": "保存群のリハ内容が試験ごとに違う。本文と抄録でRRの数値が一部食い違う（0.33と0.30）。MIのデータは少ない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "BMJ 2019のSR&MA（n=15,862）",
+            "url": "https://doi.org/10.1136/bmj.k5120",
+            "point": "3週以内に動かし始める早期機能的リハなら再断裂に有意差なし（RR 0.60、95%CI 0.26〜1.37）。"
+          },
+          {
+            "title": "Myhrvold ら NEJM 2022（n=554）",
+            "url": "https://doi.org/10.1056/NEJMoa2108447",
+            "point": "1年時の患者報告アウトカムは3群で同等（再断裂は保存で多め、群別の数値は未確認）。"
+          }
+        ],
+        "interpretation": "「機能は同等、再断裂のわずかな差と手術合併症のトレードオフ」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-02-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-02",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "子どもの高度転位の橈骨遠位端骨折：整復手術をせずギプスだけでよいか（CRAFFT試験）",
+      "titleEn": "Non-surgical casting versus surgical reduction for children with severely displaced distal radial fractures (the CRAFFT Study): a multicentre, randomised, controlled non-inferiority trial and economic evaluation",
+      "journal": "Lancet",
+      "year": "2026",
+      "design": "非劣性RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41965242/",
+      "summary": "多施設の非劣性RCT（新しい方法が劣っていないかを確かめる型）、英国49病院、4〜10歳の750人（44%は骨片が完全にずれたoff-ended骨折）。PROMIS上肢スコア（子どもの上肢機能を本人・家族が答える標準化尺度。高いほど良い）は3か月時に手術がわずかに良く（差−1.64、95%CI −2.84〜−0.44）、事前基準−2.5を下回り非劣性は証明できず。6・12か月では差なし（12か月で−0.41）。合併症は主に手術群、ギプスは1人あたり約£1,665安い。著者は多くの子どもでまずギプスを検討と提案。",
+      "clinical": "子どもは骨のリモデリング（成長に伴う自然な形の修正）が強く、転位が大きくても長期の機能は変わりにくいという根拠。保護者への説明材料になる。",
+      "limitations": "4〜10歳限定で11歳以上には当てはめにくい。可動域やX線上のアライメントは評価していない。英国の医療体制前提。",
+      "whyChallenge": "「ずれた骨は戻すべき」という直感と「機能で見れば差は一時的」というデータがぶつかり、何をアウトカムにするかで結論が変わることを実感できる。",
+      "opposing": {
+        "status": "なし",
+        "searched": "PubMed、Lancet関連、ニュース要約（この試験へのLetterや独立した批判）。補足：最大の反論材料は、主要評価で非劣性を示せなかったという論文自身の結果。著者によれば完全転位骨折の多くは今も麻酔下で整復されている。「3か月までは手術がわずかに早く回復、1年では同等」が事実で、「だからギプスでよい」は家族の価値観次第の判断",
+        "items": []
+      }
+    },
+    {
       "id": "2026-12-01-1",
       "no": 1,
       "challenge": false,
