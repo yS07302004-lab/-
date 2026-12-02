@@ -32,6 +32,92 @@
   },
   "papers": [
     {
+      "id": "2026-12-03-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-03",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "多要素の運動による傷害予防プログラムは思春期チームスポーツ選手（10〜19歳）のケガを減らすか",
+      "titleEn": "Effects of multicomponent exercise injury prevention programs on adolescent team athletes (10–19 years old): a systematic review and meta-analysis",
+      "journal": "Frontiers in Pediatrics",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.3389/fped.2025.1561993",
+      "related": "11/19 に紹介した少年野球の投球障害予防RCTのほうが、投球障害には直接的",
+      "summary": "SR&MA、RCT 16件、n=16,029（約8割が女子、多くはサッカー）。ウォームアップ＋ジャンプ＋筋力＋アジリティ＋バランスの組み合わせで、ケガ全体のIRR（発生率比：介入群÷対照群の発生率。1未満なら減少）0.65（95%CI 0.54–0.77）。使いすぎ障害も0.61。20分未満のプログラムでも0.59。",
+      "clinical": "40分の指導なら冒頭15〜20分を「跳ぶ・支える・止まる・バランス」の複合ウォームアップにする根拠。上肢（投球側）は別途対策が必要。",
+      "limitations": "GRADE（エビデンスの確実性の格付け）で全体は「低」。上肢はIRR 0.68（0.40–1.17）で効果不明確。女子・サッカー中心で、野球の男子小学生への当てはまりは不明。",
+      "opposing": {
+        "status": "なし",
+        "searched": "injury prevention program adolescents no effect／FIFA 11+ compliance。補足：FIFA 11+の実施方法を比べたクラスターRCT（Steffen 2013, BJSM）では、指導者への事前講習で実施率が上がり、効果は「続けられるか」に左右されやすい。下肢・全体はこのMA、肩肘は投球特化プログラム、と組み合わせるのが妥当",
+        "items": [
+          {
+            "title": "FIFA 11+の実施方法を比べたクラスターRCT（Steffen 2013, BJSM）",
+            "url": "https://doi.org/10.1136/bjsports-2012-091887",
+            "point": "指導者への事前講習で実施率が上がり、効果は「続けられるか」に左右されやすい。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-03-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-03",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "早期の単一競技への専門化は子どものケガ・機能・パフォーマンス・心理にどう影響するか",
+      "titleEn": "Early Sport Specialization in a Pediatric Population: A Rapid Review of Injury, Function, Performance, and Psychological Outcomes",
+      "journal": "Clinics and Practice",
+      "year": "2025",
+      "design": "ラピッドレビュー",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40422269/",
+      "summary": "ラピッドレビュー（SRの手順を簡略化して短期間でまとめたレビュー）、93研究・62,327人、MAはなし。専門化の平均年齢は11.6歳。早期専門化はケガのリスク増、身体機能・パフォーマンスの低下、心理面の悪化と関連し、競技での成功にはほぼ有利にならない。複数競技・遅めの専門化・練習量の目安を守ることが勧められる。",
+      "clinical": "小学校高学年は専門化の分かれ目の年齢。保護者・指導者に「野球だけ」「通年」に偏らせない根拠として使える。",
+      "limitations": "簡略化したレビューで数値の統合なし。観察研究中心で因果は言えない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Field ら（OJSM 2019, n=10,138）",
+            "url": "https://doi.org/10.1177/2325967119870124",
+            "point": "ケガを最も強く予測したのは週あたりの激しい運動時間（練習量）。練習量で調整すると男子では専門化そのものの影響ははっきりしなかったが、野球への専門化は男子でもリスク増と関連。"
+          }
+        ],
+        "interpretation": "規模・分析の細かさはField研究が上。主な要因は「練習量」の可能性が高いが、野球は専門化自体もリスクと考えるのが現時点で妥当。"
+      }
+    },
+    {
+      "id": "2026-12-03-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-03",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "FMSの合計点はその後のケガを予測できるか",
+      "titleEn": "Do Functional Movement Screen (FMS) composite scores predict subsequent injury? A systematic review with meta-analysis",
+      "journal": "BJSM",
+      "year": "2017",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1136/bjsports-2016-096938",
+      "summary": "SR&MA、前向きコホート研究（参加者を追いかけてその後のケガを調べる研究）24件。FMS（ファンクショナル・ムーブメント・スクリーン：7種類の動作を各0〜3点、合計21点で採点）14点以下は、軍人男性でRR 1.47（95%CI 1.22–1.77）と関連はあるが小さい。サッカーでは予測に使わない方向の中程度の根拠。結論は「予測ツールとしての使用は支持されない」。",
+      "clinical": "FMSは動きの癖を見る評価としては使えるが、「この子は危ない」と選別する道具にはしない。点数で練習を制限するより、全員に予防プログラムを入れるほうが筋が通る。",
+      "limitations": "野球・小学生対象の研究ではない。集団により結果がバラバラ。",
+      "whyChallenge": "「スクリーニングで危ない子を見つけて守る」という発想自体を疑い、「全員に予防を入れる」戦略と比べるきっかけになるから。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Bonazza ら（AJSM 2017, SR&MA 9研究）",
+            "url": "https://doi.org/10.1177/0363546516641937",
+            "point": "14点以下でケガのOR 2.74（1.70–4.43）と予測価値ありと結論しつつ、妥当性への懸念も残ると記載。"
+          }
+        ],
+        "interpretation": "「関連がある」ことと「個人を正しく選別できる」ことは別物で、予測ツールとしての評価はMoranの見方が妥当。野球選手のFMSに絞った2026年のラピッドレビュー（PMID 41927198）は未確認。"
+      }
+    },
+    {
       "id": "2026-12-02-1",
       "no": 1,
       "challenge": false,
