@@ -32,6 +32,102 @@
   },
   "papers": [
     {
+      "id": "2026-12-04-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-04",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "亜急性・慢性の運動器疾患に対する治療的患者教育の効果",
+      "titleEn": "Efficacy of Therapeutic Patient Education for Managing Subacute and Chronic Musculoskeletal Conditions: A Systematic Review With Meta-Analysis",
+      "journal": "JOSPT",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40988572/",
+      "summary": "SR&MA、69RCT、MA対象56件・n=6,773。GRADEで中等度〜低。痛みの仕組みや自己管理を教える「教育」を他の治療に上乗せすると、短期の痛み・機能障害・破局的思考（痛みを最悪に考えるクセ）が減る可能性が高い（中等度）。運動恐怖は短〜中期で大きく減る。教育単独の効果ははっきりしない。",
+      "clinical": "施術や運動の合間に「痛み＝損傷とは限らない」「動いて大丈夫」を短く繰り返し伝える。教育単独で済ませず、手技・運動とセットで。",
+      "limitations": "効果量の数値（SMD）は抄録で確認できず不明。中期は確かさが低い。教育の中身・時間が研究ごとにバラバラ。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Traeger 2018 RCT（JAMA Neurol）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30398542/",
+            "point": "急性腰痛へ1時間×2回の集中的な痛み教育を加えても、偽の教育（傾聴のみ）と比べ3か月後の痛みに差なし（MD −0.3点、95%CI −1.0〜0.3）。"
+          },
+          {
+            "title": "2026年のスコーピングレビュー",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41484990/",
+            "point": "教育SRの多くに方法論の懸念があり、PNE（疼痛神経科学教育）でMCIDに届くには約100〜400分必要と推定、「どの教育法が優れるかは未確立」とまとめる。"
+          }
+        ],
+        "interpretation": "対象が急性か慢性かで結果が違い、現時点では「慢性で、他の治療に上乗せ」なら有用が妥当な解釈。"
+      }
+    },
+    {
+      "id": "2026-12-04-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-04",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "TENS（経皮的電気神経刺激）の急性・慢性疼痛への効果：381研究のSR&MA",
+      "titleEn": "Efficacy and safety of transcutaneous electrical nerve stimulation (TENS) for acute and chronic pain in adults: a systematic review and meta-analysis of 381 studies (the meta-TENS study)",
+      "journal": "BMJ Open",
+      "year": "2022",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35144946/",
+      "summary": "SR&MA、381RCT、n=24,532（プラセボ比較は91RCT・n=4,841）。GRADE中等度（プラセボ比較）。TENS（皮膚の上から電気を流して痛みを和らげる機器）はプラセボより使用中〜直後の痛みをはっきり下げた（SMD −0.96、95%CI −1.14〜−0.78）。痛む部位付近に「強いけど心地よい」強さで当てるのがポイント。重い有害事象の報告なし。",
+      "clinical": "電療は「その場・直後の痛みを下げて動ける時間を作る道具」と位置づけ、その間に運動や動作練習を入れる。強さは「しっかり感じるが不快でない」まで上げる。",
+      "limitations": "効果は使用中・直後の話で長期は不明。小規模研究が多く、I² 88%。出版バイアスの疑い。GSKの資金提供あり。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Cochraneの慢性腰痛へのTENSレビュー（2008年）",
+            "url": "https://www.cochrane.org/evidence/CD003008_transcutaneous-electrical-nerve-stimulation-tens-versus-placebo-chronic-low-back-pain",
+            "point": "質の高い4RCT（n=585）で結果が食い違い「日常的な使用は支持しない」と結論（やや古い）。"
+          }
+        ],
+        "interpretation": "meta-TENSは規模が圧倒的だが小さく質の不明な研究が多い。「短時間の鎮痛はおそらく本物、慢性腰痛の長期改善は根拠不十分」と分けて考えるのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-04-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-04",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "オープンラベル・プラセボの慢性運動器疼痛への効果：SR&MA",
+      "titleEn": "A systematic review and meta analysis of open label placebo effects in chronic musculoskeletal pain",
+      "journal": "Scientific Reports",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40617928/",
+      "related": "11/29 に紹介した文脈（プラセボ）効果のSRとは別の論文",
+      "summary": "SR&MA、7RCT、n=703（腰痛5・膝痛2）。GRADE低（自己申告の結果）、中等度（身体機能テストで効果なし）。「これは偽薬です」と告げて飲ませても、通常治療・無治療と比べ痛みが中程度下がった（SMD 0.46、95%CI 0.28〜0.63）。自己申告の機能も改善（SMD 0.40）。客観的な身体機能テストには効果なし。著者自身「臨床的価値はまだ確立していない」。",
+      "clinical": "施術を偽薬として使う話ではなく、「説明の仕方・期待・儀式」だけで痛みの感じ方が動くという事実として理解する。自分の施術効果のどこまでが文脈効果かを考える材料に。",
+      "limitations": "全研究が患者に割り付けが分かる設計で、自己申告の結果はバイアスのリスク高。研究数が少なく追跡も3〜12週程度。最近の研究ほど効果が小さい傾向。",
+      "whyChallenge": "「だまさなくても効くのか」を問う。説明・期待が痛みに与える影響を、施術者自身の言葉づかいの問題として捉え直せる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "2025年の更新MA（60RCT、n=4,648）",
+            "url": "https://doi.org/10.1038/s41598-025-14895-z",
+            "point": "全体SMD 0.35だが、客観的指標では0.09（95%CI −0.12〜0.29）で効果なし。"
+          },
+          {
+            "title": "片頭痛予防にOLPを足したRCT（JAMA Netw Open 2025）",
+            "url": "https://doi.org/10.1001/jamanetworkopen.2025.35739",
+            "point": "頭痛日数は差なし（IRR 0.89、95%CI 0.75〜1.07）、ただし障害度・QOLの自己申告は改善。"
+          }
+        ],
+        "interpretation": "一貫して「自己申告は動くが客観指標は動かない」。現時点では「主観的な痛み体験を少し変える」までが言える範囲。"
+      }
+    },
+    {
       "id": "2026-12-03-1",
       "no": 1,
       "challenge": false,
