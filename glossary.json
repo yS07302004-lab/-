@@ -1,0 +1,1545 @@
+{
+ "source": "論文でよく出る略語 解説集（Claude Docs）",
+ "url": "https://claude.ai/code/artifact/fe4d8918-0c3e-4ff3-a93d-1dae804c3870",
+ "terms": [
+  {
+   "abbr": "CPG",
+   "full": "Clinical Practice Guideline",
+   "ja": "診療ガイドライン",
+   "note": "研究をまとめて「どう治療すべきか」を推奨した文書",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "CPG"
+   ]
+  },
+  {
+   "abbr": "CONSORT",
+   "full": "Consolidated Standards of Reporting Trials",
+   "ja": "RCT報告のチェックリスト",
+   "note": "RCT論文が必要事項を書いているかの基準",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "CONSORT"
+   ]
+  },
+  {
+   "abbr": "CCT",
+   "full": "Controlled Clinical Trial",
+   "ja": "比較対照試験",
+   "note": "対照群はあるがランダム割付けではない試験",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "CCT"
+   ]
+  },
+  {
+   "abbr": "CoE",
+   "full": "Certainty of Evidence",
+   "ja": "エビデンスの確実性",
+   "note": "GRADEで「高・中・低・非常に低い」の4段階で評価",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "CoE"
+   ]
+  },
+  {
+   "abbr": "GRADE",
+   "full": "Grading of Recommendations Assessment, Development and Evaluation",
+   "ja": "グレード",
+   "note": "エビデンスの確実性と推奨の強さを決める世界標準の方法",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "GRADE"
+   ]
+  },
+  {
+   "abbr": "IPD",
+   "full": "Individual Participant Data",
+   "ja": "個人データ",
+   "note": "各研究の参加者一人ひとりのデータ。IPDメタ解析は精度が高い",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "IPD"
+   ]
+  },
+  {
+   "abbr": "ITT",
+   "full": "Intention-To-Treat",
+   "ja": "割付け通りの解析",
+   "note": "途中でやめた人も最初の群のまま数える。偏りが少ない",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "ITT"
+   ]
+  },
+  {
+   "abbr": "MA",
+   "full": "Meta-Analysis",
+   "ja": "メタ解析",
+   "note": "複数の研究の結果を統計的に合体して一つの答えにする",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "MA"
+   ]
+  },
+  {
+   "abbr": "NMA",
+   "full": "Network Meta-Analysis",
+   "ja": "ネットワークメタ解析",
+   "note": "直接比べていない治療同士も間接的に比較して順位を付ける",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "NMA"
+   ]
+  },
+  {
+   "abbr": "PICO",
+   "full": "Patient, Intervention, Comparison, Outcome",
+   "ja": "患者・介入・比較・結果",
+   "note": "研究の問いを組み立てる4要素",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "PICO"
+   ]
+  },
+  {
+   "abbr": "PP",
+   "full": "Per-Protocol",
+   "ja": "プロトコル通りの解析",
+   "note": "最後まで指示通りやった人だけで解析。偏りが入りやすいので、ITTの結果と合わせて確認する",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "PP"
+   ]
+  },
+  {
+   "abbr": "PRISMA",
+   "full": "Preferred Reporting Items for Systematic Reviews and Meta-Analyses",
+   "ja": "SR報告のチェックリスト",
+   "note": "SR/MAの書き方の基準",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "PRISMA"
+   ]
+  },
+  {
+   "abbr": "RCT",
+   "full": "Randomized Controlled Trial",
+   "ja": "ランダム化比較試験",
+   "note": "参加者をランダムに群分けして比べる。単独研究では最も強い",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "RCT"
+   ]
+  },
+  {
+   "abbr": "RoB",
+   "full": "Risk of Bias",
+   "ja": "バイアスのリスク",
+   "note": "結果が偏っている可能性。RoB 2はRCT用の評価ツール",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "RoB"
+   ]
+  },
+  {
+   "abbr": "SR",
+   "full": "Systematic Review",
+   "ja": "システマティックレビュー",
+   "note": "決めた手順で関連研究を網羅的に集めて評価する",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "SR"
+   ]
+  },
+  {
+   "abbr": "SUCRA",
+   "full": "Surface Under the Cumulative Ranking Curve",
+   "ja": "累積順位曲線下面積",
+   "note": "NMAでの「1位らしさ」。0〜100%で高いほど上位",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "SUCRA"
+   ]
+  },
+  {
+   "abbr": "ARR",
+   "full": "Absolute Risk Reduction",
+   "ja": "絶対リスク減少",
+   "note": "発生率が何%ポイント下がったか。NNT = 1÷ARR",
+   "section": "統計・結果の数値",
+   "keys": [
+    "ARR"
+   ]
+  },
+  {
+   "abbr": "AUC",
+   "full": "Area Under the Curve",
+   "ja": "曲線下面積",
+   "note": "検査の見分け力。0.5で偶然、1.0で完璧",
+   "section": "統計・結果の数値",
+   "keys": [
+    "AUC"
+   ]
+  },
+  {
+   "abbr": "CI",
+   "full": "Confidence Interval",
+   "ja": "信頼区間",
+   "note": "「本当の値はたぶんこの範囲」。通常95%CI。幅が狭いほど精度が高い",
+   "section": "統計・結果の数値",
+   "keys": [
+    "CI"
+   ]
+  },
+  {
+   "abbr": "ES",
+   "full": "Effect Size",
+   "ja": "効果量",
+   "note": "効果の大きさ。SMDなどの総称",
+   "section": "統計・結果の数値",
+   "keys": [
+    "ES"
+   ]
+  },
+  {
+   "abbr": "HR",
+   "full": "Hazard Ratio",
+   "ja": "ハザード比",
+   "note": "ある時点での「起こる勢い」の比。0.7なら発生の勢いが約30%低い",
+   "section": "統計・結果の数値",
+   "keys": [
+    "HR"
+   ]
+  },
+  {
+   "abbr": "I²",
+   "full": "I-squared",
+   "ja": "異質性の指標",
+   "note": "研究間で結果がばらつく度合い。目安は25%低・50%中・75%高",
+   "section": "統計・結果の数値",
+   "keys": [
+    "I²"
+   ]
+  },
+  {
+   "abbr": "ICC",
+   "full": "Intraclass Correlation Coefficient",
+   "ja": "級内相関係数",
+   "note": "測定の再現性・信頼性。0.5未満不良・0.5〜0.75中等度・0.75〜0.9良好・0.9超優秀",
+   "section": "統計・結果の数値",
+   "keys": [
+    "ICC"
+   ]
+  },
+  {
+   "abbr": "IQR",
+   "full": "Interquartile Range",
+   "ja": "四分位範囲",
+   "note": "データの真ん中50%の幅。中央値とセットで使う",
+   "section": "統計・結果の数値",
+   "keys": [
+    "IQR"
+   ]
+  },
+  {
+   "abbr": "MCID",
+   "full": "Minimal Clinically Important Difference",
+   "ja": "臨床的に意味のある最小差",
+   "note": "患者が「良くなった」と感じる最小の変化量。群間差がこれ未満でも、個人ではこれを超えて改善した人がいる可能性がある（レスポンダー割合も見る）。MIDもほぼ同じ意味",
+   "section": "統計・結果の数値",
+   "keys": [
+    "MCID"
+   ]
+  },
+  {
+   "abbr": "MD",
+   "full": "Mean Difference",
+   "ja": "平均値の差",
+   "note": "同じ尺度（例：VASで何mm）での群間差",
+   "section": "統計・結果の数値",
+   "keys": [
+    "MD"
+   ]
+  },
+  {
+   "abbr": "MDC",
+   "full": "Minimal Detectable Change",
+   "ja": "最小可検出変化量",
+   "note": "測定誤差を超えた「本当の変化」と言える最小値",
+   "section": "統計・結果の数値",
+   "keys": [
+    "MDC"
+   ]
+  },
+  {
+   "abbr": "NNH",
+   "full": "Number Needed to Harm",
+   "ja": "有害必要数",
+   "note": "何人治療すると1人に害が出るか。大きいほど安全",
+   "section": "統計・結果の数値",
+   "keys": [
+    "NNH"
+   ]
+  },
+  {
+   "abbr": "NNT",
+   "full": "Number Needed to Treat",
+   "ja": "治療必要数",
+   "note": "対照と比べて、もう1人良い結果が出るのに何人の治療が必要か。小さいほど効果的",
+   "section": "統計・結果の数値",
+   "keys": [
+    "NNT"
+   ]
+  },
+  {
+   "abbr": "OR",
+   "full": "Odds Ratio",
+   "ja": "オッズ比",
+   "note": "起こりやすさの比。1より大きければ起こりやすい。発生がまれでないとRRより大きく出るので「◯倍」と読むと過大評価になる",
+   "section": "統計・結果の数値",
+   "keys": [
+    "OR"
+   ]
+  },
+  {
+   "abbr": "RR",
+   "full": "Relative Risk / Risk Ratio",
+   "ja": "相対リスク",
+   "note": "発生率の比。0.5なら半分に減った",
+   "section": "統計・結果の数値",
+   "keys": [
+    "RR"
+   ]
+  },
+  {
+   "abbr": "RRR",
+   "full": "Relative Risk Reduction",
+   "ja": "相対リスク減少",
+   "note": "「リスク50%減」のような表現。元の率が低いと大げさに見えるのでARRも確認",
+   "section": "統計・結果の数値",
+   "keys": [
+    "RRR"
+   ]
+  },
+  {
+   "abbr": "SD",
+   "full": "Standard Deviation",
+   "ja": "標準偏差",
+   "note": "データのばらつき。「平均±SD」で書かれる",
+   "section": "統計・結果の数値",
+   "keys": [
+    "SD"
+   ]
+  },
+  {
+   "abbr": "SE / SEM",
+   "full": "Standard Error (of the Mean)",
+   "ja": "標準誤差",
+   "note": "平均値の推定の精度。※測定学では SEM = Standard Error of Measurement（測定の標準誤差）のこともある",
+   "section": "統計・結果の数値",
+   "keys": [
+    "SE",
+    "SEM"
+   ]
+  },
+  {
+   "abbr": "SMD",
+   "full": "Standardized Mean Difference",
+   "ja": "標準化平均差",
+   "note": "尺度が違う研究を揃えて比べる差。目安 0.2小・0.5中・0.8大",
+   "section": "統計・結果の数値",
+   "keys": [
+    "SMD"
+   ]
+  },
+  {
+   "abbr": "κ（kappa）",
+   "full": "Cohen's kappa",
+   "ja": "カッパ係数",
+   "note": "検者間の判定の一致度（偶然の一致を除く）。0.61〜0.80かなり良い、0.81以上ほぼ完全",
+   "section": "統計・結果の数値",
+   "keys": [
+    "κ"
+   ]
+  },
+  {
+   "abbr": "p",
+   "full": "p-value",
+   "ja": "p値",
+   "note": "「差がない」と仮定したときの結果の珍しさ。p<0.05で有意。効果の大きさではない",
+   "section": "統計・結果の数値",
+   "keys": []
+  },
+  {
+   "abbr": "ADL",
+   "full": "Activities of Daily Living",
+   "ja": "日常生活動作",
+   "note": "食事・更衣・移動などの身の回りの動作",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "ADL"
+   ]
+  },
+  {
+   "abbr": "DASH",
+   "full": "Disabilities of the Arm, Shoulder and Hand",
+   "ja": "上肢障害評価表",
+   "note": "上肢全体の機能。高いほど障害が重い。短縮版はQuickDASH",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "DASH"
+   ]
+  },
+  {
+   "abbr": "FAAM",
+   "full": "Foot and Ankle Ability Measure",
+   "ja": "足部・足関節機能評価",
+   "note": "足関節の機能。高いほど良い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "FAAM"
+   ]
+  },
+  {
+   "abbr": "KOOS",
+   "full": "Knee injury and Osteoarthritis Outcome Score",
+   "ja": "膝評価スコア",
+   "note": "膝の痛み・機能・スポーツなど。高いほど良い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "KOOS"
+   ]
+  },
+  {
+   "abbr": "KJOC",
+   "full": "Kerlan-Jobe Orthopaedic Clinic score",
+   "ja": "投球者の肩肘評価",
+   "note": "オーバーヘッドアスリートの肩・肘機能。高いほど良い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "KJOC"
+   ]
+  },
+  {
+   "abbr": "NDI",
+   "full": "Neck Disability Index",
+   "ja": "頸部障害指数",
+   "note": "首の痛みによる生活障害。高いほど悪い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "NDI"
+   ]
+  },
+  {
+   "abbr": "NPRS / NRS",
+   "full": "Numeric (Pain) Rating Scale",
+   "ja": "数値評価スケール",
+   "note": "痛みを0〜10の数字で答える",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "NPRS",
+    "NRS"
+   ]
+  },
+  {
+   "abbr": "ODI",
+   "full": "Oswestry Disability Index",
+   "ja": "オズウェストリー障害指数",
+   "note": "腰痛による生活障害。高いほど悪い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "ODI"
+   ]
+  },
+  {
+   "abbr": "PGIC",
+   "full": "Patient Global Impression of Change",
+   "ja": "患者の全体的変化の印象",
+   "note": "「全体としてどれくらい良くなったか」を患者が答える",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PGIC"
+   ]
+  },
+  {
+   "abbr": "PPT",
+   "full": "Pressure Pain Threshold",
+   "ja": "圧痛閾値",
+   "note": "押して痛みを感じ始める圧力。高いほど痛みに強い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PPT"
+   ]
+  },
+  {
+   "abbr": "PROM(s)",
+   "full": "Patient-Reported Outcome Measure(s)",
+   "ja": "患者立脚型アウトカム",
+   "note": "患者自身が問診票で答える評価の総称",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PROMs",
+    "PROM"
+   ]
+  },
+  {
+   "abbr": "PSFS",
+   "full": "Patient-Specific Functional Scale",
+   "ja": "患者特異的機能スケール",
+   "note": "患者が自分で選んだ動作のでき具合を0〜10で評価",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PSFS"
+   ]
+  },
+  {
+   "abbr": "QOL",
+   "full": "Quality of Life",
+   "ja": "生活の質",
+   "note": "生活全体の満足度。SF-36やEQ-5Dで測ることが多い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "QOL"
+   ]
+  },
+  {
+   "abbr": "RMDQ",
+   "full": "Roland-Morris Disability Questionnaire",
+   "ja": "ローランド・モリス障害質問票",
+   "note": "腰痛による生活障害。0〜24点で高いほど悪い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "RMDQ"
+   ]
+  },
+  {
+   "abbr": "ROM",
+   "full": "Range of Motion",
+   "ja": "関節可動域",
+   "note": "関節が動く角度",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "ROM"
+   ]
+  },
+  {
+   "abbr": "SF-36",
+   "full": "Short Form-36",
+   "ja": "健康関連QOL尺度",
+   "note": "36問で身体・精神の健康度を測る",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "SF-36"
+   ]
+  },
+  {
+   "abbr": "TSK",
+   "full": "Tampa Scale for Kinesiophobia",
+   "ja": "運動恐怖感尺度",
+   "note": "「動くと悪化する」という恐怖の強さ。高いほど強い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "TSK"
+   ]
+  },
+  {
+   "abbr": "PCS",
+   "full": "Pain Catastrophizing Scale",
+   "ja": "痛みの破局的思考尺度",
+   "note": "痛みを大げさに悪く考える傾向。高いほど強い。※SF-36では Physical Component Summary（身体的サマリースコア）の略でもある",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PCS"
+   ]
+  },
+  {
+   "abbr": "VAS",
+   "full": "Visual Analogue Scale",
+   "ja": "視覚アナログ尺度",
+   "note": "10cmの線上に痛みを印す。mmで表すことが多い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "VAS"
+   ]
+  },
+  {
+   "abbr": "WOMAC",
+   "full": "Western Ontario and McMaster Universities Osteoarthritis Index",
+   "ja": "変形性関節症評価",
+   "note": "膝・股関節OAの痛み・こわばり・機能。高いほど悪い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "WOMAC"
+   ]
+  },
+  {
+   "abbr": "ACL",
+   "full": "Anterior Cruciate Ligament",
+   "ja": "前十字靱帯",
+   "note": "ACLR = ACL再建術（Reconstruction）",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "ACL"
+   ]
+  },
+  {
+   "abbr": "AT",
+   "full": "Achilles Tendinopathy",
+   "ja": "アキレス腱障害",
+   "note": "※文脈により Athletic Trainer（アスレティックトレーナー）のことも",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "AT"
+   ]
+  },
+  {
+   "abbr": "CAI",
+   "full": "Chronic Ankle Instability",
+   "ja": "慢性足関節不安定症",
+   "note": "捻挫を繰り返し、足首がぐらつく状態",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "CAI"
+   ]
+  },
+  {
+   "abbr": "CLBP",
+   "full": "Chronic Low Back Pain",
+   "ja": "慢性腰痛",
+   "note": "通常3か月以上続く腰痛",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "CLBP"
+   ]
+  },
+  {
+   "abbr": "CNP",
+   "full": "Chronic Neck Pain",
+   "ja": "慢性頸部痛",
+   "note": "3か月以上続く首の痛み",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "CNP"
+   ]
+  },
+  {
+   "abbr": "CTS",
+   "full": "Carpal Tunnel Syndrome",
+   "ja": "手根管症候群",
+   "note": "手首で正中神経が圧迫される",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "CTS"
+   ]
+  },
+  {
+   "abbr": "DOMS",
+   "full": "Delayed Onset Muscle Soreness",
+   "ja": "遅発性筋痛",
+   "note": "運動の1〜3日後に出る筋肉痛",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "DOMS"
+   ]
+  },
+  {
+   "abbr": "FAI",
+   "full": "Femoroacetabular Impingement",
+   "ja": "大腿骨寛骨臼インピンジメント",
+   "note": "股関節で骨同士がぶつかる",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "FAI"
+   ]
+  },
+  {
+   "abbr": "GTPS",
+   "full": "Greater Trochanteric Pain Syndrome",
+   "ja": "大転子疼痛症候群",
+   "note": "股関節の外側の痛み",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "GTPS"
+   ]
+  },
+  {
+   "abbr": "LBP",
+   "full": "Low Back Pain",
+   "ja": "腰痛",
+   "note": "NSLBP = 非特異的腰痛（原因を特定できない腰痛）",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "LBP"
+   ]
+  },
+  {
+   "abbr": "LE",
+   "full": "Lateral Epicondylalgia / Epicondylitis",
+   "ja": "上腕骨外側上顆炎",
+   "note": "いわゆるテニス肘",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "LE"
+   ]
+  },
+  {
+   "abbr": "MCL",
+   "full": "Medial Collateral Ligament",
+   "ja": "内側側副靱帯",
+   "note": "膝の内側の靱帯",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "MCL"
+   ]
+  },
+  {
+   "abbr": "MTSS",
+   "full": "Medial Tibial Stress Syndrome",
+   "ja": "脛骨過労性骨膜炎",
+   "note": "すねの内側の痛み（シンスプリント）",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "MTSS"
+   ]
+  },
+  {
+   "abbr": "OA",
+   "full": "Osteoarthritis",
+   "ja": "変形性関節症",
+   "note": "KOA = 膝のOA、HOA = 股関節のOA",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "OA"
+   ]
+  },
+  {
+   "abbr": "OCD",
+   "full": "Osteochondritis Dissecans",
+   "ja": "離断性骨軟骨炎",
+   "note": "野球肘の外側型で問題になる。※精神科では強迫性障害の略",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "OCD"
+   ]
+  },
+  {
+   "abbr": "PF",
+   "full": "Plantar Fasciitis / Fasciopathy",
+   "ja": "足底筋膜炎",
+   "note": "かかとの足裏の痛み",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "PF"
+   ]
+  },
+  {
+   "abbr": "PFP / PFPS",
+   "full": "Patellofemoral Pain (Syndrome)",
+   "ja": "膝蓋大腿痛（症候群）",
+   "note": "膝のお皿周りの痛み",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "PFP",
+    "PFPS"
+   ]
+  },
+  {
+   "abbr": "RA",
+   "full": "Rheumatoid Arthritis",
+   "ja": "関節リウマチ",
+   "note": "自己免疫性の関節炎",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "RA"
+   ]
+  },
+  {
+   "abbr": "RC / RCRSP",
+   "full": "Rotator Cuff / Rotator Cuff Related Shoulder Pain",
+   "ja": "回旋筋腱板（ローテーターカフ）／腱板関連の肩痛",
+   "note": "肩のインナーマッスル関連の痛み",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "RC",
+    "RCRSP"
+   ]
+  },
+  {
+   "abbr": "SAPS",
+   "full": "Subacromial Pain Syndrome",
+   "ja": "肩峰下疼痛症候群",
+   "note": "旧称「インピンジメント症候群」",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "SAPS"
+   ]
+  },
+  {
+   "abbr": "TKA / THA",
+   "full": "Total Knee / Hip Arthroplasty",
+   "ja": "人工膝／股関節全置換術",
+   "note": "関節を人工物に置き換える手術",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "TKA",
+    "THA"
+   ]
+  },
+  {
+   "abbr": "TMD",
+   "full": "Temporomandibular Disorder",
+   "ja": "顎関節症",
+   "note": "あごの痛みや開口障害",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "TMD"
+   ]
+  },
+  {
+   "abbr": "UCL",
+   "full": "Ulnar Collateral Ligament",
+   "ja": "尺側側副靱帯",
+   "note": "肘内側の靱帯。日本語文献では肘のMCL（内側側副靱帯）と書かれることも多い。野球肘で損傷しやすい。UCLR = 再建術（トミー・ジョン術）",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "UCL"
+   ]
+  },
+  {
+   "abbr": "BFR",
+   "full": "Blood Flow Restriction (training)",
+   "ja": "加圧・血流制限トレーニング",
+   "note": "腕や脚を締めて低負荷で高い効果を狙う",
+   "section": "治療・介入",
+   "keys": [
+    "BFR"
+   ]
+  },
+  {
+   "abbr": "CBT",
+   "full": "Cognitive Behavioral Therapy",
+   "ja": "認知行動療法",
+   "note": "考え方と行動を変える心理療法。慢性痛で使われる",
+   "section": "治療・介入",
+   "keys": [
+    "CBT"
+   ]
+  },
+  {
+   "abbr": "DN",
+   "full": "Dry Needling",
+   "ja": "ドライニードリング",
+   "note": "トリガーポイントに鍼を刺す。欧米のPTが行うことが多い",
+   "section": "治療・介入",
+   "keys": [
+    "DN"
+   ]
+  },
+  {
+   "abbr": "EA",
+   "full": "Electroacupuncture",
+   "ja": "電気鍼（鍼通電）",
+   "note": "鍼に電気を流す",
+   "section": "治療・介入",
+   "keys": [
+    "EA"
+   ]
+  },
+  {
+   "abbr": "ESWT",
+   "full": "Extracorporeal Shock Wave Therapy",
+   "ja": "体外衝撃波療法",
+   "note": "腱障害や足底筋膜炎に使われる",
+   "section": "治療・介入",
+   "keys": [
+    "ESWT"
+   ]
+  },
+  {
+   "abbr": "ET",
+   "full": "Exercise Therapy",
+   "ja": "運動療法",
+   "note": "運動による治療の総称",
+   "section": "治療・介入",
+   "keys": [
+    "ET"
+   ]
+  },
+  {
+   "abbr": "HIIT",
+   "full": "High-Intensity Interval Training",
+   "ja": "高強度インターバルトレーニング",
+   "note": "高強度と休息を繰り返す運動",
+   "section": "治療・介入",
+   "keys": [
+    "HIIT"
+   ]
+  },
+  {
+   "abbr": "IASTM",
+   "full": "Instrument-Assisted Soft Tissue Mobilization",
+   "ja": "器具を使った軟部組織モビライゼーション",
+   "note": "グラストンなどの器具で筋膜をこする",
+   "section": "治療・介入",
+   "keys": [
+    "IASTM"
+   ]
+  },
+  {
+   "abbr": "KT",
+   "full": "Kinesio Taping",
+   "ja": "キネシオテーピング",
+   "note": "伸縮性のあるテープを貼る",
+   "section": "治療・介入",
+   "keys": [
+    "KT"
+   ]
+  },
+  {
+   "abbr": "LLLT / PBM",
+   "full": "Low-Level Laser Therapy / Photobiomodulation",
+   "ja": "低出力レーザー療法／光生体調節",
+   "note": "弱いレーザーで組織修復や鎮痛を狙う",
+   "section": "治療・介入",
+   "keys": [
+    "LLLT",
+    "PBM"
+   ]
+  },
+  {
+   "abbr": "MA",
+   "full": "Manual Acupuncture",
+   "ja": "手技鍼",
+   "note": "電気を使わない普通の鍼。※研究デザイン欄の MA（メタ解析）と混同注意",
+   "section": "治療・介入",
+   "keys": [
+    "MA"
+   ]
+  },
+  {
+   "abbr": "MT",
+   "full": "Manual Therapy",
+   "ja": "徒手療法",
+   "note": "マニピュレーションやモビライゼーションなど",
+   "section": "治療・介入",
+   "keys": [
+    "MT"
+   ]
+  },
+  {
+   "abbr": "NMES",
+   "full": "Neuromuscular Electrical Stimulation",
+   "ja": "神経筋電気刺激",
+   "note": "電気で筋肉を収縮させる（筋力回復用）",
+   "section": "治療・介入",
+   "keys": [
+    "NMES"
+   ]
+  },
+  {
+   "abbr": "NSAIDs",
+   "full": "Non-Steroidal Anti-Inflammatory Drugs",
+   "ja": "非ステロイド性抗炎症薬",
+   "note": "ロキソニンやイブプロフェンなど",
+   "section": "治療・介入",
+   "keys": [
+    "NSAIDs"
+   ]
+  },
+  {
+   "abbr": "PNE",
+   "full": "Pain Neuroscience Education",
+   "ja": "痛みの神経科学教育",
+   "note": "痛みの仕組みを患者に教えて不安を減らす",
+   "section": "治療・介入",
+   "keys": [
+    "PNE"
+   ]
+  },
+  {
+   "abbr": "PRP",
+   "full": "Platelet-Rich Plasma",
+   "ja": "多血小板血漿",
+   "note": "自分の血液から作る注射。腱・靱帯の修復を狙う",
+   "section": "治療・介入",
+   "keys": [
+    "PRP"
+   ]
+  },
+  {
+   "abbr": "PT",
+   "full": "Physical Therapy / Physiotherapy",
+   "ja": "理学療法",
+   "note": "※人を指すときは Physical Therapist（理学療法士）",
+   "section": "治療・介入",
+   "keys": [
+    "PT"
+   ]
+  },
+  {
+   "abbr": "RT",
+   "full": "Resistance Training",
+   "ja": "レジスタンストレーニング（筋トレ）",
+   "note": "※文脈により Radiotherapy（放射線療法）のことも",
+   "section": "治療・介入",
+   "keys": [
+    "RT"
+   ]
+  },
+  {
+   "abbr": "SMT",
+   "full": "Spinal Manipulative Therapy",
+   "ja": "脊椎マニピュレーション",
+   "note": "脊椎への素早い手技（カイロプラクティックなど）",
+   "section": "治療・介入",
+   "keys": [
+    "SMT"
+   ]
+  },
+  {
+   "abbr": "Sham",
+   "full": "（略語ではない）",
+   "ja": "偽治療",
+   "note": "本物に似せた偽治療。鍼なら皮膚に刺さらない鍼（非刺入鍼）など。ただし鍼のShamは皮膚刺激などの作用があり、生理的に無効とは限らない",
+   "section": "治療・介入",
+   "keys": [
+    "Sham",
+    "sham"
+   ]
+  },
+  {
+   "abbr": "TCM",
+   "full": "Traditional Chinese Medicine",
+   "ja": "中国伝統医学",
+   "note": "中医学。鍼灸・漢方を含む",
+   "section": "治療・介入",
+   "keys": [
+    "TCM"
+   ]
+  },
+  {
+   "abbr": "TENS",
+   "full": "Transcutaneous Electrical Nerve Stimulation",
+   "ja": "経皮的電気神経刺激",
+   "note": "皮膚から電気を流して痛みを抑える",
+   "section": "治療・介入",
+   "keys": [
+    "TENS"
+   ]
+  },
+  {
+   "abbr": "UC / TAU",
+   "full": "Usual Care / Treatment As Usual",
+   "ja": "通常ケア",
+   "note": "普段通りの治療。対照群として使われる",
+   "section": "治療・介入",
+   "keys": [
+    "UC",
+    "TAU"
+   ]
+  },
+  {
+   "abbr": "1RM",
+   "full": "One Repetition Maximum",
+   "ja": "最大挙上重量",
+   "note": "1回だけ持ち上げられる最大重量。「70%1RM」のように使う",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "1RM"
+   ]
+  },
+  {
+   "abbr": "ACWR",
+   "full": "Acute:Chronic Workload Ratio",
+   "ja": "急性：慢性負荷比",
+   "note": "直近1週の負荷÷直近4週の平均。急に増えると怪我と関連するとされたが、妥当性には批判も多い",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "ACWR"
+   ]
+  },
+  {
+   "abbr": "CMJ",
+   "full": "Countermovement Jump",
+   "ja": "反動をつけた垂直跳",
+   "note": "一度沈んでから跳ぶ。瞬発力や疲労の指標",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "CMJ"
+   ]
+  },
+  {
+   "abbr": "COD",
+   "full": "Change of Direction",
+   "ja": "方向転換",
+   "note": "切り返し動作の能力",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "COD"
+   ]
+  },
+  {
+   "abbr": "CSA",
+   "full": "Cross-Sectional Area",
+   "ja": "筋断面積",
+   "note": "筋肉の太さ。筋肥大の指標",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "CSA"
+   ]
+  },
+  {
+   "abbr": "DJ",
+   "full": "Drop Jump",
+   "ja": "ドロップジャンプ",
+   "note": "台から落ちてすぐ跳ぶ。RSIの計測に使う",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "DJ"
+   ]
+  },
+  {
+   "abbr": "GPS",
+   "full": "Global Positioning System",
+   "ja": "全地球測位システム",
+   "note": "走行距離やスプリント回数の計測",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "GPS"
+   ]
+  },
+  {
+   "abbr": "HR / HRmax",
+   "full": "Heart Rate / Maximum Heart Rate",
+   "ja": "心拍数／最大心拍数",
+   "note": "※統計欄の HR（ハザード比）と混同注意",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "HR",
+    "HRmax"
+   ]
+  },
+  {
+   "abbr": "IMTP",
+   "full": "Isometric Mid-Thigh Pull",
+   "ja": "等尺性大腿中部プル",
+   "note": "動かないバーを引く最大筋力テスト",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "IMTP"
+   ]
+  },
+  {
+   "abbr": "MVC / MVIC",
+   "full": "Maximum Voluntary (Isometric) Contraction",
+   "ja": "最大随意（等尺性）収縮",
+   "note": "筋力テストやEMGの基準値（%MVC）",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "MVC",
+    "MVIC"
+   ]
+  },
+  {
+   "abbr": "PAP / PAPE",
+   "full": "Post-Activation Potentiation / Post-Activation Performance Enhancement",
+   "ja": "活動後増強",
+   "note": "高負荷の直後に力発揮が一時的に上がる現象。PAP＝筋の単収縮の増強、PAPE＝跳躍など実際のパフォーマンス向上。最近はPAPEと書くことが多い",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "PAP",
+    "PAPE"
+   ]
+  },
+  {
+   "abbr": "RFD",
+   "full": "Rate of Force Development",
+   "ja": "力の立ち上がり率",
+   "note": "どれだけ速く力を出せるか",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "RFD"
+   ]
+  },
+  {
+   "abbr": "RIR",
+   "full": "Repetitions In Reserve",
+   "ja": "余力回数",
+   "note": "「あと何回できたか」で強度を決める",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "RIR"
+   ]
+  },
+  {
+   "abbr": "ROM",
+   "full": "Range of Motion",
+   "ja": "可動域",
+   "note": "トレーニングでは「フルレンジか部分か」の意味でも使う",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "ROM"
+   ]
+  },
+  {
+   "abbr": "RPE",
+   "full": "Rating of Perceived Exertion",
+   "ja": "主観的運動強度",
+   "note": "「どれくらいきついか」。BorgスケールやCR-10",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "RPE"
+   ]
+  },
+  {
+   "abbr": "RSI",
+   "full": "Reactive Strength Index",
+   "ja": "反応筋力指数",
+   "note": "跳躍高÷接地時間。バネの強さ",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "RSI"
+   ]
+  },
+  {
+   "abbr": "sRPE",
+   "full": "session RPE",
+   "ja": "セッションRPE",
+   "note": "RPE×練習時間（分）で負荷量を出す",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "sRPE"
+   ]
+  },
+  {
+   "abbr": "SSC",
+   "full": "Stretch-Shortening Cycle",
+   "ja": "伸張‐短縮サイクル",
+   "note": "伸ばされた直後に縮むと大きな力が出る仕組み",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "SSC"
+   ]
+  },
+  {
+   "abbr": "UCL",
+   "full": "Ulnar Collateral Ligament",
+   "ja": "尺側側副靱帯",
+   "note": "投球者の肘。疾患欄参照",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "UCL"
+   ]
+  },
+  {
+   "abbr": "VBT",
+   "full": "Velocity-Based Training",
+   "ja": "速度基準トレーニング",
+   "note": "バーの速度で負荷を調整する",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "VBT"
+   ]
+  },
+  {
+   "abbr": "VO₂max",
+   "full": "Maximal Oxygen Uptake",
+   "ja": "最大酸素摂取量",
+   "note": "持久力の代表的な指標",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "VO₂max"
+   ]
+  },
+  {
+   "abbr": "BMI",
+   "full": "Body Mass Index",
+   "ja": "体格指数",
+   "note": "体重(kg)÷身長(m)²",
+   "section": "検査・生理指標",
+   "keys": [
+    "BMI"
+   ]
+  },
+  {
+   "abbr": "BP",
+   "full": "Blood Pressure",
+   "ja": "血圧",
+   "note": "SBP = 収縮期、DBP = 拡張期",
+   "section": "検査・生理指標",
+   "keys": [
+    "BP"
+   ]
+  },
+  {
+   "abbr": "CK",
+   "full": "Creatine Kinase",
+   "ja": "クレアチンキナーゼ",
+   "note": "筋損傷で血中に増える酵素",
+   "section": "検査・生理指標",
+   "keys": [
+    "CK"
+   ]
+  },
+  {
+   "abbr": "CPM",
+   "full": "Conditioned Pain Modulation",
+   "ja": "条件付け疼痛調節",
+   "note": "別の痛みで痛みが和らぐ体の仕組みの強さ",
+   "section": "検査・生理指標",
+   "keys": [
+    "CPM"
+   ]
+  },
+  {
+   "abbr": "CRP",
+   "full": "C-Reactive Protein",
+   "ja": "C反応性蛋白",
+   "note": "炎症の血液指標",
+   "section": "検査・生理指標",
+   "keys": [
+    "CRP"
+   ]
+  },
+  {
+   "abbr": "CT",
+   "full": "Computed Tomography",
+   "ja": "コンピュータ断層撮影",
+   "note": "X線で輪切り画像を撮る。骨が得意",
+   "section": "検査・生理指標",
+   "keys": [
+    "CT"
+   ]
+  },
+  {
+   "abbr": "DXA / DEXA",
+   "full": "Dual-energy X-ray Absorptiometry",
+   "ja": "二重エネルギーX線吸収法",
+   "note": "骨密度や体組成の測定",
+   "section": "検査・生理指標",
+   "keys": [
+    "DXA",
+    "DEXA"
+   ]
+  },
+  {
+   "abbr": "EEG",
+   "full": "Electroencephalography",
+   "ja": "脳波",
+   "note": "脳の電気活動",
+   "section": "検査・生理指標",
+   "keys": [
+    "EEG"
+   ]
+  },
+  {
+   "abbr": "EMG",
+   "full": "Electromyography",
+   "ja": "筋電図",
+   "note": "筋肉の電気活動。sEMG = 表面筋電図",
+   "section": "検査・生理指標",
+   "keys": [
+    "EMG"
+   ]
+  },
+  {
+   "abbr": "fMRI",
+   "full": "functional MRI",
+   "ja": "機能的MRI",
+   "note": "脳のどこが活動しているかを見る。鍼の脳への作用研究でよく使う",
+   "section": "検査・生理指標",
+   "keys": [
+    "fMRI"
+   ]
+  },
+  {
+   "abbr": "HRV",
+   "full": "Heart Rate Variability",
+   "ja": "心拍変動",
+   "note": "拍動間隔のゆらぎ。自律神経やコンディションの指標",
+   "section": "検査・生理指標",
+   "keys": [
+    "HRV"
+   ]
+  },
+  {
+   "abbr": "IL-6",
+   "full": "Interleukin-6",
+   "ja": "インターロイキン6",
+   "note": "炎症に関わるサイトカイン。運動でも増える",
+   "section": "検査・生理指標",
+   "keys": [
+    "IL-6"
+   ]
+  },
+  {
+   "abbr": "MRI",
+   "full": "Magnetic Resonance Imaging",
+   "ja": "磁気共鳴画像",
+   "note": "軟部組織（靱帯・半月板・椎間板）の画像が得意",
+   "section": "検査・生理指標",
+   "keys": [
+    "MRI"
+   ]
+  },
+  {
+   "abbr": "QST",
+   "full": "Quantitative Sensory Testing",
+   "ja": "定量的感覚検査",
+   "note": "圧痛・熱痛などの感じ方を数値化する",
+   "section": "検査・生理指標",
+   "keys": [
+    "QST"
+   ]
+  },
+  {
+   "abbr": "SWE",
+   "full": "Shear Wave Elastography",
+   "ja": "せん断波エラストグラフィ",
+   "note": "超音波で筋肉の硬さを測る",
+   "section": "検査・生理指標",
+   "keys": [
+    "SWE"
+   ]
+  },
+  {
+   "abbr": "TrP / MTrP",
+   "full": "(Myofascial) Trigger Point",
+   "ja": "（筋膜性）トリガーポイント",
+   "note": "押すと離れた部位に痛みが飛ぶ（関連痛）硬結",
+   "section": "検査・生理指標",
+   "keys": [
+    "TrP",
+    "MTrP"
+   ]
+  },
+  {
+   "abbr": "US",
+   "full": "Ultrasound / Ultrasonography",
+   "ja": "超音波（エコー）",
+   "note": "画像診断にも治療器にも使う。※文脈によっては United States（米国）",
+   "section": "検査・生理指標",
+   "keys": [
+    "US"
+   ]
+  },
+  {
+   "abbr": "AE / SAE",
+   "full": "(Serious) Adverse Event",
+   "ja": "（重篤な）有害事象",
+   "note": "治療中に起きた悪い出来事。鍼・徒手療法の安全性報告で必須",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "AE",
+    "SAE"
+   ]
+  },
+  {
+   "abbr": "ANOVA / ANCOVA",
+   "full": "Analysis of (Co)Variance",
+   "ja": "分散分析／共分散分析",
+   "note": "3群以上の比較や、開始時の値で調整した比較",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "ANOVA",
+    "ANCOVA"
+   ]
+  },
+  {
+   "abbr": "LR+ / LR−",
+   "full": "Positive / Negative Likelihood Ratio",
+   "ja": "陽性／陰性尤度比",
+   "note": "検査結果で疾患の確率がどれだけ変わるか。LR+が10超、LR−が0.1未満で有用とされる",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "LR+",
+    "LR−"
+   ]
+  },
+  {
+   "abbr": "LSI",
+   "full": "Limb Symmetry Index",
+   "ja": "患健比（左右対称性指数）",
+   "note": "患側÷健側×100%。復帰基準は90%以上がよく使われる",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "LSI"
+   ]
+  },
+  {
+   "abbr": "PEDro",
+   "full": "Physiotherapy Evidence Database (scale)",
+   "ja": "PEDroスケール",
+   "note": "理学療法系のRCTの質を0〜10点で評価",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "PEDro"
+   ]
+  },
+  {
+   "abbr": "PPV / NPV",
+   "full": "Positive / Negative Predictive Value",
+   "ja": "陽性／陰性的中率",
+   "note": "陽性（陰性）の人が本当に病気がある（ない）割合。有病率で値が変わる",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "PPV",
+    "NPV"
+   ]
+  },
+  {
+   "abbr": "ROC",
+   "full": "Receiver Operating Characteristic (curve)",
+   "ja": "ROC曲線",
+   "note": "検査の見分け力を描いた曲線。その面積がAUC",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "ROC"
+   ]
+  },
+  {
+   "abbr": "RTS / RTP",
+   "full": "Return to Sport / Return to Play",
+   "ja": "競技復帰",
+   "note": "ACL再建後などの復帰基準・復帰率の論文で必出",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "RTS",
+    "RTP"
+   ]
+  },
+  {
+   "abbr": "Sn / Sp",
+   "full": "Sensitivity / Specificity",
+   "ja": "感度／特異度",
+   "note": "感度＝病気の人を陽性にできる割合、特異度＝病気でない人を陰性にできる割合",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "Sn",
+    "Sp"
+   ]
+  },
+  {
+   "abbr": "STRICTA",
+   "full": "Standards for Reporting Interventions in Clinical Trials of Acupuncture",
+   "ja": "鍼臨床試験の報告基準",
+   "note": "CONSORTの鍼版。経穴・刺入深度・回数などの記載を求める",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "STRICTA"
+   ]
+  },
+  {
+   "abbr": "YBT / SEBT",
+   "full": "Y-Balance Test / Star Excursion Balance Test",
+   "ja": "Yバランステスト／スターエクスカーションバランステスト",
+   "note": "片脚で立ち、反対の脚をどれだけ遠くへ伸ばせるか。動的バランスの評価",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "YBT",
+    "SEBT"
+   ]
+  }
+ ]
+}

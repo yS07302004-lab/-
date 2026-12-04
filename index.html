@@ -81,6 +81,23 @@
   .urlrow .add { flex:0 0 auto; }
   details { margin-top:12px; } details summary { cursor:pointer; color:var(--accent); font-size:14px; }
   .btn:disabled { opacity:.6; }
+  .term { text-decoration: underline dotted; text-decoration-color: var(--accent); text-underline-offset: 3px;
+          -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; cursor: help; }
+  .term.pressing { background: var(--accent-soft); border-radius: 4px; }
+  .hint { font-size: 12px; color: var(--sub); margin-top: 6px; }
+  #gloss { position: fixed; inset: 0; z-index: 50; display: none; background: rgba(0,0,0,.35); }
+  #gloss.on { display: block; }
+  #gloss .sheet { position: absolute; left: 0; right: 0; bottom: 0; max-height: 70vh; overflow-y: auto;
+          background: var(--card); color: var(--text); border-radius: 16px 16px 0 0; padding: 16px 16px calc(20px + env(safe-area-inset-bottom));
+          box-shadow: 0 -4px 20px rgba(0,0,0,.2); max-width: 720px; margin: 0 auto; }
+  #gloss .ab { font-size: 22px; font-weight: 700; color: var(--accent); }
+  #gloss .def { border-top: 1px solid var(--line); padding-top: 10px; margin-top: 10px; }
+  #gloss .def:first-of-type { border-top: none; margin-top: 4px; padding-top: 0; }
+  #gloss .full { font-size: 14px; color: var(--sub); }
+  #gloss .ja { font-size: 17px; font-weight: 600; margin-top: 2px; }
+  #gloss .note { font-size: 15px; margin-top: 6px; }
+  #gloss .sec { font-size: 11px; color: var(--sub); margin-top: 6px; }
+  #gloss .x { float: right; border: none; background: none; font-size: 22px; color: var(--sub); cursor: pointer; }
 </style>
 </head>
 <body>
@@ -101,6 +118,7 @@
   <div id="banner"></div>
 </header>
 <main id="app"></main>
+<div id="gloss" role="dialog" aria-modal="true"><div class="sheet" id="glossSheet"></div></div>
 
 <script>
 const DAYS = [
@@ -230,7 +248,76 @@ function allPapers() {
     .sort((a, b) => String(b.date).localeCompare(String(a.date)) || (!!a.mine === !!b.mine ? 0 : a.mine ? 1 : -1) || ((a.no || 0) - (b.no || 0)) || String(b.id).localeCompare(String(a.id)));
 }
 
+/* ---------- 略語の辞書（長押しで意味を表示） ---------- */
+const gloss = { map: new Map(), re: null };
+async function loadGlossary() {
+  try {
+    const r = await fetch("glossary.json?t=" + Date.now());
+    const terms = (await r.json()).terms || [];
+    for (const t of terms) for (const k of t.keys || []) {
+      if (!k) continue;
+      const list = gloss.map.get(k) || [];
+      if (!list.some(x => x.full === t.full && x.ja === t.ja)) list.push(t);
+      gloss.map.set(k, list);
+    }
+    const keys = [...gloss.map.keys()].sort((a, b) => b.length - a.length)
+      .map(k => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    if (keys.length) gloss.re = new RegExp(`(^|[^A-Za-z])(${keys.join("|")})(?![A-Za-z0-9])`, "g");
+  } catch { gloss.re = null; }
+}
+// 文字列をエスケープしつつ、辞書にある略語を長押しできる要素に変える
+function termify(s) {
+  s = String(s ?? "");
+  if (!gloss.re) return esc(s);
+  let out = "", last = 0, m;
+  gloss.re.lastIndex = 0;
+  while ((m = gloss.re.exec(s))) {
+    const start = m.index + m[1].length;
+    // 「SR＆MA」「SR・MA」の MA はメタ分析に決める
+    const pick = m[2] === "MA" && /SR\s*[&＆・\/／]?\s*$/.test(s.slice(Math.max(0, start - 4), start)) ? ' data-full="Meta-Analysis"' : "";
+    out += esc(s.slice(last, start)) + `<span class="term" data-term="${esc(m[2])}"${pick}>${esc(m[2])}</span>`;
+    last = start + m[2].length;
+    gloss.re.lastIndex = last;
+  }
+  return out + esc(s.slice(last));
+}
+function showGloss(key, full) {
+  let list = gloss.map.get(key);
+  if (list && full) list = list.filter(t => t.full === full).length ? list.filter(t => t.full === full) : list;
+  if (!list) return;
+  $("#glossSheet").innerHTML = `<button class="x" id="glossX" aria-label="閉じる">×</button>
+    <div class="ab">${esc(key)}</div>
+    ${list.length > 1 ? '<div class="hint">分野によって意味が違います。文脈で読み分けてください。</div>' : ""}
+    ${list.map(t => `<div class="def">
+      <div class="full">${esc(t.full)}</div>
+      <div class="ja">${esc(t.ja)}</div>
+      <div class="note">${esc(t.note)}</div>
+      <div class="sec">分類：${esc(t.section)}</div></div>`).join("")}`;
+  $("#gloss").classList.add("on");
+  $("#glossX").onclick = hideGloss;
+}
+function hideGloss() { $("#gloss").classList.remove("on"); }
+(function setupLongPress() {
+  let timer = null, startX = 0, startY = 0, el = null;
+  const cancel = () => { clearTimeout(timer); timer = null; if (el) el.classList.remove("pressing"); el = null; };
+  document.addEventListener("pointerdown", (e) => {
+    const t = e.target.closest && e.target.closest(".term");
+    if (!t) return;
+    cancel(); el = t; startX = e.clientX; startY = e.clientY;
+    t.classList.add("pressing");
+    timer = setTimeout(() => { const k = t.dataset.term, f = t.dataset.full; cancel(); showGloss(k, f); }, 450);
+  });
+  document.addEventListener("pointermove", (e) => {
+    if (timer && (Math.abs(e.clientX - startX) > 10 || Math.abs(e.clientY - startY) > 10)) cancel();
+  });
+  ["pointerup", "pointercancel", "scroll"].forEach(ev => document.addEventListener(ev, cancel, true));
+  document.addEventListener("contextmenu", (e) => { if (e.target.closest && e.target.closest(".term")) e.preventDefault(); });
+  document.getElementById("gloss").addEventListener("click", (e) => { if (e.target.id === "gloss") hideGloss(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") hideGloss(); });
+})();
+
 async function load() {
+  await loadGlossary();
   try {
     const res = await fetch("papers.json?t=" + Date.now());
     state.papers = (await res.json()).papers || [];
@@ -301,9 +388,9 @@ function oppSection(p) {
   const body = s.status === "あり"
     ? (s.items || []).map(it => `<div class="opp-item">
         <a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">${esc(it.title)} ↗</a>
-        <p>${esc(it.point)}</p></div>`).join("") +
-      (s.interpretation ? `<div class="opp-item"><strong>現時点の解釈</strong><p>${esc(s.interpretation)}</p></div>` : "")
-    : `<p class="muted">${s.status === "なし" ? "反対の研究は見つからず" + (s.searched ? `（検索範囲：${esc(s.searched)}）` : "") : "未調査（アーカイブ開始前の配信分）"}</p>`;
+        <p>${termify(it.point)}</p></div>`).join("") +
+      (s.interpretation ? `<div class="opp-item"><strong>現時点の解釈</strong><p>${termify(s.interpretation)}</p></div>` : "")
+    : `<p class="muted">${s.status === "なし" ? "反対の研究は見つからず" + (s.searched ? `（検索範囲：${termify(s.searched)}）` : "") : "未調査（アーカイブ開始前の配信分）"}</p>`;
   return `<section class="opp"><h3>⚖️ 反対意見・異なる結果（${esc(s.status)}）</h3>${body}</section>`;
 }
 
@@ -312,7 +399,7 @@ function renderDetail(id) {
   if (!p) { location.hash = ""; return; }
   $("#hdr").style.display = "none";
   window.scrollTo(0, 0);
-  const block = (title, body, cls = "") => body ? `<section class="${cls}"><h3>${title}</h3><p>${esc(body)}</p></section>` : "";
+  const block = (title, body, cls = "") => body ? `<section class="${cls}"><h3>${title}</h3><p>${termify(body)}</p></section>` : "";
   const url = safeUrl(p.url);
   const head = p.mine ? `${esc(p.date)}（${esc(realWeekday(p.date))}）・${esc(p.theme)}` : `${esc(p.date)}（${esc(p.weekday)}・${esc(p.theme)}）`;
   const pending = p.mine && p.needsFill ? "（翌朝の定期タスクで、日本語訳・要約・反対意見が入ります）" : "";
@@ -322,11 +409,12 @@ function renderDetail(id) {
       <span>${head}</span>
       ${p.mine ? '<span class="tag mine">✍️自分で追加</span>' : ""}
       ${p.unsynced ? '<span class="tag wait">📱この端末だけ</span>' : ""}
-      ${p.design ? `<span class="tag">${esc(p.design)}</span>` : ""}${p.challenge ? '<span class="tag fire">🔥挑戦枠</span>' : ""}
+      ${p.design ? `<span class="tag">${termify(p.design)}</span>` : ""}${p.challenge ? '<span class="tag fire">🔥挑戦枠</span>' : ""}
     </div>
-    <h2>${esc(titleOf(p))}</h2>
+    <h2>${termify(titleOf(p))}</h2>
     <div class="en">${p.titleJa ? esc(p.titleEn) : ""}${p.journal ? `${p.titleJa && p.titleEn ? " ／ " : ""}${esc(p.journal)}` : ""}${p.year ? `（${esc(p.year)}）` : ""}</div>
-    ${p.related ? `<p class="muted" style="font-size:13px">🔗 ${esc(p.related)}</p>` : ""}
+    ${gloss.re ? '<div class="hint">💡 点線の略語は長押しすると意味が出ます</div>' : ""}
+    ${p.related ? `<p class="muted" style="font-size:13px">🔗 ${termify(p.related)}</p>` : ""}
     ${block("ざっくり結論", p.summary || (p.mine ? pending : "（アーカイブ開始前の配信分のため要約なし）"))}
     ${block("臨床でどう使えるか", p.clinical)}
     ${block("限界・注意点", p.limitations)}
@@ -506,6 +594,7 @@ function renderSettings() {
 }
 
 function route() {
+  hideGloss();
   const h = location.hash;
   let m;
   if (h === "#/add") renderForm(null);
