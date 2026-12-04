@@ -1047,7 +1047,8 @@
    "note": "1回だけ持ち上げられる最大重量。「70%1RM」のように使う",
    "section": "運動・スポーツ科学",
    "keys": [
-    "1RM"
+    "1RM",
+    "RM"
    ]
   },
   {
@@ -1541,6 +1542,244 @@
     "YBT",
     "SEBT"
    ]
+  },
+  {
+   "abbr": "AMSTAR 2",
+   "full": "A MeaSurement Tool to Assess systematic Reviews 2",
+   "ja": "SRの質の評価ツール",
+   "note": "SR自体の信頼性を「高・中・低・極めて低い」の4段階で評価する",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "AMSTAR 2",
+    "AMSTAR"
+   ]
+  },
+  {
+   "abbr": "IRR",
+   "full": "Incidence Rate Ratio",
+   "ja": "発生率比",
+   "note": "一定期間・練習量あたりの発生率の比。0.65なら発生率が35%低い",
+   "section": "統計・結果の数値",
+   "keys": [
+    "IRR"
+   ]
+  },
+  {
+   "abbr": "ATRS",
+   "full": "Achilles tendon Total Rupture Score",
+   "ja": "アキレス腱断裂スコア",
+   "note": "アキレス腱断裂後の症状と活動を患者が答える。0〜100点で高いほど良い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "ATRS"
+   ]
+  },
+  {
+   "abbr": "FreBAQ",
+   "full": "Fremantle Back Awareness Questionnaire",
+   "ja": "フリーマントル腰部知覚質問票",
+   "note": "自分の腰の形・位置の感じ方の乱れを測る。高いほど乱れが強い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "FreBAQ"
+   ]
+  },
+  {
+   "abbr": "HIT-6",
+   "full": "Headache Impact Test-6",
+   "ja": "頭痛影響度テスト",
+   "note": "頭痛が生活に与える影響を6問で測る。36〜78点で高いほど影響が大きい",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "HIT-6"
+   ]
+  },
+  {
+   "abbr": "PROMIS",
+   "full": "Patient-Reported Outcomes Measurement Information System",
+   "ja": "患者報告アウトカム測定システム",
+   "note": "米国NIHが作った標準化された問診票の体系。上肢機能・痛みなど項目ごとにTスコア（平均50）で表す",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PROMIS"
+   ]
+  },
+  {
+   "abbr": "PRWE",
+   "full": "Patient-Rated Wrist Evaluation",
+   "ja": "患者による手関節評価",
+   "note": "手関節の痛みと機能。0〜100点で高いほど悪い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PRWE"
+   ]
+  },
+  {
+   "abbr": "PSQI",
+   "full": "Pittsburgh Sleep Quality Index",
+   "ja": "ピッツバーグ睡眠質問票",
+   "note": "睡眠の質。0〜21点で高いほど悪く、5点超が睡眠障害の目安",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PSQI"
+   ]
+  },
+  {
+   "abbr": "SPADI",
+   "full": "Shoulder Pain and Disability Index",
+   "ja": "肩痛・機能障害指数",
+   "note": "肩の痛みと生活の障害。0〜100で高いほど悪い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "SPADI"
+   ]
+  },
+  {
+   "abbr": "STAI",
+   "full": "State-Trait Anxiety Inventory",
+   "ja": "状態・特性不安検査",
+   "note": "今の不安（状態不安）と性格としての不安（特性不安）を測る。高いほど不安が強い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "STAI"
+   ]
+  },
+  {
+   "abbr": "GIRD",
+   "full": "Glenohumeral Internal Rotation Deficit",
+   "ja": "肩甲上腕関節の内旋制限",
+   "note": "投球側の肩の内旋が反対側より狭い状態。投球障害との関連は議論が続いている",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "GIRD"
+   ]
+  },
+  {
+   "abbr": "MI",
+   "full": "Minimally Invasive (surgery)",
+   "ja": "低侵襲手術",
+   "note": "小さな切開で行う手術。※循環器では Myocardial Infarction（心筋梗塞）の略",
+   "section": "治療・介入",
+   "keys": [
+    "MI"
+   ]
+  },
+  {
+   "abbr": "OLP",
+   "full": "Open-Label Placebo",
+   "ja": "オープンラベル・プラセボ",
+   "note": "「これは偽薬です」と伝えたうえで使うプラセボ",
+   "section": "治療・介入",
+   "keys": [
+    "OLP"
+   ]
+  },
+  {
+   "abbr": "ORIF",
+   "full": "Open Reduction and Internal Fixation",
+   "ja": "観血的整復内固定術",
+   "note": "切開して骨を整え、プレートやスクリューで固定する手術",
+   "section": "治療・介入",
+   "keys": [
+    "ORIF"
+   ]
+  },
+  {
+   "abbr": "PRT",
+   "full": "Pain Reprocessing Therapy",
+   "ja": "痛み再処理療法",
+   "note": "痛みを「危険ではなく脳が作っているもの」と捉え直させる心理療法",
+   "section": "治療・介入",
+   "keys": [
+    "PRT"
+   ]
+  },
+  {
+   "abbr": "SSM",
+   "full": "(Clinician-)Supported Self-Management",
+   "ja": "支援型セルフマネジメント",
+   "note": "臨床家が支えながら、患者が自分で痛みに対処する力を育てる介入",
+   "section": "治療・介入",
+   "keys": [
+    "SSM"
+   ]
+  },
+  {
+   "abbr": "TSM",
+   "full": "Thoracic Spine Manipulation",
+   "ja": "胸椎マニピュレーション",
+   "note": "胸椎へのスラスト手技。頸部痛の治療に使われる",
+   "section": "治療・介入",
+   "keys": [
+    "TSM"
+   ]
+  },
+  {
+   "abbr": "AE",
+   "full": "Athlete Exposure",
+   "ja": "競技曝露（練習・試合1回分の参加）",
+   "note": "傷害発生率の分母。「1000AEあたり◯件」のように使う。※安全性の論文では Adverse Event（有害事象）の略",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "AE"
+   ]
+  },
+  {
+   "abbr": "FMS",
+   "full": "Functional Movement Screen",
+   "ja": "ファンクショナル・ムーブメント・スクリーン",
+   "note": "7種類の動作を各0〜3点で採点（合計21点）。14点以下を要注意とすることが多い",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "FMS"
+   ]
+  },
+  {
+   "abbr": "CPR",
+   "full": "Clinical Prediction Rule",
+   "ja": "臨床予測ルール",
+   "note": "当てはまる項目の数で、治療が効きやすい人や疾患の有無を予測する基準。※救急では心肺蘇生の略",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "CPR"
+   ]
   }
+ ],
+ "ignore": [
+  "ACR",
+  "AJSM",
+  "BJGP",
+  "BJSM",
+  "BMC",
+  "BMJ",
+  "CD003008",
+  "CD004376",
+  "COVID-19",
+  "CRAFFT",
+  "Cochrane",
+  "DOI",
+  "FIFA",
+  "GERAC",
+  "GSK",
+  "JAMA",
+  "JOSPT",
+  "MIMS",
+  "MOA",
+  "NEJM",
+  "NEJMoa2108447",
+  "NIH",
+  "OJSM",
+  "ONE",
+  "OrthoEvidence",
+  "PACBACK",
+  "PLoS",
+  "PMCID",
+  "PMID",
+  "PainScience",
+  "PubMed",
+  "RESOLVE",
+  "RMD",
+  "SNS",
+  "VOLCON"
  ]
 }

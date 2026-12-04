@@ -274,7 +274,10 @@ function termify(s) {
   while ((m = gloss.re.exec(s))) {
     const start = m.index + m[1].length;
     // 「SR＆MA」「SR・MA」の MA はメタ分析に決める
-    const pick = m[2] === "MA" && /SR\s*[&＆・\/／]?\s*$/.test(s.slice(Math.max(0, start - 4), start)) ? ' data-full="Meta-Analysis"' : "";
+    // 「1000AE」のように数字の直後の AE は Athlete Exposure に決める
+    const before = s.slice(Math.max(0, start - 4), start);
+    const pick = m[2] === "MA" && /SR\s*[&＆・\/／]?\s*$/.test(before) ? ' data-full="Meta-Analysis"'
+      : m[2] === "AE" && /\d\s*$/.test(before) ? ' data-full="Athlete Exposure"' : "";
     out += esc(s.slice(last, start)) + `<span class="term" data-term="${esc(m[2])}"${pick}>${esc(m[2])}</span>`;
     last = start + m[2].length;
     gloss.re.lastIndex = last;
