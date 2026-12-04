@@ -262,7 +262,7 @@ async function loadGlossary() {
     }
     const keys = [...gloss.map.keys()].sort((a, b) => b.length - a.length)
       .map(k => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-    if (keys.length) gloss.re = new RegExp(`(^|[^A-Za-z])(${keys.join("|")})(?![A-Za-z0-9])`, "g");
+    if (keys.length) gloss.re = new RegExp(`(^|[^A-Za-z])(${keys.join("|")})(?![A-Za-z])`, "g");
   } catch { gloss.re = null; }
 }
 // 文字列をエスケープしつつ、辞書にある略語を長押しできる要素に変える
