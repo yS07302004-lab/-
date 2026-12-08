@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2026-12-09-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-09",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "手術しない上腕骨近位端骨折：早く動かし始めるか、3〜4週固定してからか",
+      "titleEn": "Early versus delayed mobilisation for non-surgically treated proximal humerus fractures: a systematic review and meta-analysis of randomised trials",
+      "journal": "BMC Musculoskeletal Disorders",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40016664/",
+      "summary": "SR&MA、6RCT、n=470。受傷1週以内に動かし始めると、3か月時点の機能が少し良い（SMD 0.4、95%CI 0.1〜0.7）。6・12か月では差なし。痛みと合併症も差なし。骨片の再転位はOR 3.5だが、95%CIが0.7〜18.2と広く、はっきりしない。",
+      "clinical": "保存療法の上腕骨近位端骨折では「長く固定しすぎない」方向が支持される。ただし、早く動かして得られるのは「回復が少し早い」程度と説明するのが正確。",
+      "limitations": "6試験と少なく、骨折型ごとの解析ができていない。Constant score（肩機能の点数）の差はMCIDに届かない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "コクランのSR（2022）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35727196/",
+            "point": "同じ比較について「単一試験に頼るため、確実性は非常に低い」としている。また1年後の機能は早期群が良いと書いており、今回のMA（12か月で差なし）と食い違う。"
+          }
+        ],
+        "interpretation": "今回のMAのほうが新しく試験数も多いが、再転位の不確かさは残る。「早期運動は安全そうで短期的に少し有利。転位しやすい骨折型かどうかは個別に判断」が妥当。"
+      }
+    },
+    {
+      "id": "2026-12-09-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-09",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "急性足関節捻挫のアイシング：10分×2回の間欠法と20分連続の比較",
+      "titleEn": "Cryotherapy for acute ankle sprains: a randomised controlled study of two different icing protocols",
+      "journal": "BJSM",
+      "year": "2006",
+      "design": "RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16611722/",
+      "summary": "RCT（二重盲検の条件とされる）、n=89（スポーツ選手44人と一般45人）。「10分冷やす→10分休む→10分冷やす」を2時間ごとに72時間続けた群は、20分連続の群より1週目の動作時の痛みが低かった。機能・腫れ・安静時痛は差なし。",
+      "clinical": "アイシングの役割は「初期の痛みを和らげる」程度と考える。指導するなら10-10-10の間欠法が一案。腫れが早く引く、早く復帰できるとまでは言えない。",
+      "limitations": "検出力（本当の差を見つける力）が0.68と低く、差を見逃している可能性がある。軽度〜中等度の捻挫に限られる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "同じ著者らによるアイシングのSR（22RCT）の解説記事",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC522152/",
+            "point": "試験の質が低い（PEDro平均3.4点）こと、また競技復帰への効果は不明とされている。"
+          }
+        ],
+        "interpretation": "どちらも根拠は弱い。「氷は痛みを和らげるための補助で、治療の中心は運動療法」が妥当。"
+      }
+    },
+    {
+      "id": "2026-12-09-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-09",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "安定型の足関節外果骨折（Weber B型）：固定は6週でなく3週でよいか",
+      "titleEn": "Three week versus six week immobilisation for stable Weber B type ankle fractures: randomised, multicentre, non-inferiority clinical trial",
+      "journal": "BMJ",
+      "year": "2019",
+      "design": "非劣性RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30674451/",
+      "summary": "非劣性RCT、n=247（6週ギプス・3週ギプス・3週装具の3群）。1年後のOMAS（Olerud-Molander足関節スコア：足関節の症状と機能を0〜100点で評価）は、3週ギプス・3週装具とも6週ギプスに劣らなかった。骨癒合率は全体で99.2%。足関節の適合性（関節面のずれ）が悪くなった人はいなかった。",
+      "clinical": "外旋ストレステストで「安定」と確認できたWeber B型なら、長期固定は必須ではない。固定期間を決めるときの根拠として使える。",
+      "limitations": "偽関節（骨がつかない状態）2例は、どちらも3週ギプス群だった。DVT（深部静脈血栓症）や合併症を比べるには検出力が足りない。",
+      "whyChallenge": "「骨折＝6週固定」という慣習が、どこまで根拠に基づいているかを問い直せるから。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "重力ストレスで不安定と出るWeber B型を対象にしたRCTのプロトコル",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37725035/",
+            "point": "著者自身が「非劣性の基準−8.8点には議論がある（本当の差と言える最小の差は12点という報告もある）」と書いている。重力ストレスで不安定と出るWeber B型は対象外で、その扱いは今も検証中。"
+          },
+          {
+            "title": "pancake試験（小規模RCT、n=50）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37658912/",
+            "point": "より早期の荷重を支持：歩行ブーツで荷重を許可した群は6週時点の機能が良好。"
+          }
+        ],
+        "interpretation": "「安定型に限れば短縮は支持される。安定性の評価が前提」が妥当。"
+      }
+    },
+    {
       "id": "2026-12-04-1",
       "no": 1,
       "challenge": false,
