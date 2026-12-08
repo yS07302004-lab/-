@@ -1743,6 +1743,26 @@
    "keys": [
     "CPR"
    ]
+  },
+  {
+   "abbr": "OMAS",
+   "full": "Olerud-Molander Ankle Score",
+   "ja": "オレルード・モランダー足関節スコア",
+   "note": "足関節骨折後の症状と機能を患者が答える。0〜100点で高いほど良い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "OMAS"
+   ]
+  },
+  {
+   "abbr": "DVT",
+   "full": "Deep Vein Thrombosis",
+   "ja": "深部静脈血栓症",
+   "note": "脚などの深い静脈に血の塊ができる。骨折後の固定や安静で起こりやすい",
+   "section": "疾患・部位・解剖",
+   "keys": [
+    "DVT"
+   ]
   }
  ],
  "ignore": [
@@ -1770,6 +1790,7 @@
   "NIH",
   "OJSM",
   "ONE",
+  "Olerud-Molander",
   "OrthoEvidence",
   "PACBACK",
   "PLoS",
