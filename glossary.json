@@ -1763,6 +1763,26 @@
    "keys": [
     "DVT"
    ]
+  },
+  {
+   "abbr": "TSA",
+   "full": "Trial Sequential Analysis",
+   "ja": "逐次解析",
+   "note": "メタ分析で、結論を出すのに十分な人数が集まったかを確かめる方法。必要な人数を超えていれば、試験を増やしても結論が変わりにくい",
+   "section": "統計・結果の数値",
+   "keys": [
+    "TSA"
+   ]
+  },
+  {
+   "abbr": "ACSM",
+   "full": "American College of Sports Medicine",
+   "ja": "アメリカスポーツ医学会",
+   "note": "運動処方やトレーニングの指針（ポジションスタンド）を出している学会。そのガイドラインは運動指導の基準としてよく引用される",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "ACSM"
+   ]
   }
  ],
  "ignore": [

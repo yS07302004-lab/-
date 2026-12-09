@@ -122,6 +122,328 @@
       }
     },
     {
+      "id": "2026-12-08-1",
+      "date": "2026-12-08",
+      "no": 1,
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "challenge": false,
+      "titleJa": "痛みに対するマッサージ療法のエビデンスマップ（2018〜2023）",
+      "titleEn": "Use of Massage Therapy for Pain, 2018-2023: A Systematic Review",
+      "journal": "JAMA Netw Open",
+      "year": "2024",
+      "design": "エビデンスマップ",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39008297/",
+      "summary": "マッサージ療法と痛みのSRを129本見つけ、確実性を正式に評価していた17本（13疾患）を整理した。確実性「高」の結論は0、「中」は7つだけで、残りはすべて「低」か「非常に低い」だった。「中」の結論はすべてマッサージが痛みに良い方向だった。ほかの積極的な治療より優れるという、確実性の高い結論はほとんどなかった。",
+      "clinical": "マッサージは痛みを和らげる選択肢になるが、ほかの治療より優れるとは言えない。施術の効果は「補助として」説明する。",
+      "limitations": "スポーツマッサージ、フォームローラーなどの自己マッサージは対象外。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "成人の心身の健康に対する徒手療法のSR・MA（Front Psychol 2026、88RCT）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42272727/",
+            "point": "痛み・血圧・睡眠・不安など幅広い項目でマッサージなどの徒手療法が改善したと報告している（著者自身は予備的と評価）。"
+          }
+        ],
+        "interpretation": "幅広く効くとする報告もあるが、確実性を厳しく評価したこのマップのほうが慎重で信頼できる。"
+      }
+    },
+    {
+      "id": "2026-12-08-2",
+      "date": "2026-12-08",
+      "no": 2,
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "challenge": false,
+      "titleJa": "運動後のリカバリー方法の比較：SR・MA",
+      "titleEn": "An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis",
+      "journal": "Front Physiol",
+      "year": "2018",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29755363/",
+      "summary": "99研究。アクティブリカバリー、マッサージ、コンプレッションウェア、水中浸漬、交代浴、寒冷療法で、遅発性筋痛（DOMS）が小〜大きく減った（g −0.40〜−2.26）。マッサージがDOMSと疲労感の回復に最も効果的だった。炎症の指標（CK、IL-6、CRP）を下げるのは、マッサージと寒冷が最も強かった。",
+      "clinical": "試合や練習後のケアとして、マッサージは筋肉痛や疲労感を和らげる根拠になる。",
+      "limitations": "主観的な指標が中心で、パフォーマンスの回復までは示していない。研究ごとに方法がばらばら。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Davis ら（BMJ Open Sport Exerc Med 2020、スポーツマッサージのSR・MA、29研究）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32426160/",
+            "point": "マッサージで筋力・ジャンプ・スプリント・持久力・疲労は改善しなかった。柔軟性とDOMSにだけ、小さいが有意な改善があった。"
+          }
+        ],
+        "interpretation": "マッサージは筋肉痛や疲労感を和らげるが、次のパフォーマンスを上げるとまでは言えない。"
+      }
+    },
+    {
+      "id": "2026-12-08-3",
+      "date": "2026-12-08",
+      "no": 3,
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "challenge": true,
+      "titleJa": "徒手療法の効果を大きく見せてしまう研究デザイン：スコーピングレビュー",
+      "titleEn": "Evaluating Manual Therapy in Musculoskeletal Pain: Why Certain Trial Designs May Overestimate Effectiveness-A Scoping Review",
+      "journal": "Eur J Pain",
+      "year": "2025",
+      "design": "スコーピングレビュー",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41231078/",
+      "summary": "「A（運動療法など）」と「A＋徒手療法」を比べるデザインのRCT 95件を集めた。このデザインは、徒手療法そのものの効果や文脈効果を切り分けられない。長期の効果はなく、中期もまれ。約半数で直後〜短期に有意差があったが、臨床的な意味は小さかった。質の低い研究ほど有意差を報告しやすかった（85% 対 50%）。",
+      "clinical": "「運動＋手技」が「運動だけ」より良いという論文を読むときは、手技の効果ではなく、上乗せされた時間・関わり・期待の効果かもしれないと考える。",
+      "limitations": "スコーピングレビューで、効果量の統合はしていない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "膝OAで運動療法に徒手療法を上乗せする効果のSR・MA（Eur J Pain 2026、29RCT）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42885413/",
+            "point": "短期〜中期の痛みと機能は上乗せで改善したが、長期では差がなかった。"
+          }
+        ],
+        "interpretation": "上乗せの効果は短期に限られる点で、どちらの研究も一致している。短期の補助としては使えるが、長期の効果を期待しすぎないのが妥当。"
+      },
+      "whyChallenge": "自分の施術の効果を示す研究の「デザインのくせ」を知り、論文を読むときの見方が変わるから。"
+    },
+    {
+      "id": "2026-12-07-1",
+      "date": "2026-12-07",
+      "no": 1,
+      "weekday": "月",
+      "theme": "鍼灸",
+      "challenge": false,
+      "titleJa": "椎間板ヘルニアによる慢性坐骨神経痛への鍼とシャム鍼の比較：RCT",
+      "titleEn": "Acupuncture vs Sham Acupuncture for Chronic Sciatica From Herniated Disk: A Randomized Clinical Trial",
+      "journal": "JAMA Intern Med",
+      "year": "2024",
+      "design": "シャム対照RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39401008/",
+      "summary": "中国6施設のRCT、216人（解析）。4週で10回の鍼は、シャム鍼より4週時点の下肢痛（VAS 30.8mm減 対 14.9mm減、差 −16.0mm）と機能障害（ODI 差 −8.1点）を改善した。差は2週目から現れ、52週まで続いた。重い有害事象はなかった。",
+      "clinical": "椎間板ヘルニアによる慢性坐骨神経痛に、鍼を選択肢の一つとして勧める根拠になる。",
+      "limitations": "中国の施設のみ。シャムとの差が大きく、ほかの試験と比べて大きめに出ている可能性がある。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Cherkin 2009 鍼・シミュレーション鍼・通常医療のRCT（Arch Intern Med）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19433697/",
+            "point": "慢性腰痛638人では、本物の鍼と皮膚を貫かないシミュレーション鍼の改善がほぼ同じだった。"
+          }
+        ],
+        "interpretation": "坐骨神経痛に限ると、シャムを上回る結果が出ている。ただ、腰痛ではシャムと差がない大規模試験もあり、今回の大きな差がほかの国でも再現されるかを見る必要がある。"
+      }
+    },
+    {
+      "id": "2026-12-07-2",
+      "date": "2026-12-07",
+      "no": 2,
+      "weekday": "月",
+      "theme": "鍼灸",
+      "challenge": false,
+      "titleJa": "頸部痛への鍼：SR・MA＋逐次解析（TSA）",
+      "titleEn": "Effectiveness of Acupuncture for Neck Pain: Systematic Review and Meta-analysis with Trial Sequential Analysis",
+      "journal": "J Pain Res",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41322280/",
+      "summary": "26試験・3,520人（半数がバイアスのリスク低）。鍼は、効果のない対照と比べて痛みを減らし（MD −1.26、0〜10点）、機能障害も改善した（MD −6.52）。逐次解析では、これ以上試験を増やさなくても結論が変わらないだけの人数に達していた。",
+      "clinical": "頸部痛に鍼を選択肢として説明できる。特にほかの治療で効果が不十分な人に。",
+      "limitations": "確実性は非常に低〜中等度で、異質性が大きい。「効果のない対照」にはシャム以外も含まれる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Fang ら（Curr Pain Headache Rep 2024、18RCT）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38856887/",
+            "point": "治療後3か月の時点では、鍼とシャム鍼の痛みに有意差はなかった（機能は鍼が良かった）。"
+          }
+        ],
+        "interpretation": "鍼なしと比べた効果は一貫しているが、シャムと比べると差は小さいか、ない可能性がある。"
+      }
+    },
+    {
+      "id": "2026-12-07-3",
+      "date": "2026-12-07",
+      "no": 3,
+      "weekday": "月",
+      "theme": "鍼灸",
+      "challenge": true,
+      "titleJa": "運動器の痛みに対する鍼のエビデンスマップ",
+      "titleEn": "Effects of acupuncture on musculoskeletal pain: an evidence map",
+      "journal": "Front Med",
+      "year": "2025",
+      "design": "エビデンスマップ（SR 111本）",
+      "url": "https://doi.org/10.3389/fmed.2025.1575226",
+      "summary": "メタ分析を含むSR 111本を、35の運動器の痛みに分けて整理した。短期的には、ほとんどの比較対象（ほかの治療・何もしない・シャムなど）に対して鍼が良い結果だった。ただし、111本すべてのSRの方法論の質がAMSTAR 2で「低い」か「極めて低い」だった。",
+      "clinical": "鍼がどの疾患で調べられているかの全体像として使える。「効く」という結論の土台になっているSRの質が低い点も、あわせて理解しておく。",
+      "limitations": "SRの質がすべて低いので、結論は弱い。短期の効果が中心。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Madsen 2009 鍼・プラセボ鍼・鍼なしの3群試験のSR（BMJ）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19174438/",
+            "point": "鍼とプラセボ鍼の差はSMD −0.17と小さく、臨床的な意味がなく、バイアスと区別できないと結論した。"
+          }
+        ],
+        "interpretation": "SRの数は多いが質が低く、シャムと比べた差は小さい。「鍼は効く」より「何もしないよりは良いが、どこまでが鍼そのものの効果かは不明」と読むのが妥当。"
+      },
+      "whyChallenge": "「SRが100本以上ある＝確かな根拠」とは限らない、という見方を体験できるから。"
+    },
+    {
+      "id": "2026-12-06-1",
+      "date": "2026-12-06",
+      "no": 1,
+      "weekday": "日",
+      "theme": "自由",
+      "challenge": false,
+      "titleJa": "CONSORT 2025：ランダム化比較試験の報告ガイドラインの改訂",
+      "titleEn": "CONSORT 2025 statement: updated guideline for reporting randomised trials",
+      "journal": "BMJ",
+      "year": "2025",
+      "design": "報告ガイドライン",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40228833/",
+      "summary": "RCTの論文に必ず書くべき項目のチェックリストを、2010年版から改訂した。文献のレビューと317人の3回のデルファイ調査、30人の専門家会議で決めた。7項目を追加、3項目を修正、1項目を削除し、オープンサイエンスの項目を新設。全30項目のチェックリストと参加者の流れ図からなる。",
+      "clinical": "RCTの論文を読むときに、割り付け・盲検化・脱落・有害事象などが書かれているかを確かめるチェックリストとして使える。書かれていない項目は「やっていない可能性」として読む。",
+      "limitations": "報告の質を上げるための基準で、研究自体の質を保証するものではない。",
+      "opposing": {
+        "status": "なし",
+        "searched": "CONSORT 2025 への批判・有効性の研究（PubMed）。報告ガイドラインなので、結論が逆の研究という形の反対意見はない",
+        "items": []
+      }
+    },
+    {
+      "id": "2026-12-06-2",
+      "date": "2026-12-06",
+      "no": 2,
+      "weekday": "日",
+      "theme": "自由",
+      "challenge": false,
+      "titleJa": "患者立脚型アウトカム（PROM）は手術と保存療法の差を見抜けるか：メタ疫学研究",
+      "titleEn": "The sensitivity of patient-reported outcome measures in surgical and non-surgical care: a systematic review and meta-epidemiological evaluation of randomised controlled trials",
+      "journal": "EClinicalMedicine",
+      "year": "2026",
+      "design": "メタ疫学研究",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41660363/",
+      "summary": "運動器疾患で手術と保存療法を比べた129件のRCTを分析。群間差の平均は4.6点で手術が有利、72%の比較で手術群が高かった。シミュレーションでは、10点の差（MCID）を見つけられる確率は平均19%と低かった。点数が満点近くに集まる天井効果のため、多くの試験は差を見逃しやすく、手術の利点を一貫して過小評価している可能性がある。",
+      "clinical": "「手術と保存で差がなかった」という論文を読むときは、評価尺度に天井効果がないか、点数が満点近くに集まっていないかを確かめる。",
+      "limitations": "シミュレーションに基づく推定。手術に有利な方向の解釈なので、保存療法の価値を否定するものではない。",
+      "opposing": {
+        "status": "なし",
+        "searched": "PROM の天井効果・感度に関する批判（PubMed）。補足：同じグループの別の研究（J Clin Epidemiol 2026、255件のRCT）でも、点数が上限近くに集まるほど群間差を見つけにくいと示されている",
+        "items": []
+      }
+    },
+    {
+      "id": "2026-12-06-3",
+      "date": "2026-12-06",
+      "no": 3,
+      "weekday": "日",
+      "theme": "自由",
+      "challenge": true,
+      "titleJa": "スポーツ科学の研究はどれくらい再現できるか",
+      "titleEn": "Estimating the Replicability of Sports and Exercise Science Research",
+      "journal": "Sports Med",
+      "year": "2025",
+      "design": "再現研究",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40522610/",
+      "summary": "2016〜2021年に一流誌に載ったスポーツ・運動科学の研究25件を、別のチームがやり直した。元の研究と同じ方向に有意で、効果量も同程度という基準をすべて満たしたのは7件（28%）だけだった。やり直すと効果量はかなり小さくなった。元の著者と連絡が取れない、データや報告が不透明、といった障壁も多かった。",
+      "clinical": "1本の研究で「効果あり」と出ても、効果は実際より大きく報告されている可能性がある。複数の研究やSRで確かめられているかを見る習慣をつける。",
+      "limitations": "やり直した研究は25件と少なく、分野全体を代表するとは限らない。",
+      "opposing": {
+        "status": "なし",
+        "searched": "スポーツ科学の再現性への反論（PubMed）。補足：J Sports Sci 2023 の研究でも、同誌の論文には出版バイアスの兆候があり、平均の検出力は53%と低かった",
+        "items": []
+      },
+      "whyChallenge": "「論文に書いてあるから正しい」という前提を揺さぶり、どの研究をどこまで信じるかを考えるきっかけになるから。"
+    },
+    {
+      "id": "2026-12-05-1",
+      "date": "2026-12-05",
+      "no": 1,
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "challenge": false,
+      "titleJa": "健康な成人のレジスタンストレーニング処方：ACSMポジションスタンド（レビューのレビュー）",
+      "titleEn": "American College of Sports Medicine Position Stand. Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults: An Overview of Reviews",
+      "journal": "Med Sci Sports Exerc",
+      "year": "2026",
+      "design": "オーバービュー（SR 137本）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
+      "summary": "137本のSR（3万人超）をまとめた、ACSMの2009年版の改訂。運動しない場合と比べて、筋トレは筋力・筋肥大・パワー・持久力・歩行速度・バランスなどを改善した。筋力は高負荷（1RMの80%以上）・全可動域・2〜3セット・セッションの最初・週2回以上で伸びやすい。筋肥大は週10セット以上とエキセントリックの過負荷で大きくなる。限界まで追い込むか、器具の種類、テンポ、BFR、ピリオダイゼーションは一貫した差がなかった。",
+      "clinical": "細かい条件より「続けて少しずつ負荷を上げる」ことが基本。目的別に、筋力なら高負荷・2〜3セット、筋肥大なら週10セット以上、と処方の目安にできる。",
+      "limitations": "健康な成人が対象で、高齢者・疾患のある人・子どもには直接当てはめにくい。元のSRの質や重なりの影響を受ける。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "D'Souza ら（BJSM 2023、ベイズ型NMA、筋肥大119研究）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37414459/",
+            "point": "どの処方でも筋肥大は同じくらいで、量（セット数）による差ははっきりしなかった。"
+          }
+        ],
+        "interpretation": "筋肥大で「量を増やすほど良い」かは、まとめ方で結論が分かれる。一般の人には続けられる量で十分、筋肥大を最大にしたい人は週10セット以上を目安、と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-05-2",
+      "date": "2026-12-05",
+      "no": 2,
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "challenge": false,
+      "titleJa": "思春期のチームスポーツ選手へのプライオメトリクスの効果：SR・MA",
+      "titleEn": "The effects of plyometric training on physical fitness in adolescent team sports: a systematic review and meta-analysis",
+      "journal": "Front Physiol",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41647156/",
+      "summary": "31研究・1,033人（男子906人）。プライオメトリクスで、カウンタームーブメントジャンプ（ES 0.89）、立ち幅跳び（ES 1.10）、10m以内のスプリント（ES −0.59）、30mスプリント（ES −0.97）、切り返し（ES −0.73）が改善した。16〜19歳で改善が大きく、8〜10週の介入で安定していた。跳ぶ回数を増やしても効果が大きくなるとは限らなかった。",
+      "clinical": "中高生の選手には、週数回・8週程度のジャンプ系トレーニングを入れる根拠になる。回数を増やすより、質と継続を優先する。",
+      "limitations": "男子が中心で女子のデータが少ない。対照群が普段の練習だけの試験が多く、ほかのトレーニングより優れるかはわからない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "サッカー選手のCMJに対するトレーニング方法のネットワークメタ分析（J Sports Sci Med 2026、29RCT）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42713310/",
+            "point": "ジャンプ力の改善は、プライオメトリクス単独より、複合トレーニング（筋トレ＋プライオなど）が最も上位だった。確実性は低〜中等度。"
+          }
+        ],
+        "interpretation": "プライオメトリクスが効くことは一貫しているが、単独で一番とは言えない。筋トレなどと組み合わせる形が現実的。"
+      }
+    },
+    {
+      "id": "2026-12-05-3",
+      "date": "2026-12-05",
+      "no": 3,
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "challenge": true,
+      "titleJa": "静的ストレッチを続けると筋力と筋肥大は起こるか：SR・MA＋メタ回帰",
+      "titleEn": "Effects of Chronic Static Stretching on Maximal Strength and Muscle Hypertrophy: A Systematic Review and Meta-Analysis with Meta-Regression",
+      "journal": "Sports Med Open",
+      "year": "2024",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38637473/",
+      "summary": "42研究・1,318人。静的ストレッチを続けると、最大筋力が小さく上がり（d=0.30）、筋肥大も小さいが有意に起きた（d=0.20）。1回の時間が長い、期間が長い、頻度が高いほど効果が出やすく、少ない量では有意にならなかった。",
+      "clinical": "筋トレができない状況（ケガ・術後など）で、長時間のストレッチが筋力・筋量を保つ補助になる可能性がある。ただし効果は小さく、筋トレの代わりにはなりにくい。",
+      "limitations": "効果は小さく、長時間・高頻度のストレッチが必要。研究ごとに方法がばらばら。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Nunes ら（Clin Physiol Funct Imaging 2020、ストレッチと筋肥大のレビュー）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31984621/",
+            "point": "人のストレッチで筋肥大が見られたのは10研究中3研究だけで、いずれも器具や負荷をかけた強いストレッチだった。自分で伸ばす程度の低い強度では効果がなかった。"
+          }
+        ],
+        "interpretation": "筋肥大を起こすには、かなりの強度と時間が必要。普通のストレッチで筋肉が大きくなると考えるのは早い。"
+      },
+      "whyChallenge": "「ストレッチは柔軟性のため」という常識に対して、筋力・筋肥大にも効くかもしれないという見方で、筋肥大の刺激が何かを考え直せるから。"
+    },
+    {
       "id": "2026-12-04-1",
       "no": 1,
       "challenge": false,
