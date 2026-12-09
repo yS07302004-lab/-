@@ -1783,6 +1783,26 @@
    "keys": [
     "ACSM"
    ]
+  },
+  {
+   "abbr": "PHV",
+   "full": "Peak Height Velocity",
+   "ja": "最大身長発育速度",
+   "note": "思春期に身長が一番速く伸びる時期。骨端症などの成長期のケガが集中しやすく、練習量を調整する目安になる",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "PHV"
+   ]
+  },
+  {
+   "abbr": "IOC",
+   "full": "International Olympic Committee",
+   "ja": "国際オリンピック委員会",
+   "note": "スポーツ医学の合意声明（コンセンサス・ステートメント）やレビューを依頼・発表している。IOCの声明は傷害予防などの指針としてよく引用される",
+   "section": "診断精度・安全性・復帰・その他",
+   "keys": [
+    "IOC"
+   ]
   }
  ],
  "ignore": [
