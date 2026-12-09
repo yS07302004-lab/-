@@ -32,6 +32,101 @@
   },
   "papers": [
     {
+      "id": "2026-12-10-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-10",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "成長・成熟と、エリート育成年代のケガの関係（スコーピングレビュー）",
+      "titleEn": "Associations between growth, maturation and injury in youth athletes engaged in elite pathways: a scoping review",
+      "journal": "British Journal of Sports Medicine（BJSM）",
+      "year": "2024",
+      "design": "スコーピングレビュー",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39209526/",
+      "summary": "スコーピングレビュー（ある分野の研究の全体像を広く整理する総説。効果の統合はしない）、IOCの依頼による。30研究、質の中央値は低め（Downs & Black 14/32点）。成熟が進むほどケガは増える傾向。成長に関係するケガ（骨端症など）は PHV（最大身長発育速度：身長が一番速く伸びる時期）に集中し、下肢では「遠位→近位」の順に起こりやすい。身長・脚長の伸びが速い時期ほどケガが多かった。PHV後は筋・靭帯のケガが増える。早熟か晩熟か（成熟のタイミング）とケガの関係は一貫しなかった。",
+      "clinical": "小学生高学年は PHV の入口。毎月身長を測っておき、急に伸びている子にはジャンプやダッシュの量を一時的に減らす目安にする。踵（シーバー病）→膝（オスグッド）→骨盤の順に痛みが出やすいと考えて問診する。",
+      "limitations": "対象の大半がサッカーの男子。野球や女子のデータはほぼ無い。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Materne 2021（カタールのユースサッカー283人、4シーズンの前向きコホート）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33869641/",
+            "point": "早熟群の全体のケガリスクが高かった（調整HR 1.26、95%CI 1.11〜1.42）。"
+          }
+        ],
+        "interpretation": "単一施設の研究1本に対して、こちらは30研究の総説だが質は低い。「早熟の子は要注意かもしれないが、確定ではない」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-10-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-10",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "オスグッド病の保存療法：何が効くのか分かっていない",
+      "titleEn": "A systematic review on conservative treatment options for OSGOOD-Schlatter disease",
+      "journal": "Physical Therapy in Sport",
+      "year": "2021",
+      "design": "SR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33744766/",
+      "summary": "SR。13研究（RCT 2本＋観察研究など）、747人・937膝。質は低〜中等度（PEDro）。RCT 2本はどちらもデキストロース注射（高濃度ブドウ糖の注射）で、結論が逆。研究がバラバラで MA はできなかった。総説15本で最も多い推奨は活動量の調整（15/15）とストレッチ（13/15）だが、特定の運動療法をシャムや通常ケアと比べた RCT は無い。",
+      "clinical": "「ストレッチで治る」と言い切らず、まずは痛みを目安にした運動量の調整をして、ストレッチや大腿四頭筋の筋トレは「推奨は多いが実証は不十分」として組み合わせる。",
+      "limitations": "検索は2020年1月まで。その後の研究は含まれていない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "デキストロース注射のMA（Rhim 2025）",
+            "url": "https://doi.org/10.3390/diagnostics15101282",
+            "point": "3か月時点で痛みなく競技に復帰できる割合が約2倍（RR 2.11、95%CI 1.12〜3.98）、1年時点の自己評価も改善した。ただし3か月時点の自己評価は差がはっきりせず、異質性が非常に高かった（I² 96%）。"
+          },
+          {
+            "title": "Guldhammer 2019（後ろ向き研究、回答者43人）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31700938/",
+            "point": "「オスグッドは自然に治る」という通説への反論として、4年後でも60.5%に痛みが残っていた。"
+          },
+          {
+            "title": "Rathleff 2020（対照群なしのコホート）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32284945/",
+            "point": "活動量の調整と筋力強化を12週間行い、12か月後に90%が改善した。"
+          }
+        ],
+        "interpretation": "どれも小規模で、「放っておけば治る」とも「これで治る」とも言えないのが現状。活動量の調整と筋力強化は、接骨院でできる現実的な選択肢になる。"
+      }
+    },
+    {
+      "id": "2026-12-10-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-10",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "上腕骨のねじれ（後捻角）は投球障害を予測しない",
+      "titleEn": "The Relationship Between Humeral Torsion and Arm Injury in Baseball Players: A Systematic Review and Meta-analysis",
+      "journal": "Sports Health",
+      "year": "2020",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32027223/",
+      "summary": "SR&MA＋メタ回帰（研究ごとの特徴で結果の違いを説明する解析）。32研究・2,961人、ケガとの関係の解析は5研究・1,406人。エビデンスレベル3。投球側の後捻角はケガの有無で差がなかった（MD 0.17°、95%CI −1.83〜2.18）。左右差も関係しなかった。後捻角は内旋可動域とは関係したが、外旋とは関係しなかった。高校・大学・プロの間で差がなく、後捻の大部分は高校より前にできあがると考えられる。",
+      "clinical": "「内旋が少ない＝危ない」とすぐに決めず、その内旋の少なさが骨の形（後捻）によるものか、軟部組織が硬いせいかを分けて考える。骨の適応は小学〜中学で起こるので、この年代の投球量の管理が大事。",
+      "limitations": "ケガの解析は5研究だけで、投球数を調整していない。",
+      "whyChallenge": "「可動域や骨の形でケガを予測できる」というスクリーニングの前提を揺さぶり、測定値と結果のあいだにあるもの（投球量・部位の違い）に目を向けさせるから。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Noonan 2016（プロ投手255人の前向き研究）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27281279/",
+            "point": "肩をケガした投手は後捻が約4°少なく、肘をケガした投手は逆に約5°多かった。全体では差がなかった（P=.13）。"
+          }
+        ],
+        "interpretation": "肩と肘で逆方向に働くため、まとめて「腕のケガ」として MA すると打ち消し合い、「関係なし」に見えた可能性がある。エビデンスの強さとしては MA が上だが、「部位別なら関係するかもしれない」という解釈が妥当。どちらも小学生のデータではない。"
+      }
+    },
+    {
       "id": "2026-12-09-1",
       "no": 1,
       "challenge": false,
