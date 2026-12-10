@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2026-12-11-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-11",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "段階的エクスポージャーは慢性の運動器痛の「生活の支障」と「動くことへの恐怖」を減らすか",
+      "titleEn": "Effects of Graded Exposure on Functional Improvement, Quality of Life, and Mental Health in Chronic Musculoskeletal Pain: A Systematic Review and Meta-Analysis",
+      "journal": "Journal of Pain Research",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.2147/JPR.S631975",
+      "summary": "SR&MA、8RCT、n=554。GRADEは非常に低い〜中等度。GEP（段階的エクスポージャー：怖くて避けている動作を、恐怖の小さい順に少しずつ実際にやってもらう方法）は、腰痛の支障度ODIでMD −9.99点（95%CI −13.6〜−6.4）と改善。運動恐怖TSKも低下。痛みの強さは尺度によってバラバラで、はっきりしない。",
+      "clinical": "「痛いから前屈しない」「怖くてダッシュしない」患者さんには、痛みゼロを待つより、怖い動作を小さい段階に分けて一緒にやってみるほうが生活の支障は減りやすい。痛みが変わらなくても機能が上がれば前進と説明できる。",
+      "limitations": "8件のみ。追跡は多くが6か月以内。PCS（破局的思考の尺度）の効果は1研究を除くと消えた。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Leeuw ら（2008年）のRCT",
+            "url": "https://cris.maastrichtuniversity.nl/en/publications/exposure-in-vivo-versus-operant-graded-activity-in-chronic-low-ba",
+            "point": "恐怖の強い慢性腰痛85人。GEPは段階的活動（GA：恐怖は扱わず、決めた量どおりに活動を増やす方法）と比べて機能障害の改善に有意差なし（どちらも約半数が改善）。ただし破局的思考と「この動きは危ない」という思い込みはGEPのほうが明らかに減った。"
+          }
+        ],
+        "interpretation": "今回のSRは「何もしない」「普通のケア」も対照に含むため効果が大きく出やすい。「計画的に動く量を増やすこと自体が効き、恐怖が強い人にはGEPが向く」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-11-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-11",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "痛みの神経科学教育（PNE）の効果：アンブレラレビュー",
+      "titleEn": "Pain neuroscience education in patients with chronic musculoskeletal pain: an umbrella review",
+      "journal": "Frontiers in Neuroscience",
+      "year": "2023",
+      "design": "アンブレラレビュー",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38075271/",
+      "summary": "アンブレラレビュー、SR 16件。全件がAMSTAR-2で「極めて低い質」。PNE（「痛み＝組織の損傷」ではなく、脳と神経の働きで痛みが強まったり弱まったりする仕組みを説明する教育）は、運動などに上乗せすると痛み・機能障害・恐怖や破局的思考が改善した。一方、PNEだけでは痛みも機能も有意に改善しなかった。",
+      "clinical": "説明だけで終わらせず、「痛みの仕組みを伝える → その場で動いてみる」をセットにする。施術中の会話に入れやすい。",
+      "limitations": "元のSRの質が低く、同じ元の研究を何度も数えている重複も大きい。結論は数値の合算ではなく定性的なもの。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "PREVENT試験（Traeger ら、JAMA Neurology・2018、RCT n=202）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30398542/",
+            "point": "急性腰痛の人に、痛みの仕組みとセルフケアを1時間×2回しっかり教育しても、話を聞くだけの「偽の教育」と比べて3か月後の痛みは変わらなかった（NRSの差 −0.3、95%CI −1.0〜0.3）。"
+          }
+        ],
+        "interpretation": "PREVENTは急性腰痛対象で質の高いRCT、アンブレラレビューは慢性痛対象だが質が低い。「慢性痛で運動と組み合わせれば役立つ可能性がある。急性期に長時間教育しても上乗せ効果は期待しにくい」が現時点で妥当。"
+      }
+    },
+    {
+      "id": "2026-12-11-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-11",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "運動で痛みはその場で和らぐのか？「運動誘発性鎮痛」のアンブレラレビュー",
+      "titleEn": "Understanding Exercise-Induced Hypoalgesia: An Umbrella Review of Scientific Evidence and Qualitative Content Analysis",
+      "journal": "Medicina (Kaunas)",
+      "year": "2025",
+      "design": "アンブレラレビュー",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40142212/",
+      "summary": "アンブレラレビュー、レビュー26件（SR 9件、うちMA 5件、ナラティブレビュー17件）。確かさ「中等度」は健康な人の有酸素運動のみ。EIH（運動誘発性鎮痛：1回の運動のあと、一時的に痛みを感じにくくなる現象）は、健康な人ではおおむね確認された。たとえば圧痛閾値PPTは小さく上がる（g=0.19）。慢性の運動器痛の人では、1回の運動でのEIHは対照と差がなく「確認されていない」。",
+      "clinical": "「動かせばすぐ痛みが和らぐ」は慢性痛の人には当てはまらないことがある。運動直後に痛みが増えても失敗と決めつけず、前もってそう説明しておく。痛い部位以外の運動から始めるのも手。",
+      "limitations": "SR 9件中5件はバイアスのリスクが高い。集団・運動の種類・指標を混ぜたMAも含まれる。",
+      "whyChallenge": "「運動療法が効く」の中身を、その場の鎮痛と、続けることによる変化に分けて考えさせてくれるから。",
+      "opposing": {
+        "status": "なし",
+        "searched": "EIH・慢性痛のSR、総説、PubMed、PMC。補足：Rice ら（Journal of Pain・2019、総説）は慢性痛ではEIHが「ばらつく・弱まりやすい」としつつ、痛みが局所だけの人なら痛くない部位の運動でEIHが得られることもあるとしている。このレビュー自身も、数週間の運動プログラムでは慢性痛の人のPPTが上がったSR（g=0.55、確かさ低）を紹介している。「1回の運動ですぐ効く」は慢性痛では怪しいが、「続ければ痛みの感じ方が変わりうる」は可能性あり（確かさは低い）",
+        "items": [
+          {
+            "title": "Rice ら（Journal of Pain・2019、総説）",
+            "url": "https://doi.org/10.1016/j.jpain.2019.03.005",
+            "point": "慢性痛ではEIHがばらつき・弱まりやすいが、痛くない部位の運動でEIHが得られることもある。"
+          }
+        ]
+      }
+    },
+    {
       "id": "2026-12-10-1",
       "no": 1,
       "challenge": false,
