@@ -1551,6 +1551,7 @@
    "section": "研究デザイン・エビデンス",
    "keys": [
     "AMSTAR 2",
+    "AMSTAR-2",
     "AMSTAR"
    ]
   },
@@ -1803,6 +1804,36 @@
    "keys": [
     "IOC"
    ]
+  },
+  {
+   "abbr": "GEP",
+   "full": "Graded Exposure (in vivo)",
+   "ja": "段階的エクスポージャー",
+   "note": "怖くて避けている動作を、恐怖の小さい順に少しずつ実際にやってもらう方法。運動恐怖が強い慢性痛に使われる",
+   "section": "治療・介入",
+   "keys": [
+    "GEP"
+   ]
+  },
+  {
+   "abbr": "GA",
+   "full": "Graded Activity",
+   "ja": "段階的活動",
+   "note": "恐怖は扱わず、あらかじめ決めた量どおりに活動を少しずつ増やす方法。痛みではなく計画に従って進める",
+   "section": "治療・介入",
+   "keys": [
+    "GA"
+   ]
+  },
+  {
+   "abbr": "EIH",
+   "full": "Exercise-Induced Hypoalgesia",
+   "ja": "運動誘発性鎮痛",
+   "note": "1回の運動のあと、一時的に痛みを感じにくくなる現象。圧痛閾値などで測る。慢性痛の人では弱まりやすい",
+   "section": "検査・生理指標",
+   "keys": [
+    "EIH"
+   ]
   }
  ],
  "ignore": [
@@ -1834,8 +1865,10 @@
   "OrthoEvidence",
   "PACBACK",
   "PLoS",
+  "PMC",
   "PMCID",
   "PMID",
+  "PREVENT",
   "PainScience",
   "PubMed",
   "RESOLVE",
