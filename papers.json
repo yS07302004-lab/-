@@ -32,6 +32,92 @@
   },
   "papers": [
     {
+      "id": "2026-12-12-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-12",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "筋トレの各変数（量・強度・期間など）が筋力に与える影響",
+      "titleEn": "The Influence of Individual Resistance Training Variables on Muscle Strength: A Systematic Review and Meta-analysis",
+      "journal": "Sports Medicine",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1007/s40279-026-02432-5",
+      "related": "12/5 に紹介した ACSM の筋トレ処方の指針（2026年改訂）と関係",
+      "summary": "SR&MA。RCT 230件が抽出対象、胸の筋力86件・大腿四頭筋149件で解析。総参加者数は不明。筋トレはどの条件でも非運動群より筋力を伸ばす。総負荷量（量×強度×期間）と筋力の伸びはほぼ直線的に関係し、ある量で頭打ちになる。重要度が高いのは量と期間で、強度（%1RM）も有意だが順位は下。性別の影響は小さい。",
+      "clinical": "筋力を伸ばしたいなら、まず「総量と継続期間」を確保する。重さだけを追うより、セット数を積み上げて長く続けられる計画を優先する。",
+      "limitations": "参加者の大半がトレーニング未経験者（経験者を含む研究は胸5件・脚12件のみ）。出版バイアスあり、研究間のばらつきも大きい。エビデンスの確かさは中等度。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "ACSM Position Stand 2026（137本のSRのオーバービュー）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/",
+            "point": "「処方変数の多くは主要な適応にあまり影響しない」とし、筋力には80%1RM以上・2〜3セット・週2回以上で十分とする。"
+          }
+        ],
+        "interpretation": "デザインは同程度に強いので、「まず週2回・2〜3セット・高重量、それ以上伸ばしたい人は量を足す（頭打ちあり）」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-12-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-12",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "限界にどれだけ近づけるかと、筋力・筋肥大の用量反応関係",
+      "titleEn": "Exploring the dose-response relationship between estimated resistance training proximity to failure, strength gain, and muscle hypertrophy: a series of meta-regressions",
+      "journal": "Sports Medicine",
+      "year": "2024",
+      "design": "メタ回帰",
+      "url": "https://doi.org/10.1007/s40279-024-02069-2",
+      "summary": "メタ回帰（研究ごとの条件の違いと効果の大きさの関係を統計で調べる方法）、55研究。RIR（あと何回挙げられる余力を残したか）は各研究の記載から推定。筋肥大は限界に近づけるほど（RIRが小さいほど）大きくなる。筋力の伸びはRIRとほぼ無関係で、余力を残しても同程度に伸びた。",
+      "clinical": "筋力目的なら「あと2〜3回残す」セットで十分で、疲労やケガのリスクを抑えられる。筋を太くしたい時期だけ限界近くまで追い込む。子どもの指導でも毎回潰れるまでは不要という根拠になる。",
+      "limitations": "RIRは実測でなく推定。モデルの当てはまりは中程度で、著者自身が探索的解析と明記。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Refalo ら 2022（SR&MA、15研究）",
+            "url": "https://doi.org/10.1007/s40279-022-01784-y",
+            "point": "本当の限界まで行うかどうかで筋肥大に有意差なし（ES 0.12、95%CI −0.13〜0.37）。"
+          }
+        ],
+        "interpretation": "「完全な限界かどうか」ではなく「どれだけ近いか」が効く、と読めば両者は整合する。現時点では「肥大には限界の手前まで近づければよく、毎回潰れる必要はない」が妥当。"
+      }
+    },
+    {
+      "id": "2026-12-12-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-12",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "有酸素運動と筋トレを並行しても筋肥大と最大筋力は落ちない？（干渉効果の更新版SR）",
+      "titleEn": "Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function: An Updated Systematic Review and Meta-Analysis",
+      "journal": "Sports Medicine",
+      "year": "2021",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1007/s40279-021-01587-7",
+      "summary": "SR&MA、43研究、n=1,090。並行トレーニングと筋トレ単独で、筋肥大（SMD −0.01）と最大筋力（SMD −0.06）に差なし。差が出たのは爆発的筋力だけ（SMD −0.28、小）で、同じセッション内で両方行うと目立ち、3時間以上空けると消えた。",
+      "clinical": "「走ると筋肉が落ちる」と有酸素を避ける必要はない。瞬発力重視の時期（野球の投打など）は、走り込みと筋トレ・パワー系を別の時間帯に分ける。",
+      "limitations": "研究の質は中程度が多い（PEDro平均4.3点）。爆発的筋力の結果は1研究を除くと一部の解析で有意差が消える。",
+      "whyChallenge": "「有酸素と筋トレは相性が悪い」という古い常識が、筋肥大・筋力では成り立たず、瞬発力とタイミングの問題に絞られることを示すため。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Lundberg ら 2022（同グループ、15研究・n=300）",
+            "url": "https://doi.org/10.1007/s40279-022-01688-x",
+            "point": "筋線維レベルの肥大では並行群がわずかに劣ると報告（SMD −0.23、95%CI −0.46〜−0.00）。ランニングでタイプI線維の差が大きかった（ただしランニングの研究は3件のみ）。"
+          }
+        ],
+        "interpretation": "筋全体の大きさでは干渉なしが現時点の妥当な結論で、細かいレベルでは小さな干渉があるかもしれない。"
+      }
+    },
+    {
       "id": "2026-12-11-1",
       "no": 1,
       "challenge": false,
