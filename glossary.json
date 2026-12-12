@@ -1834,6 +1834,36 @@
    "keys": [
     "EIH"
    ]
+  },
+  {
+   "abbr": "FI",
+   "full": "Fragility Index",
+   "ja": "フラジリティ指数",
+   "note": "「有意差あり」が「なし」に変わるまでに、何人の結果を入れ替えればよいか。小さいほど結果がもろい",
+   "section": "統計・結果の数値",
+   "keys": [
+    "FI"
+   ]
+  },
+  {
+   "abbr": "ROR",
+   "full": "Ratio of Odds Ratios",
+   "ja": "オッズ比の比",
+   "note": "研究の特徴（盲検化のあり・なしなど）で効果の推定がどれだけ違うかを表す。1なら違いなし",
+   "section": "統計・結果の数値",
+   "keys": [
+    "ROR"
+   ]
+  },
+  {
+   "abbr": "SMC",
+   "full": "Standardized Mean Change",
+   "ja": "標準化平均変化",
+   "note": "1つの群の中での前後の変化量を、尺度をそろえて表した値。群間の差を表すSMDとは別物",
+   "section": "統計・結果の数値",
+   "keys": [
+    "SMC"
+   ]
   }
  ],
  "ignore": [
@@ -1856,6 +1886,7 @@
   "JOSPT",
   "MIMS",
   "MOA",
+  "MetaBLIND",
   "NEJM",
   "NEJMoa2108447",
   "NIH",
