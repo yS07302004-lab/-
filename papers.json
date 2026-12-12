@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2026-12-13-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-13",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "整形外科の研究は「あと数人で結果がひっくり返る」ことが多い：FI研究84件のSR",
+      "titleEn": "Recurring low statistical robustness in orthopaedic surgery: A systematic review of 84 fragility index studies",
+      "journal": "J Exp Orthop",
+      "year": "2025",
+      "design": "SR",
+      "url": "https://doi.org/10.1002/jeo2.70504",
+      "summary": "SR、FI研究84件（うち81%はRCTのみを分析）。FI（フラジリティ指数：「有意差あり」が「なし」に変わるまでに、何人の結果を入れ替えればよいか）の中央値は、病態別の研究で2、専門分野別で3。「1〜3人の結果が違えば有意差が消える」RCTが多い。最も多く調べられていたのはスポーツ医学（25%）。",
+      "clinical": "「有意差あり」の論文は、人数とイベント数を見て「何人で崩れるか」を意識する。脱落者数がFIより多い研究は特に慎重に読む。",
+      "limitations": "研究ごとに集計方法がばらばらで、数値を合算していない。「何点なら頑健」という基準も決まっていない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "CORRの統計解説（Stern & Poeran 2023）",
+            "url": "https://doi.org/10.1097/CORR.0000000000002622",
+            "point": "FIには明確な判断基準がない、「脱落数＞FIなら危うい」という目安は広く認められたものではない、FIが低いのは必要最小限の人数で設計した結果のこともある、効果の大きさや研究の質とは別物、と注意している。"
+          }
+        ],
+        "interpretation": "FIは「p値の安定性を直感的に見る補助」であり、単独で研究の良し悪しを決めないのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-13-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-13",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "下肢の腱障害：運動療法に「何か足す」と良くなるのか（リビングSR＋NMA）",
+      "titleEn": "Effectiveness of Exercise Treatments with or without Adjuncts for Common Lower Limb Tendinopathies: A Living Systematic Review and Network Meta-analysis",
+      "journal": "Sports Medicine – Open",
+      "year": "2023",
+      "design": "リビングSR・NMA",
+      "url": "https://doi.org/10.1186/s40798-023-00616-1",
+      "summary": "リビングSR（新しい研究が出るたびに更新するSR）＋NMA、68RCT（アキレス腱31件 n=1,792、膝蓋腱31件 n=1,109、GTPS 6件 n=907）。運動療法にESWT・PRP・レーザーなどを追加しても、運動だけより明らかに良いという確かな証拠はなかった。例：膝蓋腱でエキセントリック運動にESWTを足しても短期の痛みに差なし（MD −0.09、95%CI −1〜0.84、確実性は中）。著者は「まず運動療法だけを少なくとも3か月」と推奨。",
+      "clinical": "腱の痛みには、物理療法や鍼より先に「負荷を段階的に上げる運動」を3か月続けることを主軸にし、追加の施術は補助と位置づける。",
+      "limitations": "多くの比較は確実性が低い〜非常に低い。プラセボと無治療をまとめて扱っており、検索は2022年3月まで。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "ESWTのSR&MA（Majidi 2024、45研究）",
+            "url": "https://doi.org/10.1186/s13102-024-00884-8",
+            "point": "アキレス腱障害でSMD −1.38と大きな鎮痛効果を報告。ただし比較相手がシャム・注射・テーピングなど混在し、異質性が非常に高い（I² 67〜98%）うえ、膝蓋腱では効果なし。"
+          }
+        ],
+        "interpretation": "「運動に上乗せして効くか」という問いには、比較を揃えたChalloumasの方が適切。ESWTは「運動で良くならない例の選択肢」程度が妥当。"
+      }
+    },
+    {
+      "id": "2026-12-13-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-13",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "シャム群でも痛みは中程度よくなる：痛みの物理・心理療法のシャム対照RCTのメタ分析",
+      "titleEn": "Blinding and sham control methods in trials of physical, psychological, and self-management interventions for pain (article II): a meta-analysis relating methods to trial results",
+      "journal": "Pain",
+      "year": "2023",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1097/j.pain.0000000000002730",
+      "summary": "SR&MA、シャム（偽の施術）対照RCT、198件の比較（主解析120件）。シャム群だけでも痛みは小〜中程度改善した（SMC（標準化平均変化）約−0.46）。盲検化の成否を調べられた17研究では、盲検化がうまくいっていない傾向だった。脊椎マニピュレーションでは、シャムと本物の「回数・説明・環境」の似せ具合が研究間の結果の違いの約59%を説明した。",
+      "clinical": "施術効果の一部は「施術の内容」ではなく「回数・説明・場の雰囲気」から来ている可能性がある。説明の仕方や通院環境も治療の一部として意識する。",
+      "limitations": "異質性が高く（I²が70%超のことが多い）、主解析の44%がバイアスのリスク高。盲検化の分析は17研究と少ない。",
+      "whyChallenge": "「効いた／効かなかった」の結論より前に、「何と比べたのか（シャムの作り方）」で結論が変わることを示しているから。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "BMJのMetaBLIND研究（Moustgaard 2020、1,153試験）",
+            "url": "https://doi.org/10.1136/bmj.l6802",
+            "point": "患者・施術者・評価者のどれを盲検化しても、平均すると治療効果の推定値に差は見られなかったと報告（例：患者の盲検化・患者報告アウトカムでROR 0.91、95%信用区間0.61〜1.34）。ただし区間が広く、著者も「盲検化は今後も守るべき」としている。"
+          }
+        ],
+        "interpretation": "規模はMetaBLINDが大きいが薬も含む全分野の平均。徒手・運動療法に絞った今回の論文の方が当てはまりやすく、「シャムの作り方で結果は変わりうる」と読むのが妥当。"
+      }
+    },
+    {
       "id": "2026-12-12-1",
       "no": 1,
       "challenge": false,
