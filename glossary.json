@@ -249,7 +249,8 @@
    "note": "患者が「良くなった」と感じる最小の変化量。群間差がこれ未満でも、個人ではこれを超えて改善した人がいる可能性がある（レスポンダー割合も見る）。MIDもほぼ同じ意味",
    "section": "統計・結果の数値",
    "keys": [
-    "MCID"
+    "MCID",
+    "MID"
    ]
   },
   {
@@ -1863,6 +1864,26 @@
    "section": "統計・結果の数値",
    "keys": [
     "SMC"
+   ]
+  },
+  {
+   "abbr": "FHSQ",
+   "full": "Foot Health Status Questionnaire",
+   "ja": "足の健康状態質問票",
+   "note": "足の痛み・機能・靴・全体的な健康を患者が答える。各領域0〜100点で高いほど良い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "FHSQ"
+   ]
+  },
+  {
+   "abbr": "PRTEE",
+   "full": "Patient-Rated Tennis Elbow Evaluation",
+   "ja": "患者によるテニス肘評価",
+   "note": "テニス肘の痛みと機能を患者が答える。0〜100点で高いほど悪い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PRTEE"
    ]
   }
  ],
