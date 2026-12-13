@@ -32,6 +32,97 @@
   },
   "papers": [
     {
+      "id": "2026-12-14-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-14",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "足底の踵の痛みに対するトリガーポイントへのドライニードリング",
+      "titleEn": "Effectiveness of Trigger Point Dry Needling for Plantar Heel Pain: A Randomized Controlled Trial",
+      "journal": "Physical Therapy",
+      "year": "2014",
+      "design": "シャム対照RCT",
+      "url": "https://doi.org/10.2522/ptj.20130255",
+      "summary": "RCT（シャム対照で患者だけ盲検）、n=84（踵の痛みが1か月以上）。週1回×6週。本物の鍼はシャムより、朝の一歩目の痛みをVASで−14.4mm（95%CI −23.5〜−5.2）、足の痛みをFHSQ（足の健康状態の質問票）で+10.0点減らした。NNTは4。",
+      "clinical": "足底腱膜炎（踵の痛み）で、ストレッチやインソールの追加として鍼を検討する根拠になる。「劇的に効く」とは説明しない。",
+      "limitations": "群間差はMID（臨床的に意味のある最小差）に届かない。鍼後の一時的な痛みなどの軽い副作用が32%の施術回で起きた（シャムは1%未満）。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "2025年の四肢の痛みに対する鍼のエビデンスまとめ（J Pain Res）",
+            "url": "https://doi.org/10.2147/JPR.S551446",
+            "point": "別のRCT（n=66）ではステロイド注射の方が3週時点で痛みを減らし、1年後はドライニードリングの方が良かった。長期の痛みについてはMAで中等度の質のエビデンス（MD −1.77）がある。"
+          }
+        ],
+        "interpretation": "「すぐ効かせたいなら注射、長い目で見れば鍼」と時間軸で整理するのが妥当。この論文へのLetter（PubMed 25362685）もあるが、内容は確認できていない。"
+      }
+    },
+    {
+      "id": "2026-12-14-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-14",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "外側上顆炎（テニス肘）への鍼：SR&MA",
+      "titleEn": "Effectiveness of Acupuncture for Lateral Epicondylitis: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "journal": "Pain Research & Management",
+      "year": "2020",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1155/2020/8506591",
+      "summary": "SR&MA、10RCT、n=796。薬（RR 1.15）やブロック注射（RR 1.17、VASのMD −0.75）よりは有効率が高かった。しかしシャム鍼と比べると、有効率（RR 1.95、95%CI 0.78〜4.90）も痛み（MD −1.32、95%CI −3.24〜0.60）も有意差なし。",
+      "clinical": "「薬より良さそう」とは言えるが、鍼そのものの特異的な効果はまだ証明されていない。説明は控えめにし、負荷をかける運動療法と組み合わせる位置づけが無難。",
+      "limitations": "多くの試験は質が低い（10件中6件は中国語論文で、無作為化や盲検化の記載なし）。シャム比較は2試験だけで、I²は83〜96%と大きい。GRADEは痛みが「低」。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "2025年の四肢の痛みに対する鍼のエビデンスまとめ（J Pain Res）",
+            "url": "https://doi.org/10.2147/JPR.S551446",
+            "point": "6週以内ならステロイドがドライニードリングより良く、24週以降は逆転した。電気ドライニードリング＋徒手療法でPRTEE（テニス肘の痛みと機能の質問票）が15点改善したRCTもある。"
+          }
+        ],
+        "interpretation": "シャム比較で差がはっきりしないという弱点を覆すほどの、質の高いシャム対照RCTは見つからなかった。現時点の解釈は「補助的な選択肢、効果は不確実」。"
+      }
+    },
+    {
+      "id": "2026-12-14-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-14",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "慢性の膝の痛みに鍼もレーザー鍼もシャムと差なし",
+      "titleEn": "Acupuncture for chronic knee pain: a randomized clinical trial",
+      "journal": "JAMA",
+      "year": "2014",
+      "design": "RCT（4群）",
+      "url": "https://doi.org/10.1001/jama.2014.12660",
+      "related": "11/30 に紹介した集中的な鍼の試験の反対意見として名前が出ていた試験（Hinman 2014）",
+      "summary": "4群のRCT（鍼なし71・鍼70・レーザー鍼71・シャムレーザー70）。n=282、50歳以上、12週で週1〜2回の施術。鍼もレーザー鍼も、主要評価項目（膝の痛み・身体機能）でシャムと差がなかった（12週後・1年後とも）。鍼なし群と比べると12週では痛みが少し良くなったが、1年後には消えていた。著者は「効果は環境・期待・施術者との関わりといった付随的な要素によるもの」と解釈している。",
+      "clinical": "「鍼なしよりは良くなるが、シャムとは差がない」という結果のとき、その効果をどう説明するかが問われる。患者との関わりや期待感（文脈効果）も治療の一部として意識して設計する。",
+      "limitations": "施術者はオーストラリアの一般の鍼灸師で、刺激量や配穴は中国の集中的な鍼とは異なる可能性がある。効果量の数値は確認できなかった。",
+      "whyChallenge": "同じ「膝に鍼」でも、刺激量・対照の種類・施術者が違えば結論が真逆になる。「鍼は効く／効かない」ではなく「どの条件で効くか」と問う練習になる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Tu ら（2021）の集中的な鍼（週3回・シャム対照RCT、11/30に紹介）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33174383/",
+            "point": "膝OAでシャムより改善した。"
+          },
+          {
+            "title": "Vickers らのIPDメタ分析（11/15に紹介）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29198932/",
+            "point": "慢性痛で鍼はシャムより小さいながら有意に良かった。"
+          }
+        ],
+        "interpretation": "規模と方法で比べるとIPDのメタ分析が最も強い根拠。「特異的な効果はあるが小さく、刺激の量（頻度・強さ）で結果が変わりうる」という解釈が今のところ妥当そう（推測を含む）。"
+      }
+    },
+    {
       "id": "2026-12-13-1",
       "no": 1,
       "challenge": false,
