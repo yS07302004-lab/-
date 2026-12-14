@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2026-12-15-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-15",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "器具を使った軟部組織モビライゼーション（IASTM）は関節可動域を広げるか：メタ分析",
+      "titleEn": "The effectiveness of instrument-assisted soft tissue mobilization on range of motion: a meta-analysis",
+      "journal": "BMC Musculoskeletal Disorders",
+      "year": "2024",
+      "design": "MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38654270/",
+      "summary": "RCTのMA。9RCT・n=450（本文中には522人の記載もあり食い違いあり）。IASTM（ヘラ状の器具で皮膚の上から軟部組織をこする手技）で可動域が少し広がる。可動域制限のある人・運動器疾患でMD +4.9°（95%CI 3.3〜6.6）、制限のない健常者で+2.3°。",
+      "clinical": "硬さのある部位で、ストレッチや運動の「入り口」として数度広げる補助に。単独で劇的に変わるものではない。",
+      "limitations": "GRADEは非常に低い〜低い。対照は無治療や他治療が中心で、シャム比較はほぼない。評価は施術直後のみ。",
+      "opposing": {
+        "status": "なし",
+        "searched": "IASTM sham／no difference／SR。補足：Seffrin ら2019年のSR（J Athl Train）は、前後比較では改善するが比較群との差は有意でないことが多いと指摘。どちらも小規模研究の寄せ集めで強さは同程度。「やれば広がるが、他の手段より特別に優れるとは言えない」と読むのが妥当",
+        "items": [
+          {
+            "title": "Seffrin ら2019年のSR（J Athl Train）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31322903/",
+            "point": "前後比較では改善するが、比較群との差は有意でないことが多い。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2026-12-15-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-15",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "フォームローラーを続けると可動域は広がるか：SR＆MA",
+      "titleEn": "Foam Rolling Training Effects on Range of Motion: A Systematic Review and Meta-Analysis",
+      "journal": "Sports Medicine",
+      "year": "2022",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35616852/",
+      "summary": "SR&MA。11研究（RCTまたは対照試験）、健常者290人（平均24歳）。数週間続けると可動域が中程度に改善（ES 0.82）。4週超では大きく（ES 1.08）、4週以下でははっきりしない。ハムストリングス・大腿四頭筋では効いたが、下腿三頭筋（足首背屈）では効果なし。",
+      "clinical": "子どものセルフケアや患者のホームエクササイズでは「4週以上続ける」前提で出す。足首の背屈制限には別の手段を考える。",
+      "limitations": "対象は若い健常成人のみ。研究間のばらつきが大きく、外れ値の1研究を除くとES 0.61。報告バイアスの傾向あり。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Konrad ら2022（Eur J Appl Physiol、同じ研究グループのMA、20研究・411人）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35298696/",
+            "point": "1回だけで比べるとストレッチとフォームローラーの可動域改善に差なし（ES 0.08、95%CIが0をまたぐ）。"
+          }
+        ],
+        "interpretation": "フォームローラーが特別なのではなく、伸張への耐性などストレッチと同じ仕組みの可能性が高い。いずれも同じ著者グループで独立した検証ではない点に注意。"
+      }
+    },
+    {
+      "id": "2026-12-15-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-15",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "脊椎マニピュレーションは「正しい分節」に当てないと効かないのか？：SR",
+      "titleEn": "The importance of selecting the correct site to apply spinal manipulation when treating spinal pain: Myth or reality? A systematic review",
+      "journal": "Scientific Reports",
+      "year": "2021",
+      "design": "SR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34862434/",
+      "summary": "RCTのSR、メタ分析なし。10RCT（1試験39〜186人）、33の群間比較。信頼できる9試験では、「狙った分節」へのSMTと「狙っていない分節」へのSMTに有意差なし。狙った方が良いと出た1試験（頸部痛でNRS約1.2点差）はバイアスリスクが高かった。",
+      "clinical": "「この椎骨がズレているから」という説明は根拠が弱い。患者説明は「動かすと痛みが和らぎやすい」程度にとどめ、運動など他の手段と組み合わせる。",
+      "limitations": "大半が慢性痛への1回のみの施術で、継続した場合の差は不明。試験数が少なく、手技・対象者がバラバラ。",
+      "whyChallenge": "施術の効く仕組みを構造（ズレを直す）から神経・文脈（触れる・動かす・説明する）へ捉え直すきっかけになるため。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Duke大学CEMMTのShepherdによる2025年の論評",
+            "url": "https://sites.duke.edu/cemmt/2025/08/15/spinal-manipulation-lack-of-precision-doesnt-mean-lack-of-skill",
+            "point": "「部位の精度が過大評価されてきたことには同意するが、技術や臨床推論が不要になるわけではない」と反論。狙った分節が有利と出たRCTは1件のみでバイアスリスク高。"
+          }
+        ],
+        "interpretation": "論評は専門家意見でデータではないため、エビデンスとしてはSRが強い。「分節の精度は効果をほとんど左右しないが、安全で心地よい手技の技術は別問題」と読むのが妥当。"
+      }
+    },
+    {
       "id": "2026-12-14-1",
       "no": 1,
       "challenge": false,
