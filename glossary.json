@@ -1885,6 +1885,26 @@
    "keys": [
     "PRTEE"
    ]
+  },
+  {
+   "abbr": "IKDC",
+   "full": "International Knee Documentation Committee (subjective knee form)",
+   "ja": "IKDC主観的膝評価",
+   "note": "膝の症状・スポーツ活動・機能を患者が答える。0〜100点で高いほど良い。ACL損傷の研究でよく使われる",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "IKDC"
+   ]
+  },
+  {
+   "abbr": "WOSI",
+   "full": "Western Ontario Shoulder Instability Index",
+   "ja": "肩不安定症評価指数",
+   "note": "肩の不安定感が症状・スポーツ・生活・気持ちに与える影響を患者が答える。点数が低いほど良い（％表示では高いほど良い）",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "WOSI"
+   ]
   }
  ],
  "ignore": [
@@ -1905,6 +1925,7 @@
   "GSK",
   "JAMA",
   "JOSPT",
+  "KANON",
   "MIMS",
   "MOA",
   "MetaBLIND",
@@ -1926,6 +1947,7 @@
   "RESOLVE",
   "RMD",
   "SNS",
+  "SWIFFT",
   "VOLCON"
  ]
 }
