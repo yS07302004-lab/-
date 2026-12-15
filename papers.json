@@ -32,6 +32,92 @@
   },
   "papers": [
     {
+      "id": "2026-12-16-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-16",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "舟状骨腰部骨折：早期手術 vs ギプス固定（SWIFFT試験の5年追跡）",
+      "titleEn": "Clinical effectiveness of early surgical fixation versus cast immobilization for adults with a scaphoid waist fracture: five-year follow-up of the Scaphoid Waist Internal Fixation for Fractures Trial (SWIFFT)",
+      "journal": "Bone & Joint Journal",
+      "year": "2026",
+      "design": "RCTの5年追跡",
+      "url": "https://doi.org/10.1302/0301-620X.108B1.BJJ-2025-0122.R1",
+      "related": "元論文：Lancet 2020 の1年成績（https://doi.org/10.1016/S0140-6736(20)30931-4）",
+      "summary": "多施設RCTの5年追跡、n=439（英国31病院）。転位2mm以下の舟状骨腰部骨折で、5年後のPRWEは手術9.6 vs ギプス9.1で差なし（MD 0.6、95%CI −2.4〜3.6）。偽関節も2.1% vs 3.3%で、1件防ぐのに80人手術が必要。",
+      "clinical": "「まずギプス、偽関節が疑われたら早めに固定」が5年でも支持された。ギプス群では偽関節を早めに拾うためのフォロー（画像評価への紹介）が要になる。",
+      "limitations": "5年時点で評価できたのは約78%。転位が2mmを超える骨折は対象外。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "RCT 6本のMA（PLoS ONE 2015）",
+            "url": "https://doi.org/10.1371/journal.pone.0125247",
+            "point": "手術のほうが2〜3か月時点の機能、握力、癒合までの期間、仕事復帰が早かった。ただし1年以降は差がなく、遅延癒合を1件防ぐのに約23人手術が必要。"
+          }
+        ],
+        "interpretation": "「手術は回復が早いが、長期成績は同じ」。早く仕事に戻る必要がある人には、手術という選択肢にも意味がある。"
+      }
+    },
+    {
+      "id": "2026-12-16-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-16",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "初回外傷性肩関節前方脱臼の若年者：手術 vs 保存療法のSR・MA",
+      "titleEn": "A systematic review and meta-analysis of operative versus non-operative management for first time traumatic anterior shoulder dislocation in young adults",
+      "journal": "Shoulder & Elbow",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39552694/",
+      "summary": "SR&MA、21研究（うちRCT 7本）、n=5,142、平均23歳・男性87%。再脱臼は手術16% vs 保存25%で、ARR 8.4%、NNT 約12。RCTに絞ると8.9% vs 51%（OR 0.09）。WOSI（肩の不安定感を測る患者立脚型の尺度）には有意差がなかった。",
+      "clinical": "25歳未満、特にコンタクトや投球をする競技者の初回脱臼では、「固定して様子見」だけでなく整形外科で手術を相談する価値があると説明できる。",
+      "limitations": "I²が89%と高く、患者の約72%は英国の後ろ向きコホート1本。RCTの部分は3本・計92人と小さい。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "BJSM 2018のネットワークMA（RCT 22本）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29936432/",
+            "point": "関節唇修復は2年での再脱臼を減らした（RR 0.15、GRADEは中）。一方で、保存療法でも約半数（47%）は2年以内に再脱臼しておらず、「不安定性が続いたら手術を検討」という結論。外旋位固定は内旋位固定より優れていなかった。"
+          }
+        ],
+        "interpretation": "再脱臼を減らすことはどちらも一致。「全員に手術」か「再発した人に手術」かは、年齢・競技・本人の希望で決める。"
+      }
+    },
+    {
+      "id": "2026-12-16-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-16",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "前十字靱帯断裂：早期再建 vs リハビリ（必要なら後で再建）KANON試験の5年成績",
+      "titleEn": "Treatment for acute anterior cruciate ligament tear: five year outcome of randomised trial",
+      "journal": "BMJ",
+      "year": "2013",
+      "design": "RCTの5年追跡",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23349407/",
+      "summary": "RCTの5年追跡、n=121（スウェーデン、平均26歳の活動的な若年成人）。ACL損傷に対し、早期再建＋リハビリと、リハビリ先行（必要なら遅れて再建）を比べた。KOOS4（膝の痛み・症状・スポーツ機能・QOLを合わせた患者立脚型尺度）の改善に差はなかった（差2.0点、95%CI −8.5〜4.5）。リハビリ群の49%は5年間再建しなかった。半月板手術や変形性関節症の発生にも有意差はなし。",
+      "clinical": "「ACLが切れたら即手術」と決めつけず、まず質の高いリハビリを行うという選択肢を患者に示せる。接骨院での初期リハビリや、復帰に向けた筋力づくりの役割が大きくなる。",
+      "limitations": "対象は成人で、レクリエーションから競技レベルの選手。プロ選手や成長期の子どもには当てはめられない。症例数は小さく、盲検化もできない。",
+      "whyChallenge": "「靱帯が切れた＝手術」という直感に対し、構造の修復が必ずしも本人の機能の差につながらないことを示している。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "COMPARE試験（BMJ 2021、RCT、n=167）",
+            "url": "https://doi.org/10.1136/bmj.n375",
+            "point": "2年時点のIKDC（膝の機能を測る主観的スコア）で早期再建が5.3点上回った（95%CI 0.6〜9.9）。ただし著者自身も「統計的には有意だが臨床的に重要な差ではない可能性が高い」とし、リハビリ群の半数は再建不要だった。"
+          }
+        ],
+        "interpretation": "両試験とも中規模RCTで質は同程度。「早期再建の利点はあっても小さい。リハビリ先行は妥当な選択肢で、不安定感が残る人やカッティング系の競技に戻る人は再建を考える」が妥当。"
+      }
+    },
+    {
       "id": "2026-12-15-1",
       "no": 1,
       "challenge": false,
