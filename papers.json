@@ -32,6 +32,86 @@
   },
   "papers": [
     {
+      "id": "2026-12-17-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-17",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "シーズン前の肩の可動域チェックで、シーズン中の肩・肘のケガは予測できるか",
+      "titleEn": "Preseason shoulder range of motion screening and in-season risk of shoulder and elbow injuries in overhead athletes: systematic review and meta-analysis",
+      "journal": "BJSM",
+      "year": "2020",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1136/bjsports-2019-100698",
+      "summary": "SR&MA、前向きコホート15件、n=3,314（約75%が野球）。肩の可動域の「絶対値」や内旋不足は、ケガと一貫した関係がなかった。唯一、プロ投手で「投球側の外旋が非投球側より5°以上大きくない」とケガが増えた（OR 1.90、95%CI 1.24〜2.92）。ただしこの合算は3件のみ。",
+      "clinical": "可動域チェックは「これだけでケガを予測する道具」ではなく、変化を追うための記録として使う。左右の外旋差は測る価値あり。",
+      "limitations": "対象はプロ・高校以上が中心で、小学生のデータはほぼない。種目ごとの研究数が少なく、交絡（ほかの要因の影響）の調整も不十分。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Kellerら（Sports Health 2018、SR&MA、17件）",
+            "url": "https://doi.org/10.1177/1941738118756577",
+            "point": "GIRD（肩関節内旋不足）も外旋の増加も、ケガとの差は有意でなかった（GIRDのMD 3.11°、95%CI −0.13〜6.36）。"
+          }
+        ],
+        "interpretation": "2つとも「可動域だけでは予測が弱い」という点では同じ。違うのは外旋の扱いで、有意差が出たのはPozziのプロ投手3件の合算だけ。外旋差も「目安の一つ」程度に考えるのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-17-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-17",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "10〜12歳の野球選手における上腕骨小頭OCDの有病率（エコー検診にもとづく）",
+      "titleEn": "Prevalence of Osteochondritis Dissecans of the Capitellum in Young Baseball Players: Results Based on Ultrasonographic Findings",
+      "journal": "Orthop J Sports Med",
+      "year": "2014",
+      "design": "記述疫学研究",
+      "url": "https://doi.org/10.1177/2325967114545298",
+      "summary": "記述疫学研究（ある時点でどれくらいの人が病気を持っているかを数える研究。因果関係は分からない）、n=1,040（10〜12歳、地区大会の参加者）。OCD（離断性骨軟骨炎）はX線で確定したのが2.1%（22人）。そのうち31.8%は肘の痛みを経験したことがなく、90.9%は初期（ステージI）だった。年齢やポジションによる差はなかった。",
+      "clinical": "「痛くないから大丈夫」は通用しない。木曜に見ている高学年でも、50人いれば1人ほどいてもおかしくない割合。肘の伸びにくさなどがあれば、エコー検診や受診を勧める理由になる。",
+      "limitations": "エコーで正常だった子はX線を撮っていないため、見逃し（感度）が分からず、本当の割合はもっと高い可能性がある。対象は一つの地区大会のみ。",
+      "opposing": {
+        "status": "なし",
+        "items": [],
+        "searched": "小頭OCDのエコー検診の感度・偽陰性、MRIとの比較",
+        "interpretation": "著者自身も「エコーは完全ではないので、X線で確認する必要がある」と書いている。エコーで異常なしでも、症状があれば画像検査へ回すのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-17-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-17",
+      "weekday": "木",
+      "theme": "成長期・野球",
+      "titleJa": "球数などの投球負荷では、登板後の肩の変化を予測できなかった",
+      "titleEn": "Throwing Load Does Not Impact Musculoskeletal Measures around Competitive Pitching in Adolescent Baseball Pitchers",
+      "journal": "J Athl Train（DOIからの推定）",
+      "year": "2025",
+      "design": "横断研究",
+      "url": "https://doi.org/10.4085/1062-6050-0052.25",
+      "summary": "横断研究、高校生投手 n=36（平均16.1歳）、公式戦の前後で測定（直後・1日後・3日後・5日後）。登板直後に外旋・内旋の筋力は落ち、5日後には登板前より高くなっていた。内旋の可動域は3日後に最大だった。しかし、球数・RPE・球数×RPE のどれも、こうした変化とは関係しなかった。",
+      "clinical": "回復の目安は「何球投げたか」だけで決めず、登板後に筋力や可動域を実際に測って確かめる。登板後の数日は筋力が落ちる前提で練習量を組む。",
+      "limitations": "人数が少ない（36人）うえ高校生のみで、小学生には当てはめられない。ケガそのものは調べていない。",
+      "whyChallenge": "「球数を守れば安全」という前提を、「球数は負荷を測る物差しとして十分なのか」という問いに変えてくれる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Krizら（OJSM 2026、高校の傷害調査データ、約155万AE）",
+            "url": "https://doi.org/10.1177/23259671251412404",
+            "point": "「1日105球以下」（IRR 0.40）や「連投禁止」（IRR 0.32）のルールがある州で、肩・肘のケガが少なかった。"
+          }
+        ],
+        "interpretation": "ケガという結果を大規模に見ているのはKrizのほうだが、観察研究で単変量解析のみ。両者は矛盾しない：球数制限はケガ全体を減らす「集団向けの安全ルール」としては有効かもしれず、一人ひとりの回復度合いを示す指標としては弱い、と読むのが妥当。"
+      }
+    },
+    {
       "id": "2026-12-16-1",
       "no": 1,
       "challenge": false,
