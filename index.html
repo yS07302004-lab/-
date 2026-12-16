@@ -35,9 +35,9 @@
            -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
            padding: calc(6px + env(safe-area-inset-top)) 16px 10px; border-bottom: .5px solid var(--line); }
   .titlebar { display:flex; align-items:flex-end; justify-content:space-between; gap:8px; margin:4px 0 10px; }
-  h1 { font-size:30px; font-weight:700; letter-spacing:.01em; margin:0; line-height:1.15; }
+  h1 { white-space:nowrap; min-width:0; overflow:hidden; text-overflow:ellipsis; font-size:clamp(20px, 6.6vw, 30px); font-weight:700; letter-spacing:.01em; margin:0; line-height:1.15; }
   .tb-right { display:flex; gap:2px; align-items:center; }
-  .icon, .add { border:none; background:none; color:var(--accent); width:40px; height:40px; padding:8px; cursor:pointer;
+  .icon, .add { border:none; background:none; color:var(--accent); width:35px; height:40px; padding:6px; cursor:pointer;
          border-radius:50%; display:inline-flex; align-items:center; justify-content:center; }
   .icon:active, .add:active { opacity:.4; }
   .icon svg, .add svg { width:24px; height:24px; }
@@ -151,6 +151,43 @@
   .dict-item .note { font-size:14px; margin-top:4px; color: var(--sub); }
   .dict-sec { font-size:13px; color: var(--sub); margin:22px 16px 7px; font-weight:400; }
   #dq { background: var(--fill) !important; }
+  /* 記録（リング） */
+  :root { --ring1:#fa114f; --ring2:#4cd964; }
+  @media (prefers-color-scheme: dark) { :root { --ring1:#fa114f; --ring2:#a6ff00; } }
+  #actBtn svg { width:26px; height:26px; }
+  .ring-hero { display:flex; align-items:center; gap:20px; }
+  .ring-hero .legend { flex:1; min-width:0; }
+  .lg { margin:6px 0 10px; }
+  .lg .k { font-size:15px; font-weight:600; }
+  .lg .v { font-size:26px; font-weight:700; line-height:1.15; font-variant-numeric: tabular-nums; }
+  .lg .v small { font-size:17px; font-weight:600; }
+  .lg.r1 .k, .lg.r1 .v { color:var(--ring1); } .lg.r2 .k, .lg.r2 .v { color:var(--ring2); }
+  @media (prefers-color-scheme: light) { .lg.r2 .k, .lg.r2 .v { color:#28a745; } }
+  .stats { display:flex; gap:10px; margin-top:20px; }
+  .stats > div { flex:1; background:var(--card); border-radius:12px; padding:11px 14px; }
+  .stats .k { font-size:13px; color:var(--sub); }
+  .stats .v { font-size:24px; font-weight:700; font-variant-numeric: tabular-nums; }
+  .stats .v small { font-size:14px; font-weight:600; color:var(--sub); }
+  .week { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; text-align:center; }
+  .week .w { font-size:12px; color:var(--sub); }
+  .week .m { font-size:11px; color:var(--sub); font-variant-numeric: tabular-nums; }
+  .week button, .cal button { border:none; background:none; padding:4px 0; color:inherit; cursor:pointer; border-radius:10px; font-family:inherit; }
+  .week button.sel, .cal button.sel { background:var(--fill); }
+  .cal-head { display:flex; justify-content:space-between; align-items:center; }
+  .cal-head b { font-size:17px; }
+  .cal-head button { border:none; background:none; color:var(--accent); font-size:22px; width:40px; height:34px; cursor:pointer; }
+  .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:2px; text-align:center; margin-top:6px; }
+  .cal .w { font-size:12px; color:var(--sub); padding:4px 0; }
+  .cal .n { font-size:12px; font-variant-numeric: tabular-nums; display:block; }
+  .cal .today .n { color:#fff; background:var(--ring1); border-radius:9px; width:18px; height:18px; line-height:18px; margin:0 auto; font-weight:600; }
+  .cal svg, .week svg { display:block; margin:2px auto 0; }
+  .stepper { display:flex; align-items:center; justify-content:space-between; padding:8px 0; }
+  .stepper + .stepper { border-top:.5px solid var(--line); }
+  .stepper .ctl { display:flex; align-items:center; background:var(--fill); border-radius:9px; }
+  .stepper .ctl button { border:none; background:none; color:var(--text); font-size:20px; width:46px; height:32px; cursor:pointer; }
+  .stepper .ctl span { min-width:58px; text-align:center; font-variant-numeric: tabular-nums; font-size:15px; }
+  .readlist a { display:block; color:var(--accent); text-decoration:none; padding:6px 0; font-size:15px; }
+  .readlist a + a { border-top:.5px solid var(--line); }
 </style>
 </head>
 <body>
@@ -158,6 +195,7 @@
   <div class="titlebar">
     <h1>論文アーカイブ</h1>
     <div class="tb-right">
+      <button class="icon" id="actBtn" aria-label="記録"></button>
       <button class="icon" id="dictBtn" aria-label="略語辞書"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.2 5.2 7.6 4.5 4 4.5v13c3.6 0 6.2.7 8 2 1.8-1.3 4.4-2 8-2v-13c-3.6 0-6.2.7-8 2Z"/><path d="M12 6.5v13"/></svg></button>
       <button class="icon" id="setBtn" aria-label="設定"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></button>
       <button class="add" id="addBtn" aria-label="論文を追加"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
@@ -390,6 +428,7 @@ async function load() {
   if (token() && getLocal().length) { await migrateLocal(); route(); }
   if (!navigator.onLine) { state.banner = "📴 オフラインです。最後にネットにつながったときの内容を表示しています。"; renderBanner(); }
   setTimeout(prefetchAbstracts, 3000);
+  setTimeout(syncAct, 1500);
 }
 
 function renderChips() {
@@ -497,7 +536,7 @@ function renderDetail(id) {
       <button class="btn danger" id="delBtn">削除</button></div><div id="err" class="err"></div>` : ""}
   </div>`;
   showAbstract(p);
-  $("#readChk").onchange = (e) => store.set("read:" + p.id, e.target.checked);
+  $("#readChk").onchange = (e) => markRead(p.id, e.target.checked);
   $("#memo").oninput = (e) => store.set("memo:" + p.id, e.target.value);
   if (p.mine) $("#delBtn").onclick = async () => {
     if (!confirm("この論文を削除しますか？（他の端末からも消えます。元に戻せません）")) return;
@@ -747,6 +786,169 @@ function renderDict() {
   draw();
 }
 
+/* ---------- 記録：アプリを開いて読んでいる時間と、読んだ論文の数（リング表示） ---------- */
+const ACT = { path: "activity.json", idleMs: 180000 };
+const devId = (() => { let v = store.get("devId", ""); if (!v) { v = Math.random().toString(36).slice(2, 10); store.set("devId", v); } return v; })();
+const goals = () => ({ min: 15, read: 3, ...store.get("goals", {}) });
+const actLocal = () => store.get("act", {});                     // この端末の記録 {日付: {s: 秒, r: [論文id]}}
+const dkey = (d) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+function actEdit(fn) { const a = actLocal(), d = today(); a[d] = a[d] || { s: 0, r: [] }; fn(a[d]); store.set("act", a); ACT.dirty = true; }
+function markRead(id, on) {
+  store.set("read:" + id, on);
+  actEdit(x => { x.r = x.r.filter(i => i !== id); if (on) x.r.push(id); });
+  drawActIcon();
+}
+function actAll() {                                               // 全端末の合計
+  const res = {};
+  const add = (d, v) => { const x = res[d] || (res[d] = { s: 0, r: new Set() }); x.s += v.s || 0; (v.r || []).forEach(i => x.r.add(i)); };
+  const devs = store.get("actRemote", {}).devices || {};
+  for (const [k, days] of Object.entries(devs)) if (k !== devId) for (const [d, v] of Object.entries(days)) add(d, v);
+  for (const [d, v] of Object.entries(actLocal())) add(d, v);
+  return res;
+}
+function dayStat(all, d) {
+  const x = all[d] || { s: 0, r: new Set() }, g = goals();
+  const min = Math.floor(x.s / 60), n = x.r.size;
+  return { min, n, ids: [...x.r], p1: min / g.min, p2: n / g.read, done: min >= g.min && n >= g.read };
+}
+function ringsSvg(vals, size, sw, gap = 2) {
+  const c = size / 2; let r = c - sw / 2, out = "";
+  for (const v of vals) {
+    const C = 2 * Math.PI * r, p = Math.max(0, Math.min(v.p || 0, 1));
+    out += `<circle cx="${c}" cy="${c}" r="${r}" fill="none" style="stroke:${v.c}" stroke-opacity=".22" stroke-width="${sw}"/>`;
+    if (p > 0) out += `<circle cx="${c}" cy="${c}" r="${r}" fill="none" style="stroke:${v.c}" stroke-width="${sw}" stroke-linecap="round" stroke-dasharray="${(C * p).toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 ${c} ${c})"/>`;
+    r -= sw + gap;
+  }
+  return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" aria-hidden="true">${out}</svg>`;
+}
+const RC = ["var(--ring1)", "var(--ring2)"];
+const ringsFor = (st, size, sw, gap) => ringsSvg([{ p: st.p1, c: RC[0] }, { p: st.p2, c: RC[1] }], size, sw, gap);
+function drawActIcon() { const b = $("#actBtn"); if (b) b.innerHTML = ringsFor(dayStat(actAll(), today()), 26, 4, 1.5); }
+function streak(all) {                                            // 1本以上読んだ日が何日続いているか
+  const d = new Date(); let n = 0;
+  if (!(all[dkey(d)]?.r.size)) d.setDate(d.getDate() - 1);
+  while (all[dkey(d)]?.r.size) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+
+/* 時間の計測：画面が表示されていて、3分以内に操作（スクロール・タップ）があれば「読んでいる」とみなす */
+(function setupTimer() {
+  let lastTick = Date.now(), lastAct = Date.now(), unsaved = 0;
+  const poke = () => { lastAct = Date.now(); };
+  ["pointerdown", "scroll", "keydown", "touchstart", "wheel"].forEach(ev => addEventListener(ev, poke, { passive: true, capture: true }));
+  setInterval(() => {
+    const now = Date.now(), dt = Math.min(now - lastTick, 10000); lastTick = now;
+    if (document.visibilityState !== "visible" || now - lastAct > ACT.idleMs) return;
+    unsaved += dt / 1000;
+    if (unsaved >= 15) { const s = unsaved; unsaved = 0; actEdit(x => { x.s += s; }); drawActIcon(); if (location.hash === "#/activity") renderActivity(true); }
+  }, 5000);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") { lastTick = lastAct = Date.now(); drawActIcon(); syncAct(); }
+    else { if (unsaved > 0) { const s = unsaved; unsaved = 0; actEdit(x => { x.s += s; }); } syncAct(true); }
+  });
+  setInterval(() => { if (ACT.dirty) syncAct(); }, 300000);
+})();
+
+/* 他の端末と記録を合算（GitHub の合鍵があるときだけ。activity.json に端末ごとに保存） */
+const actUrl = () => `https://api.github.com/repos/${GH.owner}/${encodeURIComponent(GH.repo)}/contents/${ACT.path}`;
+async function actGet() {
+  const r = await fetch(`${actUrl()}?ref=${encodeURIComponent(GH.branch)}`, { headers: ghHeaders(), cache: "no-store" });
+  if (r.status === 404) return { sha: null, data: { devices: {} } };
+  if (!r.ok) throw new Error(r.status);
+  const j = await r.json();
+  return { sha: j.sha, data: JSON.parse(b64dec(j.content)) };
+}
+async function syncAct(leaving = false) {
+  if (!token() || !navigator.onLine || ACT.busy) return;
+  ACT.busy = true;
+  try {
+    for (let i = 0; i < 3; i++) {
+      let cur;
+      if (leaving && ACT.sha !== undefined) cur = { sha: ACT.sha, data: store.get("actRemote", { devices: {} }) };
+      else cur = await actGet();
+      const data = { devices: { ...(cur.data.devices || {}) } };
+      const mine = actLocal();
+      const same = JSON.stringify(data.devices[devId] || {}) === JSON.stringify(mine);
+      data.devices[devId] = mine;
+      store.set("actRemote", data); ACT.sha = cur.sha;
+      if (same) { ACT.dirty = false; break; }
+      const body = { message: "読書の記録を更新", branch: GH.branch, content: b64enc(JSON.stringify(data) + "\n") };
+      if (cur.sha) body.sha = cur.sha;
+      const r = await fetch(actUrl(), { method: "PUT", keepalive: leaving, headers: { ...ghHeaders(), "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      if (r.ok) { ACT.sha = (await r.json()).content?.sha; ACT.dirty = false; break; }
+      if (r.status !== 409 && r.status !== 422) break;
+      leaving = false;                                          // 他の端末が先に保存していたら読み直してもう一度
+    }
+  } catch {}
+  ACT.busy = false;
+  drawActIcon();
+  if (location.hash === "#/activity") renderActivity(true);
+}
+
+function renderActivity(keepScroll) {
+  $("#hdr").style.display = "none";
+  if (!keepScroll) window.scrollTo(0, 0);
+  const all = actAll(), g = goals(), t = today();
+  const sel = state.actDay || t, st = dayStat(all, sel);
+  const base = new Date((state.actMonth || t.slice(0, 7)) + "-01T00:00:00");
+  // 今週（月曜はじまり）
+  const now = new Date(t + "T00:00:00"), mon = new Date(now); mon.setDate(now.getDate() - ((now.getDay() + 6) % 7));
+  let week = "", weekMin = 0;
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(mon); d.setDate(mon.getDate() + i); const k = dkey(d), s = dayStat(all, k); weekMin += s.min;
+    week += `<button data-day="${k}" class="${k === sel ? "sel" : ""}"><div class="w">${WD[d.getDay()]}</div>${ringsFor(s, 34, 4.5, 1.5)}<div class="m">${k <= t ? s.min + "分" : "&nbsp;"}</div></button>`.replace("<button", k > t ? '<button style="opacity:.35"' : "<button");
+  }
+  // カレンダー（日曜はじまり）
+  let cal = WD.map(w => `<div class="w">${w}</div>`).join(""), monthRead = 0, monthDone = 0;
+  for (let i = 0; i < base.getDay(); i++) cal += "<div></div>";
+  const last = new Date(base.getFullYear(), base.getMonth() + 1, 0).getDate();
+  for (let day = 1; day <= last; day++) {
+    const d = new Date(base.getFullYear(), base.getMonth(), day), k = dkey(d), s = dayStat(all, k);
+    if (s.n) monthRead++; if (s.done) monthDone++;
+    cal += `<button data-day="${k}" class="${k === t ? "today" : ""} ${k === sel ? "sel" : ""}"><span class="n">${day}</span>${k <= t ? ringsFor(s, 30, 4, 1.5) : '<svg width="30" height="30"></svg>'}</button>`;
+  }
+  const papers = allPapers();
+  const readList = st.ids.map(id => papers.find(p => p.id === id)).filter(Boolean)
+    .map(p => `<a href="#/p/${encodeURIComponent(p.id)}">${esc(titleOf(p))}</a>`).join("");
+  const selLabel = sel === t ? "今日" : `${fmtDate(sel)}（${WD[new Date(sel + "T00:00:00").getDay()]}）`;
+  $("#app").innerHTML = `<div class="detail">
+    <button class="back" onclick="history.length > 1 ? history.back() : (location.hash = '')">一覧</button>
+    <h2>記録</h2>
+    <section><h3>${selLabel}${st.done ? "・目標達成" : ""}</h3>
+      <div class="ring-hero">${ringsFor(st, 132, 17, 3)}
+        <div class="legend">
+          <div class="lg r1"><div class="k">読書時間</div><div class="v">${st.min}<small>/${g.min}分</small></div></div>
+          <div class="lg r2"><div class="k">読んだ論文</div><div class="v">${st.n}<small>/${g.read}本</small></div></div>
+        </div></div>
+      ${readList ? `<div class="readlist" style="margin-top:8px">${readList}</div>` : `<p class="hint">論文の画面で「読んだ」をオンにすると、ここに記録されます。</p>`}
+    </section>
+    <div class="stats">
+      <div><div class="k">連続で読めた日</div><div class="v">${streak(all)}<small>日</small></div></div>
+      <div><div class="k">今週の読書時間</div><div class="v">${weekMin}<small>分</small></div></div>
+    </div>
+    <section><h3>今週</h3><div class="week" id="wk">${week}</div></section>
+    <section>
+      <div class="cal-head"><button id="pm" aria-label="前の月">‹</button><b>${base.getFullYear()}年${base.getMonth() + 1}月</b><button id="nm" aria-label="次の月">›</button></div>
+      <div class="cal" id="cal">${cal}</div>
+      <p class="hint">この月：読めた日 ${monthRead}日・両方のリングを閉じた日 ${monthDone}日</p>
+    </section>
+    <section><h3>1日の目標</h3>
+      <div class="stepper"><span>読書時間</span><div class="ctl"><button data-g="min" data-d="-5">−</button><span>${g.min}分</span><button data-g="min" data-d="5">＋</button></div></div>
+      <div class="stepper"><span>読んだ論文</span><div class="ctl"><button data-g="read" data-d="-1">−</button><span>${g.read}本</span><button data-g="read" data-d="1">＋</button></div></div>
+    </section>
+    <p class="note">読書時間は、アプリを開いていて操作している間だけ数えます（3分以上なにも触らないと止まります）。${token() ? "GitHub の合鍵を入れた端末どうしで記録を合算しています。" : "いまはこの端末だけの記録です。設定で GitHub の合鍵を入れると、他の端末の記録と合算されます。"}</p>
+  </div>`;
+  $("#app").querySelectorAll("[data-day]").forEach(b => b.onclick = () => { state.actDay = b.dataset.day; renderActivity(true); });
+  const shift = (n) => { const d = new Date(base); d.setMonth(d.getMonth() + n); state.actMonth = dkey(d).slice(0, 7); renderActivity(true); };
+  $("#pm").onclick = () => shift(-1);
+  $("#nm").onclick = () => shift(1);
+  $("#app").querySelectorAll("[data-g]").forEach(b => b.onclick = () => {
+    const gg = goals(), k = b.dataset.g, lim = k === "min" ? [5, 120] : [1, 10];
+    gg[k] = Math.max(lim[0], Math.min(lim[1], gg[k] + +b.dataset.d)); store.set("goals", gg);
+    drawActIcon(); renderActivity(true);
+  });
+}
+
 function route() {
   hideGloss();
   const h = location.hash;
@@ -754,6 +956,7 @@ function route() {
   if (h === "#/add") renderForm(null);
   else if (h === "#/settings") renderSettings();
   else if (h === "#/dict") renderDict();
+  else if (h === "#/activity") renderActivity();
   else if ((m = h.match(/^#\/edit\/(.+)$/))) renderForm(decodeURIComponent(m[1]));
   else if ((m = h.match(/^#\/p\/(.+)$/))) renderDetail(decodeURIComponent(m[1]));
   else renderList();
@@ -765,10 +968,12 @@ $("#mineOnly").onclick = () => { state.mineOnly = !state.mineOnly; renderChips()
 $("#addBtn").onclick = () => { location.hash = "#/add"; };
 $("#setBtn").onclick = () => { location.hash = "#/settings"; };
 $("#dictBtn").onclick = () => { location.hash = "#/dict"; };
+$("#actBtn").onclick = () => { location.hash = "#/activity"; };
 window.addEventListener("online", () => { state.banner = ""; renderBanner(); prefetchAbstracts(); });
 window.addEventListener("offline", () => { state.banner = "📴 オフラインです。最後にネットにつながったときの内容を表示しています。"; renderBanner(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 window.addEventListener("hashchange", route);
+drawActIcon();
 load();
 </script>
 </body>
