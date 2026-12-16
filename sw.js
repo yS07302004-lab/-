@@ -1,6 +1,6 @@
 // 論文アーカイブ：オフラインでも開けるように、ページとデータを端末に保存する
-const CACHE = "paper-archive-v3";
-const CORE = ["./", "index.html", "papers.json", "mine.json", "glossary.json", "icon-180.png"];
+const CACHE = "paper-archive-v4";
+const CORE = ["./", "index.html", "papers.json", "mine.json", "glossary.json", "abstracts-ja.json", "icon-180.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));

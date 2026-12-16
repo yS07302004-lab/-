@@ -141,6 +141,8 @@
   #gloss .sec { font-size: 13px; color: var(--sub); margin-top: 8px; }
   #gloss .x { float: right; border: none; background: var(--fill); color: var(--sub); width:30px; height:30px; border-radius:50%; font-size:18px; line-height:30px; padding:0; cursor: pointer; }
   .abs { font-size: 15px; line-height: 1.6; }
+  .lnk { border:none; background:none; color:var(--accent); font-size:13px; padding:0; cursor:pointer; font-family:inherit; }
+  .abs .lab:first-child { margin-top:0; }
   .abs .lab { display:block; font-weight:600; color: var(--text); margin-top: 10px; }
   .dict-item { background: var(--card); padding:11px 16px; position:relative; }
   .dict-list { background:var(--card); border-radius:12px; overflow:hidden; }
@@ -225,7 +227,7 @@ const DAYS = [
 ];
 const WD = ["日","月","火","水","木","金","土"];
 const GH = { owner: "yS07302004-lab", repo: "-", branch: "claude/cloud-environment-setup-rt6af9", path: "mine.json" };
-const state = { papers: [], mine: [], day: "全て", q: "", fireOnly: false, mineOnly: false, banner: "" };
+const state = { absJa: {}, papers: [], mine: [], day: "全て", q: "", fireOnly: false, mineOnly: false, banner: "" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
 const store = {
@@ -233,7 +235,12 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } },
   del(k) { try { localStorage.removeItem(k); } catch {} },
 };
-const isRead = (id) => store.get("read:" + id, false);
+function isRead(id) {                                          // 一番新しい操作（どの端末でも）を採用
+  let best = marksLocal()[id] || null;
+  const devs = store.get("actRemote", {}).devices || {};
+  for (const [k, v] of Object.entries(devs)) { const m = k !== devId && v.marks && v.marks[id]; if (m && (!best || m[1] > best[1])) best = m; }
+  return best ? !!best[0] : false;
+}
 const getLocal = () => store.get("mine", []);          // この端末だけに保存された（未同期の）論文
 const setLocal = (a) => store.set("mine", a);
 const token = () => store.get("ghToken", "");
@@ -414,6 +421,7 @@ function hideGloss() { $("#gloss").classList.remove("on"); }
 
 async function load() {
   await loadGlossary();
+  try { const r = await fetch("abstracts-ja.json?t=" + Date.now()); if (r.ok) state.absJa = (await r.json()).abstracts || {}; } catch {}
   try {
     const res = await fetch("papers.json?t=" + Date.now());
     state.papers = (await res.json()).papers || [];
@@ -524,12 +532,12 @@ function renderDetail(id) {
     ${p.challenge && p.whyChallenge ? block("なぜ視点が増えるか", p.whyChallenge) : ""}
     ${oppSection(p)}
     ${p.mine ? block("自分で書いた反対意見メモ", p.opposingNote, "opp") : ""}
-    <section><h3>原文の要旨（英語）</h3><div class="abs" id="absBody"></div>
-      <div class="hint">PubMed・Europe PMC から取り込んでこの端末に保存しています（オフラインでも読めます）</div></section>
+    <section><h3 id="absH">要旨</h3><div class="abs" id="absBody"></div>
+      <div class="hint" id="absHint"></div></section>
     ${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">論文を開く</a>` : ""}
     <section>
       <label class="chk"><span>読んだ</span><input type="checkbox" id="readChk" ${isRead(p.id) ? "checked" : ""}></label>
-      <textarea id="memo" placeholder="メモ（この端末に保存されます）">${esc(store.get("memo:" + p.id, ""))}</textarea>
+      <textarea id="memo" placeholder="メモ（この端末だけに保存されます）">${esc(store.get("memo:" + p.id, ""))}</textarea>
     </section>
     ${p.mine ? `<div class="row2">
       <a class="btn ghost" href="#/edit/${encodeURIComponent(p.id)}">編集</a>
@@ -729,9 +737,23 @@ function absHtml(d) {
     return m ? `<span class="lab">${esc(m[1])}</span>${termify(m[2])}` : termify(line);
   }).join("<br>");
 }
-async function showAbstract(p) {
+async function showAbstract(p, wantEn) {
   const box = document.getElementById("absBody");
   if (!box) return;
+  const ja = state.absJa[p.id], hint = $("#absHint"), tog = (label, en) => {
+    hint.insertAdjacentHTML("beforeend", ` <button class="lnk" id="absTog">${label}</button>`);
+    $("#absTog").onclick = () => showAbstract(p, en);
+  };
+  if (ja && !wantEn) {
+    $("#absH").textContent = "要旨（日本語訳）";
+    box.innerHTML = ja.ja.map(([l, t]) => (l ? `<span class="lab">${esc(l)}</span>` : "") + termify(t)).join("<br>");
+    hint.textContent = "英語の要旨を Claude が訳したものです。";
+    tog("英語の原文を見る", true);
+    return;
+  }
+  $("#absH").textContent = "原文の要旨（英語）";
+  hint.textContent = ja ? "PubMed・Europe PMC から取り込んだ原文です。" : "日本語訳は翌朝の更新で入ります。原文はこの端末に保存され、オフラインでも読めます。";
+  if (ja) tog("日本語訳に戻る", false);
   const cached = store.get(absKey(p.id), null);
   if (cached && cached.text) { box.innerHTML = absHtml(cached); return; }
   if (cached && cached.none) { box.innerHTML = '<span class="muted">この論文は要旨を取り込めませんでした（PubMed・Europe PMC に要旨がないか、URLが論文のページではありません）。</span>'; return; }
@@ -793,8 +815,18 @@ const goals = () => ({ min: 15, read: 3, ...store.get("goals", {}) });
 const actLocal = () => store.get("act", {});                     // この端末の記録 {日付: {s: 秒, r: [論文id]}}
 const dkey = (d) => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 function actEdit(fn) { const a = actLocal(), d = today(); a[d] = a[d] || { s: 0, r: [] }; fn(a[d]); store.set("act", a); ACT.dirty = true; }
+function marksLocal() {                                        // 既読の印 {id: [1か0, 時刻]}（他の端末と共有）
+  let m = store.get("marks", null);
+  if (!m) {
+    m = {};
+    try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("read:") && store.get(k, false)) m[k.slice(5)] = [1, 0]; } } catch {}
+    store.set("marks", m);
+  }
+  return m;
+}
 function markRead(id, on) {
   store.set("read:" + id, on);
+  const m = marksLocal(); m[id] = [on ? 1 : 0, Date.now()]; store.set("marks", m); ACT.dirty = true;
   actEdit(x => { x.r = x.r.filter(i => i !== id); if (on) x.r.push(id); });
   drawActIcon();
 }
@@ -802,7 +834,7 @@ function actAll() {                                               // 全端末�
   const res = {};
   const add = (d, v) => { const x = res[d] || (res[d] = { s: 0, r: new Set() }); x.s += v.s || 0; (v.r || []).forEach(i => x.r.add(i)); };
   const devs = store.get("actRemote", {}).devices || {};
-  for (const [k, days] of Object.entries(devs)) if (k !== devId) for (const [d, v] of Object.entries(days)) add(d, v);
+  for (const [k, e] of Object.entries(devs)) if (k !== devId) for (const [d, v] of Object.entries(e.days || e)) if (/^\d{4}-/.test(d)) add(d, v);
   for (const [d, v] of Object.entries(actLocal())) add(d, v);
   return res;
 }
@@ -867,7 +899,7 @@ async function syncAct(leaving = false) {
       if (leaving && ACT.sha !== undefined) cur = { sha: ACT.sha, data: store.get("actRemote", { devices: {} }) };
       else cur = await actGet();
       const data = { devices: { ...(cur.data.devices || {}) } };
-      const mine = actLocal();
+      const mine = { days: actLocal(), marks: marksLocal() };
       const same = JSON.stringify(data.devices[devId] || {}) === JSON.stringify(mine);
       data.devices[devId] = mine;
       store.set("actRemote", data); ACT.sha = cur.sha;
@@ -883,6 +915,7 @@ async function syncAct(leaving = false) {
   ACT.busy = false;
   drawActIcon();
   if (location.hash === "#/activity") renderActivity(true);
+  else if (!location.hash || location.hash === "#") renderList();
 }
 
 function renderActivity(keepScroll) {
@@ -969,7 +1002,7 @@ $("#addBtn").onclick = () => { location.hash = "#/add"; };
 $("#setBtn").onclick = () => { location.hash = "#/settings"; };
 $("#dictBtn").onclick = () => { location.hash = "#/dict"; };
 $("#actBtn").onclick = () => { location.hash = "#/activity"; };
-window.addEventListener("online", () => { state.banner = ""; renderBanner(); prefetchAbstracts(); });
+window.addEventListener("online", () => { syncAct(); state.banner = ""; renderBanner(); prefetchAbstracts(); });
 window.addEventListener("offline", () => { state.banner = "📴 オフラインです。最後にネットにつながったときの内容を表示しています。"; renderBanner(); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 window.addEventListener("hashchange", route);
