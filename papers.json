@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2026-12-18-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-18",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "線維筋痛症への痛みの神経科学教育：SR＆MA",
+      "titleEn": "Pain Neuroscience Education in Fibromyalgia Syndrome: A Systematic Review and Meta-Analysis",
+      "journal": "Pain Management Nursing（12月オンライン先行公開）",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119824/",
+      "summary": "SR&MA、17本のRCT、n=1,784。PNE（痛みの神経科学教育：痛みの脳・神経の仕組みを患者に教える介入）で、介入終了時に痛み SMD −0.57、運動恐怖 −0.79、破局的思考 −0.36、抑うつ −0.58と改善。痛みの改善は3か月時点でも保たれる傾向。",
+      "clinical": "FMS（線維筋痛症：全身の広範な痛みが続く病態）のような「どこを触っても痛い」患者には、施術だけでなく痛みの仕組みの説明を組み合わせる価値がある。特に「動くと悪化する」という恐怖を下げる目的で。",
+      "limitations": "割り付け・盲検化でバイアスが高い研究が多い。GRADE評価はなし。対象は平均48歳。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "PNEのアンブレラレビュー（12月11日に紹介、PMID 38075271）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38075271/",
+            "point": "PNE単独では痛み・障害に有意な改善が無く、他の治療と組み合わせたときに上乗せ効果が出るという結論。その中のWatsonら（2019）のSRでも痛み・障害への効果は臨床的に小さく、確実性は低い。"
+          }
+        ],
+        "interpretation": "「PNEは単独で使うより運動とセットで」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-18-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-18",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "運動器の痛みへのCBT：SR＆MA",
+      "titleEn": "Efficacy of cognitive behavioral therapy for musculoskeletal pain: a systematic review and meta-analysis",
+      "journal": "Frontiers in Psychology",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41640593/",
+      "summary": "SR&MA、14本のRCT、n=約2,700〜3,300（抄録と本文で数字が食い違う）。CBT（認知行動療法：痛みへの考え方・行動のくせを変えていく心理療法）で、痛み SMD −0.41（95%CI −0.62〜−0.20）、障害 −0.20、破局的思考 −0.77。いちばん大きく動いたのは「痛みへの捉え方」で、痛み・機能の改善は小〜中程度。著者自身も多面的なケアに加えるものと位置づけている。",
+      "clinical": "「この腰は一生治らない」のような破局的な発言が多い患者には、声かけで捉え方を整えることが、痛みの軽減よりも先に効いてくる可能性がある。",
+      "limitations": "異質性（I²）が約86%と高く、出版バイアス（効果が出た研究ほど論文になりやすい偏り）の兆候あり。追跡期間は短い。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "CochraneのSR（75本のRCT、CD007407）",
+            "url": "https://www.cochrane.org/CD007407",
+            "point": "CBTの痛みへの効果は通常ケアと比べて小さく（SMD −0.22、確実性は中）、運動・教育などの能動的な対照と比べると「ごく小さい」（−0.09）。6〜12か月後には優位性がほぼ消えていた。"
+          }
+        ],
+        "interpretation": "規模・方法論ともCochraneの方が強いので、「通常ケアよりは少し良いが、運動に置き換わるほどではない」と解釈するのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-18-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-18",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "急性の腰痛・頚部痛にオピオイドはプラセボに勝てなかった：OPAL試験",
+      "titleEn": "Opioid analgesia for acute low back pain and neck pain (the OPAL trial): a randomised placebo-controlled trial",
+      "journal": "Lancet",
+      "year": "2023",
+      "design": "RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37392748/",
+      "summary": "三重盲検（患者・医療者・評価者のすべてが群を知らない）のプラセボ対照RCT、n=347。通常ケアにオキシコドン＋ナロキソン（最長6週）を加えた群と偽薬を加えた群で、6週時点の痛み（0〜10）はオピオイド群2.78、偽薬群2.25。差0.53（95%CI −0.00〜1.07、p=0.051）で、オピオイドの優位性は示されなかった。便秘などの副作用はオピオイド群に多かった。",
+      "clinical": "「強い薬ほど効く」とは限らない。急性腰痛は自然経過＋安心させる説明＋活動の維持が軸、と患者に説明するときの根拠になる。",
+      "limitations": "脱落が多い。試したのは徐放性（ゆっくり効く）の1剤だけで、対象は中等度の痛みが中心。",
+      "whyChallenge": "痛みは薬で神経を「止める」だけでは減らないことがある。偽薬群の改善の大きさから、自然経過と文脈（期待・説明）の効果の大きさが見える。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Lancetへの批判のLetter（Wahba & Macintyre 2024）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38823989/",
+            "point": "徐放性製剤は急性痛向きでない、強い急性痛ではなく亜急性・中等度の痛みが対象、p=0.051で脱落も多い、などの批判。"
+          },
+          {
+            "title": "PainScienceのまとめ",
+            "url": "https://www.painscience.com/blog/trouble-with-the-opal-trial-of-opioids-for-back-pain.html",
+            "point": "偽薬群の約4分の1が別のオピオイドを使っていた、などの問題点を整理。"
+          }
+        ],
+        "interpretation": "妥当な読み方は「この薬・この対象では上乗せ効果が示されなかった」まで。"
+      }
+    },
+    {
       "id": "2026-12-17-1",
       "no": 1,
       "challenge": false,
