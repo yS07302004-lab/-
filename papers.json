@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2026-12-19-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-19",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "ノルディックハムストリングを予防プログラムに入れると、ハムストリング肉離れが約半分に減る",
+      "titleEn": "Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries: a systematic review and meta-analysis of 8459 athletes",
+      "journal": "BJSM",
+      "year": "2019",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1136/bjsports-2018-100045",
+      "summary": "SR&MA、15研究（うちRCT 7件）、n=8,459、肉離れ525件。NHE（ノルディックハムストリングエクササイズ：膝立ちで足首を固定し、体をゆっくり前に倒してハムを伸ばしながら耐える運動）を含むプログラムで、肉離れの発生が約51%減った。RR 0.49、95%CI 0.32〜0.74。ランダム化試験だけでもRR 0.52。",
+      "clinical": "ダッシュの多い競技の予防メニューの候補。導入は少ない回数から始め、継続して続けることが大事。",
+      "limitations": "I²（異質性：研究ごとの結果のばらつき）74%と大きい。対象は主に成人のサッカー選手。女子や豪州式フットボールの研究では差が出ていない。小学生のデータは無い。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Impellizzeri らの再解析（J Clin Epidemiol 2021）",
+            "url": "https://doi.org/10.1016/j.jclinepi.2021.09.007",
+            "point": "非ランダム化研究の混在、NHE以外の運動との併用、再発の重複カウントの可能性を指摘。「効果の幅が広すぎて確実とは言えない」とし、GRADEは低〜非常に低と評価した。"
+          }
+        ],
+        "interpretation": "減らす方向の可能性は高いものの、「半減」という数字は過大かもしれない。"
+      }
+    },
+    {
+      "id": "2026-12-19-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-19",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "筋トレ中のたんぱく質補給は筋量・筋力を少しだけ上げ、1日約1.6g/kgで頭打ち",
+      "titleEn": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults",
+      "journal": "BJSM",
+      "year": "2018",
+      "design": "SR・MA＋メタ回帰",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/",
+      "summary": "SR&MA＋メタ回帰、49RCT、n=1,863。補給をすると1RMが+2.49kg、FFM（除脂肪量）が+0.30kg増えた。トレーニング経験者ほど効果が大きく、年齢が上がるほど効果は小さい。効果は1日1.62g/kg（95%CI 1.03〜2.20）で頭打ちになった。",
+      "clinical": "栄養指導では「まず筋トレそのもの、たんぱく質は上乗せ」と伝えるのが妥当。目安は体重×1.6g/日。",
+      "limitations": "頭打ちの点（1.6g/kg）は統計的に有意ではなく、95%CIも広い。筆頭著者には乳業団体からの資金がある。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "健康な高齢者を対象としたSR&MA（Am J Clin Nutr 2018、36研究、n=1,682）",
+            "url": "https://doi.org/10.1093/ajcn/nqy192",
+            "point": "たんぱく質補給を筋トレに上乗せしても追加の効果は無かった（元々の摂取量が足りていた人が多い）。"
+          },
+          {
+            "title": "Nunes 2022（同グループの新しいMA、74RCT）",
+            "url": "https://doi.org/10.1002/jcsm.12922",
+            "point": "SMD 0.22で、小さいが効果ありだった。"
+          }
+        ],
+        "interpretation": "若年の経験者では「小さいが効果あり」、元々十分にとれている高齢者では効果が乏しい、と解釈するのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-19-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-19",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "軽い重さでも重い重さでも筋肥大は同じで、運動後の「ホルモン上昇」は効果と関係しなかった",
+      "titleEn": "Neither load nor systemic hormones determine resistance training-mediated hypertrophy or strength gains in resistance-trained young men",
+      "journal": "J Appl Physiol",
+      "year": "2016",
+      "design": "RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27174923/",
+      "summary": "RCT、n=49（筋トレ経験のある若年男性）、12週間。軽負荷群（1RMの30〜50%で20〜25回）と高負荷群（75〜90%で8〜12回）、どちらも限界まで。除脂肪量と筋線維の太さは両群で増え、群間差なし。筋力も両群で増えた（差はベンチプレスだけで高負荷群が上回った）。運動直後のテストステロンなどの上昇は、筋肥大とも筋力の伸びとも相関しなかった。",
+      "clinical": "子どもや術後の人など、重い重量を使えない相手でも「限界近くまで回数を重ねる」ことで筋肥大は狙える。",
+      "limitations": "対象は若年の経験者男性だけで、子ども・女性・高齢者には当てはめにくい。最大筋力を伸ばしたいなら、高負荷のほうが有利な可能性はある。",
+      "whyChallenge": "「成長ホルモンを出すために短い休憩で追い込む」という現場の通説を問い直すきっかけになる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Morton 側の追試（Front Physiol 2018）",
+            "url": "https://doi.org/10.3389/fphys.2018.01373",
+            "point": "Mangineら（JSCR 2017、n=26）は構造方程式モデルで、運動で上がるテストステロンが筋の大きさと関係すると報告したが、規模が小さく相関を見たモデルにとどまる。この追試では、血中ホルモンではなく筋の中のアンドロゲン受容体の量が肥大と関連していた。"
+          }
+        ],
+        "interpretation": "「一時的な血中ホルモンの上昇は主役ではない」という見方のほうが根拠は強い。"
+      }
+    },
+    {
       "id": "2026-12-18-1",
       "no": 1,
       "challenge": false,
