@@ -76,6 +76,9 @@
   /* 詳細画面 */
   .back { background:none; border:none; color:var(--accent); font-size:17px; padding:6px 0; cursor:pointer;
           display:inline-flex; align-items:center; gap:4px; margin-top: env(safe-area-inset-top); }
+  /* iPad：左上のウインドウ操作ボタン（・・・／拡大）とかぶらないよう、戻るボタンを下げる */
+  .ipad .back { margin-top: calc(env(safe-area-inset-top) + 44px); }
+  .ipad header { padding-top: calc(6px + env(safe-area-inset-top) + 30px); }
   .back::before { content:""; width:11px; height:19px; display:inline-block;
      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 19' fill='none' stroke='%23007aff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 2 2 9.5 9 17'/%3E%3C/svg%3E") no-repeat center / contain; }
   .detail h2 { font-size:26px; font-weight:700; margin:10px 0 4px; line-height:1.25; letter-spacing:0; }
@@ -215,6 +218,8 @@
 <div id="gloss" role="dialog" aria-modal="true"><div class="sheet" id="glossSheet"></div></div>
 
 <script>
+// iPad を判定（iPadOS は Mac として名乗るので、タッチ対応かどうかで見分ける）
+if (/iPad/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) document.documentElement.classList.add("ipad");
 const DAYS = [
   { key: "全て", label: "全て" },
   { key: "月", label: "月・鍼灸", theme: "鍼灸" },
