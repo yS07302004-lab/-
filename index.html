@@ -192,6 +192,9 @@
   .stepper .ctl button { border:none; background:none; color:var(--text); font-size:20px; width:46px; height:32px; cursor:pointer; }
   .stepper .ctl span { min-width:58px; text-align:center; font-variant-numeric: tabular-nums; font-size:15px; }
   .readlist a { display:block; color:var(--accent); text-decoration:none; padding:6px 0; font-size:15px; }
+  .readlist .rk { margin-left:6px; font-size:11px; color:var(--sub); background:var(--fill); border-radius:5px; padding:1px 6px; white-space:nowrap; }
+  .lg .sub { font-size:13px; color:var(--sub); margin-top:2px; }
+  label.chk2 { margin-top:14px; padding-top:12px; border-top:.5px solid var(--line); }
   .readlist a + a { border-top:.5px solid var(--line); }
 </style>
 </head>
@@ -240,11 +243,12 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch { return false; } },
   del(k) { try { localStorage.removeItem(k); } catch {} },
 };
-function isRead(id) {                                          // 一番新しい操作（どの端末でも）を採用
+const isRead = (id) => readState(id) > 0;
+function readState(id) {                                       // 1=要旨を読んだ, 2=本文まで読んだ（足し算）。一番新しい操作（どの端末でも）を採用
   let best = marksLocal()[id] || null;
   const devs = store.get("actRemote", {}).devices || {};
   for (const [k, v] of Object.entries(devs)) { const m = k !== devId && v.marks && v.marks[id]; if (m && (!best || m[1] > best[1])) best = m; }
-  return best ? !!best[0] : false;
+  return best ? +best[0] || 0 : 0;
 }
 const getLocal = () => store.get("mine", []);          // この端末だけに保存された（未同期の）論文
 const setLocal = (a) => store.set("mine", a);
@@ -490,7 +494,7 @@ function renderList() {
     const uns = p.unsynced ? `<span class="tag wait">この端末のみ</span>` : "";
     html += `<a class="card" href="#/p/${encodeURIComponent(p.id)}"><div class="body">
       <div class="t">${esc(titleOf(p))}</div>
-      <div class="meta">${mine}${ch}${p.design ? `<span class="tag">${esc(p.design)}</span>` : ""}${opp}${wait}${uns}${isRead(p.id) ? '<span class="tag read">✓ 既読</span>' : ""}</div>
+      <div class="meta">${mine}${ch}${p.design ? `<span class="tag">${esc(p.design)}</span>` : ""}${opp}${wait}${uns}${readState(p.id) & 2 ? '<span class="tag read">✓ 本文まで</span>' : readState(p.id) & 1 ? '<span class="tag read">✓ 要旨</span>' : ""}</div>
     </div>${CHEV}</a>`;
   }
   if (open) html += "</div>";
@@ -542,7 +546,8 @@ function renderDetail(id) {
       <div class="hint" id="absHint"></div></section>
     ${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">論文を開く</a>` : ""}
     <section>
-      <label class="chk"><span>読んだ</span><input type="checkbox" id="readChk" ${isRead(p.id) ? "checked" : ""}></label>
+      <label class="chk"><span>要旨を読んだ</span><input type="checkbox" id="readChk" ${readState(p.id) & 1 ? "checked" : ""}></label>
+      <label class="chk chk2"><span>本文まで読んだ</span><input type="checkbox" id="fullChk" ${readState(p.id) & 2 ? "checked" : ""}></label>
       <textarea id="memo" placeholder="${token() ? "メモ（他の端末と共有されます）" : "メモ（この端末に保存されます）"}">${esc(getMemo(p.id))}</textarea>
     </section>
     ${p.mine ? `<div class="row2">
@@ -550,7 +555,8 @@ function renderDetail(id) {
       <button class="btn danger" id="delBtn">削除</button></div><div id="err" class="err"></div>` : ""}
   </div>`;
   showAbstract(p);
-  $("#readChk").onchange = (e) => markRead(p.id, e.target.checked);
+  $("#readChk").onchange = (e) => markRead(p.id, 1, e.target.checked);
+  $("#fullChk").onchange = (e) => markRead(p.id, 2, e.target.checked);
   $("#memo").oninput = (e) => setMemo(p.id, e.target.value);
   if (p.mine) $("#delBtn").onclick = async () => {
     if (!confirm("この論文を削除しますか？（他の端末からも消えます。元に戻せません）")) return;
@@ -667,6 +673,9 @@ function renderForm(editId) {
 }
 
 /* ---------- 設定（GitHub の合鍵） ---------- */
+const tokenUrl = () => "https://github.com/settings/personal-access-tokens/new?" + new URLSearchParams({
+  name: "論文アーカイブ", description: "論文アーカイブのアプリ用（自分で追加した論文・記録・メモの同期）",
+  target_name: GH.owner, expires_in: "365", contents: "write" }).toString();
 function renderSettings() {
   $("#hdr").style.display = "none";
   window.scrollTo(0, 0);
@@ -676,13 +685,14 @@ function renderSettings() {
     <h2>他の端末と共有</h2>
     <p class="note" style="font-size:14px">自分で追加した論文を他の端末でも見られるようにするには、端末ごとに一度だけ「GitHub の合鍵（トークン）」を入れます。</p>
     <section><h3>状態</h3><p>${has ? "✅ 設定済み（この端末で追加した論文は GitHub に保存されます）" : "未設定（この端末だけに保存されます）"}</p></section>
-    <section><h3>合鍵の作り方（最初の1回だけ）</h3><p>1. GitHub にログインして、右上のアイコン → Settings → 一番下の Developer settings
-2. Personal access tokens → Fine-grained tokens → Generate new token
-3. Token name：論文アーカイブ／Expiration：好きな期限（最長1年）
-4. Repository access：Only select repositories → このリポジトリ（-）だけを選ぶ
-5. Permissions → Repository permissions → Contents を「Read and write」
-6. Generate token を押して、出てきた文字列（github_pat_…）をコピー
-※ 同じ合鍵を他の端末にも貼れば使えます。合鍵は人に見せないでください。</p></section>
+    <section><h3>合鍵の作り方（最初の1回だけ）</h3>
+      <a class="btn" style="margin-top:6px" target="_blank" rel="noopener" href="${tokenUrl()}">GitHub で合鍵を作る</a>
+      <p style="margin-top:12px">1. 上のボタンを押す（GitHub にログインした状態で開きます。名前・期限・権限は入力済み）
+2. Repository access で「Only select repositories」を選び、このリポジトリ「-」だけを選ぶ
+3. 下の Permissions で Contents が「Read and write」になっているか確認
+4. 一番下の「Generate token」を押し、出てきた文字列（github_pat_…）をコピー
+5. この画面に戻って下の欄に貼り、「保存して確認」
+※ 同じ合鍵を他の端末にも貼れば使えます。合鍵は人に見せないでください。期限（1年）が切れたら作り直して、全部の端末に入れ直してください。</p></section>
     <form id="sf">
       <label class="f">合鍵（github_pat_…）<input name="tok" type="password" autocomplete="off" placeholder="${has ? "設定済み（変更する場合のみ入力）" : "ここに貼り付け"}"></label>
       <div id="err" class="err"></div>
@@ -830,24 +840,28 @@ function marksLocal() {                                        // 既読の印 {
   }
   return m;
 }
-function markRead(id, on) {
-  store.set("read:" + id, on);
-  const m = marksLocal(); m[id] = [on ? 1 : 0, Date.now()]; store.set("marks", m); ACT.dirty = true;
-  actEdit(x => { x.r = x.r.filter(i => i !== id); if (on) x.r.push(id); });
+function markRead(id, bit, on) {
+  const v = on ? (readState(id) | bit) : (readState(id) & ~bit);
+  store.set("read:" + id, v > 0);
+  const m = marksLocal(); m[id] = [v, Date.now()]; store.set("marks", m); ACT.dirty = true;
+  actEdit(x => {
+    x.r = x.r.filter(i => i !== id); if (v) x.r.push(id);
+    x.f = (x.f || []).filter(i => i !== id); if (v & 2) x.f.push(id);
+  });
   drawActIcon();
 }
 function actAll() {                                               // 全端末の合計
   const res = {};
-  const add = (d, v) => { const x = res[d] || (res[d] = { s: 0, r: new Set() }); x.s += v.s || 0; (v.r || []).forEach(i => x.r.add(i)); };
+  const add = (d, v) => { const x = res[d] || (res[d] = { s: 0, r: new Set(), f: new Set() }); x.s += v.s || 0; (v.r || []).forEach(i => x.r.add(i)); (v.f || []).forEach(i => x.f.add(i)); };
   const devs = store.get("actRemote", {}).devices || {};
   for (const [k, e] of Object.entries(devs)) if (k !== devId) for (const [d, v] of Object.entries(e.days || e)) if (/^\d{4}-/.test(d)) add(d, v);
   for (const [d, v] of Object.entries(actLocal())) add(d, v);
   return res;
 }
 function dayStat(all, d) {
-  const x = all[d] || { s: 0, r: new Set() }, g = goals();
+  const x = all[d] || { s: 0, r: new Set(), f: new Set() }, g = goals();
   const min = Math.floor(x.s / 60), n = x.r.size;
-  return { min, n, ids: [...x.r], p1: min / g.min, p2: n / g.read, done: min >= g.min && n >= g.read };
+  return { min, n, nf: x.f.size, full: x.f, ids: [...x.r], p1: min / g.min, p2: n / g.read, done: min >= g.min && n >= g.read };
 }
 function ringsSvg(vals, size, sw, gap = 2) {
   const c = size / 2; let r = c - sw / 2, out = "";
@@ -994,7 +1008,7 @@ function renderActivity(keepScroll) {
   }
   const papers = allPapers();
   const readList = st.ids.map(id => papers.find(p => p.id === id)).filter(Boolean)
-    .map(p => `<a href="#/p/${encodeURIComponent(p.id)}">${esc(titleOf(p))}</a>`).join("");
+    .map(p => `<a href="#/p/${encodeURIComponent(p.id)}">${esc(titleOf(p))}<span class="rk">${st.full.has(p.id) ? "本文まで" : "要旨"}</span></a>`).join("");
   const selLabel = sel === t ? "今日" : `${fmtDate(sel)}（${WD[new Date(sel + "T00:00:00").getDay()]}）`;
   $("#app").innerHTML = `<div class="detail">
     <button class="back" onclick="history.length > 1 ? history.back() : (location.hash = '')">一覧</button>
@@ -1003,9 +1017,9 @@ function renderActivity(keepScroll) {
       <div class="ring-hero">${ringsFor(st, 132, 17, 3)}
         <div class="legend">
           <div class="lg r1"><div class="k">読書時間</div><div class="v">${st.min}<small>/${g.min}分</small></div></div>
-          <div class="lg r2"><div class="k">読んだ論文</div><div class="v">${st.n}<small>/${g.read}本</small></div></div>
+          <div class="lg r2"><div class="k">読んだ論文</div><div class="v">${st.n}<small>/${g.read}本</small></div><div class="sub">うち本文まで ${st.nf}本</div></div>
         </div></div>
-      ${readList ? `<div class="readlist" style="margin-top:8px">${readList}</div>` : `<p class="hint">論文の画面で「読んだ」をオンにすると、ここに記録されます。</p>`}
+      ${readList ? `<div class="readlist" style="margin-top:8px">${readList}</div>` : `<p class="hint">論文の画面で「要旨を読んだ」か「本文まで読んだ」をオンにすると、ここに記録されます。</p>`}
     </section>
     <div class="stats">
       <div><div class="k">連続で読めた日</div><div class="v">${streak(all)}<small>日</small></div></div>
