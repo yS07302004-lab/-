@@ -435,6 +435,7 @@ async function load() {
     state.loadError = true;
   }
   await loadMine();
+  await refreshRemoteMemos();
   state.day = store.get("day", "全て");
   renderChips();
   route();
@@ -542,7 +543,7 @@ function renderDetail(id) {
     ${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">論文を開く</a>` : ""}
     <section>
       <label class="chk"><span>読んだ</span><input type="checkbox" id="readChk" ${isRead(p.id) ? "checked" : ""}></label>
-      <textarea id="memo" placeholder="メモ（この端末だけに保存されます）">${esc(store.get("memo:" + p.id, ""))}</textarea>
+      <textarea id="memo" placeholder="${token() ? "メモ（他の端末と共有されます）" : "メモ（この端末に保存されます）"}">${esc(getMemo(p.id))}</textarea>
     </section>
     ${p.mine ? `<div class="row2">
       <a class="btn ghost" href="#/edit/${encodeURIComponent(p.id)}">編集</a>
@@ -550,7 +551,7 @@ function renderDetail(id) {
   </div>`;
   showAbstract(p);
   $("#readChk").onchange = (e) => markRead(p.id, e.target.checked);
-  $("#memo").oninput = (e) => store.set("memo:" + p.id, e.target.value);
+  $("#memo").oninput = (e) => setMemo(p.id, e.target.value);
   if (p.mine) $("#delBtn").onclick = async () => {
     if (!confirm("この論文を削除しますか？（他の端末からも消えます。元に戻せません）")) return;
     const btn = $("#delBtn"); btn.disabled = true; btn.textContent = "削除中…";
@@ -560,7 +561,7 @@ function renderDetail(id) {
         if (!token()) throw new Error("他の端末と共有している論文の削除には、設定で GitHub の合鍵が必要です");
         await ghUpdate(list => list.filter(x => x.id !== p.id), `論文を削除: ${titleOf(p)}`);
       }
-      store.del("read:" + p.id); store.del("memo:" + p.id);
+      store.del("read:" + p.id); setMemo(p.id, "");
       location.hash = "";
     } catch (e) { $("#err").textContent = e.message; btn.disabled = false; btn.textContent = "削除"; }
   };
@@ -895,6 +896,49 @@ async function actGet() {
   const j = await r.json();
   return { sha: j.sha, data: JSON.parse(b64dec(j.content)) };
 }
+/* メモの共有：合鍵から作った鍵で暗号化してから保存する（公開リポジトリでも中身は読めない） */
+function memosLocal() {                                        // {id: [本文, 時刻]}
+  let m = store.get("memos", null);
+  if (!m) {
+    m = {};
+    try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith("memo:")) { const v = store.get(k, ""); if (v) m[k.slice(5)] = [v, 0]; } } } catch {}
+    store.set("memos", m);
+  }
+  return m;
+}
+function getMemo(id) {
+  let best = memosLocal()[id] || null;
+  for (const mm of Object.values(ACT.remoteMemos || {})) { const v = mm && mm[id]; if (v && (!best || v[1] > best[1])) best = v; }
+  return best ? best[0] : "";
+}
+function setMemo(id, text) {
+  const m = memosLocal(); m[id] = [text, Date.now()]; store.set("memos", m);
+  store.set("memo:" + id, text); ACT.dirty = true;
+}
+const u8b64 = (u8) => { let s = ""; for (let i = 0; i < u8.length; i += 8192) s += String.fromCharCode(...u8.subarray(i, i + 8192)); return btoa(s); };
+const b64u8 = (s) => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function memoKey() {
+  if (ACT.keyFor === token()) return ACT.key;
+  const raw = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("paper-archive-memo:" + token()));
+  ACT.key = await crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["encrypt", "decrypt"]); ACT.keyFor = token();
+  return ACT.key;
+}
+async function encMemos(obj) {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, await memoKey(), new TextEncoder().encode(JSON.stringify(obj))));
+  return { iv: u8b64(iv), ct: u8b64(ct) };
+}
+async function decMemos(e) {
+  try { return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64u8(e.iv) }, await memoKey(), b64u8(e.ct)))); }
+  catch { return null; }                                       // 別の合鍵で書かれたものは読めないので無視
+}
+async function refreshRemoteMemos() {
+  if (!token() || !window.crypto?.subtle) return;
+  const devs = store.get("actRemote", {}).devices || {}, out = {};
+  for (const [k, v] of Object.entries(devs)) if (k !== devId && v.memo) out[k] = await decMemos(v.memo);
+  ACT.remoteMemos = out;
+}
+
 async function syncAct(leaving = false) {
   if (!token() || !navigator.onLine || ACT.busy) return;
   ACT.busy = true;
@@ -905,19 +949,22 @@ async function syncAct(leaving = false) {
       else cur = await actGet();
       const data = { devices: { ...(cur.data.devices || {}) } };
       const mine = { days: actLocal(), marks: marksLocal() };
+      const mj = JSON.stringify(memosLocal()), sentKey = mj + "|" + token().slice(-8), prev = data.devices[devId];
+      if (mj !== "{}" && window.crypto?.subtle) mine.memo = (prev?.memo && store.get("memoSent", "") === sentKey) ? prev.memo : await encMemos(memosLocal());
       const same = JSON.stringify(data.devices[devId] || {}) === JSON.stringify(mine);
       data.devices[devId] = mine;
       store.set("actRemote", data); ACT.sha = cur.sha;
-      if (same) { ACT.dirty = false; break; }
+      if (same) { ACT.dirty = false; store.set("memoSent", sentKey); break; }
       const body = { message: "読書の記録を更新", branch: GH.branch, content: b64enc(JSON.stringify(data) + "\n") };
       if (cur.sha) body.sha = cur.sha;
       const r = await fetch(actUrl(), { method: "PUT", keepalive: leaving, headers: { ...ghHeaders(), "Content-Type": "application/json" }, body: JSON.stringify(body) });
-      if (r.ok) { ACT.sha = (await r.json()).content?.sha; ACT.dirty = false; break; }
+      if (r.ok) { ACT.sha = (await r.json()).content?.sha; ACT.dirty = false; store.set("memoSent", sentKey); break; }
       if (r.status !== 409 && r.status !== 422) break;
       leaving = false;                                          // 他の端末が先に保存していたら読み直してもう一度
     }
   } catch {}
   ACT.busy = false;
+  await refreshRemoteMemos();
   drawActIcon();
   if (location.hash === "#/activity") renderActivity(true);
   else if (!location.hash || location.hash === "#") renderList();
