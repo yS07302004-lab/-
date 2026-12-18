@@ -1905,6 +1905,26 @@
    "keys": [
     "WOSI"
    ]
+  },
+  {
+   "abbr": "NHE",
+   "full": "Nordic Hamstring Exercise",
+   "ja": "ノルディックハムストリングエクササイズ",
+   "note": "膝立ちで足首を固定し、体をゆっくり前に倒してハムストリングを伸ばしながら耐える運動。ハムストリング肉離れの予防メニューの代表",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "NHE"
+   ]
+  },
+  {
+   "abbr": "FFM",
+   "full": "Fat-Free Mass",
+   "ja": "除脂肪量",
+   "note": "体重から脂肪を除いた量で、主に筋。DXAなどで測り、筋トレ研究で筋量の指標として使われる",
+   "section": "検査・生理指標",
+   "keys": [
+    "FFM"
+   ]
   }
  ],
  "ignore": [
@@ -1949,6 +1969,7 @@
   "SNS",
   "SWIFFT",
   "VOLCON",
-  "OPAL"
+  "OPAL",
+  "JSCR"
  ]
 }
