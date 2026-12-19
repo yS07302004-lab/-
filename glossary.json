@@ -1925,6 +1925,27 @@
    "keys": [
     "FFM"
    ]
+  },
+  {
+   "abbr": "OSS",
+   "full": "Oxford Shoulder Score",
+   "ja": "オックスフォード肩スコア",
+   "note": "肩の痛みと生活での使いにくさを患者が12問で答える。0〜48点で高いほど良い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "OSS"
+   ]
+  },
+  {
+   "abbr": "METs",
+   "full": "Metabolic Equivalents",
+   "ja": "代謝当量（メッツ）",
+   "note": "運動が安静時の何倍のエネルギーを使うかを表す単位。時間を掛けた「METs·min」や「METs·時」で運動量を表す",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "METs",
+    "MET"
+   ]
   }
  ],
  "ignore": [
@@ -1970,6 +1991,7 @@
   "SWIFFT",
   "VOLCON",
   "OPAL",
-  "JSCR"
+  "JSCR",
+  "CSAW"
  ]
 }
