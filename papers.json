@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2026-12-20-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-20",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "痛みのない人の脊椎画像にも「変性」はふつうにある",
+      "titleEn": "Systematic Literature Review of Imaging Features of Spinal Degeneration in Asymptomatic Populations",
+      "journal": "AJNR Am J Neuroradiol",
+      "year": "2015",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.3174/ajnr.A4173",
+      "summary": "SR&MA、33研究、無症状者 n=3,110（MRI 32件・CT 1件）。腰痛のない人でも、椎間板変性は20歳で37%→80歳で96%、椎間板膨隆は30%→84%、突出は29%→43%。画像の「変性」は加齢の一部であることが多く、それだけで痛みの原因とは言えない。",
+      "clinical": "「ヘルニアがあると言われた」と不安な患者さんへの説明材料に。画像所見より、症状・所見との一致（神経学的所見、動作での再現性など）を優先して評価する。",
+      "limitations": "横断研究（ある一時点だけを見る研究）の集計で、所見が将来の痛みを予測するかは分からない。研究ごとに画像判定の基準がばらつく。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "同じ研究グループの別のMA（14研究、50歳以下 n=3,097）",
+            "url": "https://doi.org/10.3174/ajnr.A4498",
+            "point": "腰痛のある人の方が椎間板膨隆（OR 7.54）、Modic 1型変化（椎体の骨髄の炎症性変化）OR 4.01、分離症 OR 5.06 などが多かった。どちらも観察研究のSRで強さは同程度。"
+          }
+        ],
+        "interpretation": "高齢者では所見は「ほぼ全員にある」ので意味が薄いが、若年者では一部の所見は痛みと関連しうる（因果は未証明）、と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-20-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-20",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "膝OA（変形性膝関節症）の筋トレは「量を増やすほど効く」わけではない",
+      "titleEn": "Association Between Prescribed Dosage of Resistance Exercise and Change in Pain and Physical Function in Knee Osteoarthritis: A Systematic Review With Meta-Regression",
+      "journal": "Musculoskeletal Care",
+      "year": "2025",
+      "design": "SR＋メタ回帰",
+      "url": "https://doi.org/10.1002/msc.70110",
+      "summary": "SR＋メタ回帰、RCT 14件、n=1,274。確実性は低。処方された筋トレの総量（回数×頻度×強度×期間）、頻度、強度、期間のどれも、痛み・機能の改善と関連しなかった。「多くやれば効く」より、個別に量を決める方がよさそう。",
+      "clinical": "膝OAの患者さんに高強度・高頻度を無理に求めず、続けられる量で始めてよい根拠に。「量」より継続（アドヒアランス：処方どおり続けられているか）を重視。",
+      "limitations": "65件以上の候補のうち量の条件を全部書いていたのは14件だけ。I²は痛みで97%。実際に行った量ではなく「処方」量で解析。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "膝・股関節OAの用量反応MA（28RCT、n=2,164）",
+            "url": "https://doi.org/10.3389/fpubh.2025.1623679",
+            "point": "量と効果はU字型で、週約680 METs·minが最適、多すぎると効果が下がったと報告。ただしこちらも質は低く、出版バイアスあり。"
+          }
+        ],
+        "interpretation": "どちらも決定的ではなく、「少なすぎず多すぎず、続けられる量」が現時点では妥当。11/29に紹介したRMD Openの総説では、運動療法の効果自体が小さく一時的という見方もある。"
+      }
+    },
+    {
+      "id": "2026-12-20-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-20",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "肩の「骨を削る手術」は、偽手術（カメラを入れるだけ）と差がなかった（CSAW試験）",
+      "titleEn": "Arthroscopic subacromial decompression for subacromial shoulder pain (CSAW): a multicentre, pragmatic, parallel group, placebo-controlled, three-group, randomised surgical trial",
+      "journal": "Lancet",
+      "year": "2018",
+      "design": "RCT（プラセボ対照・3群）",
+      "url": "https://doi.org/10.1016/S0140-6736(17)32457-1",
+      "summary": "プラセボ対照の3群RCT、英国の多施設、n=313（肩峰下除圧術106・関節鏡のみ103・治療なし104）。OSS（オックスフォード肩スコア：0〜48点、高いほど良い）は6か月時点で、除圧術と関節鏡のみ（骨を削らない）の差が−1.3点（95%CI −3.9〜1.3）で差なし。手術群は治療なしより2.8〜4.2点良かったが、臨床的に意味のある差かは不明確。1年時点でも同じ傾向。",
+      "clinical": "「インピンジメント（肩峰と腱板がぶつかる）だから削る」という構造の説明だけでは効果を説明できない。保存療法・運動療法で経過を見る判断や患者説明に使える。",
+      "limitations": "割り付けどおりの治療を受けなかった人が多い（関節鏡のみ群で42%）。治療なし群は盲検化ができず、追跡は1年まで。",
+      "whyChallenge": "「手術で効いた」ように見える改善の多くが、構造の修正ではなく文脈（期待・自然経過・術後リハ）で起きうることを示すから。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Lädermann らの論評",
+            "url": "https://bmjopensem.bmj.com/content/4/1/e000454",
+            "point": "対象者の選び方が広すぎる、画像判定が統一されていない、外傷性と慢性を分けていない、術者の経験、追跡が短いなどを批判。"
+          },
+          {
+            "title": "英国の肩肘外科学会（BESS）・整形外科学会（BOA）の声明",
+            "url": "https://www.boa.ac.uk/resource/statement-in-response-to-recent-studies-regarding-subacromial-decompression-by-bess-and-boa.html",
+            "point": "慎重な患者選択と話し合いでの決定を勧める。"
+          }
+        ],
+        "interpretation": "批判は専門家の意見で、大規模RCTの方が強い。一般的な肩峰下痛では除圧術の上乗せ効果はほぼないが、特定の患者で効く可能性までは否定しきれない。"
+      }
+    },
+    {
       "id": "2026-12-19-1",
       "no": 1,
       "challenge": false,
