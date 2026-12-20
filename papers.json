@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2026-12-21-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-21",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "慢性非特異的腰痛に対する鍼（コクランレビュー）",
+      "titleEn": "Acupuncture for chronic nonspecific low back pain",
+      "journal": "Cochrane Database of Systematic Reviews",
+      "year": "2020",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1002/14651858.CD013814",
+      "summary": "SR&MA、33RCT、n=8,270。シャム（偽鍼）と比べると、治療直後の痛みの差はVASでMD −9.2点（95%CI −13.8〜−4.6）。臨床的に意味がある目安の15点に届かず、確実性は低い。無治療と比べると痛み −20.3点・機能も改善（確実性：中）。通常ケアと比べると、痛みの差は小さいが機能は改善。",
+      "clinical": "「鍼が効いた」の中身には、鍼特有の作用だけでなく文脈効果（期待・接触・時間）も多く含まれる。慢性腰痛には、運動指導と組み合わせた選択肢の1つとして説明するのが妥当。",
+      "limitations": "参加者の67%がドイツの7試験に集中。バイアス・非一貫性・不精確さで確実性が下がっている。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Vickers ら（2018）のIPDメタ分析（39試験・20,827人、11/15に紹介済み）",
+            "url": "https://doi.org/10.1016/j.jpain.2017.11.005",
+            "point": "各試験の患者1人ずつのデータを集めて再解析し、シャムとの差は約0.2SDで「プラセボだけでは説明できない」と結論している。数値の方向は実はほぼ同じで、両者の違いは「その差が臨床的に意味があるか」の判断にある。"
+          }
+        ],
+        "interpretation": "シャムとの差は小さいが、ゼロではない。"
+      }
+    },
+    {
+      "id": "2026-12-21-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-21",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "アスリートの痛みに対する西洋医学的鍼（ドライニードリング等）のSR・MA",
+      "titleEn": "Western medical acupuncture techniques for pain management in athletes: a systematic review and meta-analysis",
+      "journal": "Frontiers in Medicine",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41783063/",
+      "summary": "SR&MA、6RCT＋2つの縦断研究。総人数は本文に記載なし（不明）。WMA（西洋医学的鍼：ドライニードリング、エコーガイド下の電気分解針などを含む）は、アスリートの筋骨格系の痛みを減らす「可能性がある」。運動・理学療法に追加した場合も群間差が出た（3研究）。GRADEは単独で低、運動併用で中。",
+      "clinical": "選手の肩痛やDOMS（遅発性筋痛）に鍼を使うなら、単独ではなく運動療法に追加する形が、現時点では最も裏付けがある。",
+      "limitations": "研究数が少なく、「単独vs対照」の結果は1本のRCT頼み。I²が86%。出版バイアスの疑いあり。検索は2023年7月まで。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "DNの36本のSRを集めたアンブレラレビュー（2023）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36769852/",
+            "point": "アスリートに絞った反対の研究は見つからず（検索した範囲：dry needling vs sham、no difference、SR・MA）。関連して、このアンブレラレビューは、短期の痛みにはシャム・無介入より優れるとしつつ、長期効果は限られ、機能の結果は食い違い、元のSRの多くは質が低いと指摘している。"
+          }
+        ],
+        "interpretation": "短期の痛みにはおそらく効くが、長期効果と選手での固い証拠はまだ無い。"
+      }
+    },
+    {
+      "id": "2026-12-21-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-21",
+      "weekday": "月",
+      "theme": "鍼灸",
+      "titleJa": "慢性腰痛への電気鍼 vs シャム：痛みは差が出ず、機能だけ差が出たRCT",
+      "titleEn": "Effect of Electroacupuncture vs Sham Treatment on Change in Pain Severity Among Adults With Chronic Low Back Pain: A Randomized Clinical Trial",
+      "journal": "JAMA Network Open",
+      "year": "2020",
+      "design": "RCT（二重盲検）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33107921/",
+      "summary": "二重盲検RCT、n=121（ITT解析106人）、単施設。EA（電気鍼）を週2回×6週。主要評価のPROMIS（米国の標準化された患者報告尺度）の痛みは、群間差 −2.09（95%CI −4.27〜0.09、P=.06）で有意差なし。一方、RMDQは差 −2.11で本物のEAが有意に改善。",
+      "clinical": "「痛みのスコアは変わらないが、動けるようになった」は起こりうる。鍼の効果判定は痛みのVAS・NRSだけでなく、動作・ADL（日常生活動作）でも見るべき。",
+      "limitations": "機能の結果は事後解析で、検出力も不足。本物群は盲検が崩れていた（Bang index 0.50 vs シャム群0.20）。",
+      "whyChallenge": "「有意差なし＝効果なし」ではなく、何を主要評価にしたか・検出力・盲検の崩れで結論が揺れることを、1本で体感できるから。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Vickers IPDメタ分析",
+            "url": "https://doi.org/10.1016/j.jpain.2017.11.005",
+            "point": "シャムとの差を小さいが有意（約0.2SD）としていて、1本の小さなRCTで差が出なかったことと矛盾しない（検出力の問題の可能性）。今日の1件目のコクランも、シャムとの痛みの差は小さく、機能は差なし（確実性はとても低い）としていて、この試験の「機能では差あり」とは逆の方向。"
+          }
+        ],
+        "interpretation": "どちらも確実性が低いため、現時点では「シャムとの差は小さく、痛みと機能のどちらに出るかはまだ決まっていない」と考えるのが妥当。"
+      }
+    },
+    {
       "id": "2026-12-20-1",
       "no": 1,
       "challenge": false,
