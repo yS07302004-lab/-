@@ -1956,6 +1956,26 @@
    "keys": [
     "WMA"
    ]
+  },
+  {
+   "abbr": "CAIT",
+   "full": "Cumberland Ankle Instability Tool",
+   "ja": "カンバーランド足関節不安定性評価",
+   "note": "足首のグラつき・くじきやすさを患者が9問で答える。0〜30点で、点数が低いほど不安定",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "CAIT"
+   ]
+  },
+  {
+   "abbr": "MWM",
+   "full": "Mobilization With Movement",
+   "ja": "動きを伴うモビライゼーション（Mulligan法）",
+   "note": "施術者が関節に持続的な滑りを加えたまま、患者自身に痛みの出る動きをしてもらう手技",
+   "section": "治療・介入",
+   "keys": [
+    "MWM"
+   ]
   }
  ],
  "ignore": [
@@ -2002,6 +2022,7 @@
   "VOLCON",
   "OPAL",
   "JSCR",
-  "CSAW"
+  "CSAW",
+  "L4"
  ]
 }
