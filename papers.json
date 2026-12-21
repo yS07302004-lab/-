@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2026-12-22-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-22",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "首の痛みに対する徒手療法 vs 痛み止めの飲み薬：有効性と安全性の比較",
+      "titleEn": "Effectiveness and safety of manual therapy when compared with oral pain medications in patients with neck pain: a systematic review and meta-analysis",
+      "journal": "BMC Sports Science, Medicine and Rehabilitation",
+      "year": "2024",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.1186/s13102-024-00874-w",
+      "summary": "SR&MA、9RCT・n=779。徒手療法は飲み薬より痛みがやや軽くなった（短期 SMD −0.39、長期 −0.36）。有害事象は少なく（RR 0.59）、脱落も少なかった。重い有害事象はどの試験でも報告なし。",
+      "clinical": "「薬を飲むより手技のほうが安全で少し効く可能性がある」と説明できる。ただ効果は小さめなので、運動療法と組み合わせる前提で考える。",
+      "limitations": "どの試験も「低バイアス」の評価ではなかった。効果は著者が決めた臨床的に意味のある差（0.4SD）に届かない。9件中8件が10年以上前の試験。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Cottone ら 2024（頸部への手技のRCT 174件のSR、J Man Manip Ther）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38525785/",
+            "point": "約55%が実験室寄りの理想的な条件で行われていた。現場に近い条件の試験ほど「効果あり」になりにくかった（OR 約0.36〜0.39）。"
+          }
+        ],
+        "interpretation": "薬よりは良さそうだが、実際の臨床での差は論文の数字より小さいかもしれない。"
+      }
+    },
+    {
+      "id": "2026-12-22-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-22",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "慢性足関節不安定症に関節モビライゼーションは効くか",
+      "titleEn": "Does joint mobilization effectively improve chronic ankle instability? A systematic review and meta-analysis",
+      "journal": "Frontiers in Medicine",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://doi.org/10.3389/fmed.2025.1711920",
+      "summary": "SR&MA、8RCT・n=318。CAI（慢性足関節不安定症）の人で、関節モビライゼーション（MaitlandやMWMなど）により、足関節機能（CAIT：SMD 0.6）と可動域（SMD 0.48）が改善した。数値はばらつきの大きい2件を除いた後のもの。痛み（VAS）には有意差なし。",
+      "clinical": "捻挫を繰り返す選手で背屈が硬い場合、手技で可動域を出してからバランス・筋力トレーニングへつなぐ流れの根拠になる。",
+      "limitations": "試験数が少なく、フォローは約4週と短い。除外前は異質性が I² 90%超と非常に大きい。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Effect of Joint Mobilization in Individuals with Chronic Ankle Instability（JFMK 2022、9RCT・n=364）",
+            "url": "https://doi.org/10.3390/jfmk7030066",
+            "point": "背屈可動域とバランスは改善した。一方で、本人の感じる機能は有意差なし（SMD 0.76、95%CI −0.00〜1.52）で、ほとんどが施術直後の効果だった。どちらも小規模な研究を集めたSR。"
+          }
+        ],
+        "interpretation": "可動域はほぼ確実に出る。機能や再発予防まで効くかは未確定。"
+      }
+    },
+    {
+      "id": "2026-12-22-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-22",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "「この手技はこういう仕組みで効く」という説明は結果を変えない？（健常者RCT）",
+      "titleEn": "Mechanistic Explanations of Manual Therapy Do Not Influence Outcomes in Healthy Individuals: A Randomized Controlled Trial",
+      "journal": "Health Science Reports",
+      "year": "2026",
+      "design": "RCT（3群）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42089000/",
+      "summary": "RCT・3群・n=93（健常な若年成人）。腰椎（L4/5）に同じモビライゼーションを行い、説明だけを3通りに変えた（「関節の滑りが良くなる」／「脳の鎮痛システムが働く」／説明なし）。ROM、PPT（圧痛閾値）、終末域の痛みのどれも、説明による差は出なかった。",
+      "clinical": "「どういう理屈で説明するか」にこだわるより、手技そのものと、患者が安心できるやり取りに力を注いだほうがよさそう。ただし対象は健常者なので、そのまま臨床に当てはめない。",
+      "limitations": "痛みのない若い健常者で、施術直後しか測っていない。変化量そのものが臨床的に意味のある差より小さい。",
+      "whyChallenge": "「説明のしかたで効果が変わる」という通説を、実際に試して確かめた研究だから。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Bialosky ら（BMC Musculoskelet Disord 2008, n=60, 健常者）",
+            "url": "https://doi.org/10.1186/1471-2474-9-19",
+            "point": "「効かない」と否定的に説明された群だけ、腰部の痛みの感じ方が強くなった。足の鎮痛効果は説明に左右されなかった。どちらも健常者の小規模実験。"
+          }
+        ],
+        "interpretation": "どの理屈で説明しても大差はないが、否定的な説明は逆効果になりうる、と両方を合わせて読むのが現時点では妥当。"
+      }
+    },
+    {
       "id": "2026-12-21-1",
       "no": 1,
       "challenge": false,
