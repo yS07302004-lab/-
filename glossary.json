@@ -1976,6 +1976,16 @@
    "keys": [
     "MWM"
    ]
+  },
+  {
+   "abbr": "LIPUS",
+   "full": "Low-Intensity Pulsed Ultrasound",
+   "ja": "低出力超音波パルス",
+   "note": "骨折部に弱い超音波をパルス状に当てて骨癒合を促すとされる治療。新鮮骨折では患者にとって重要な結果を改善しないというSRがある",
+   "section": "治療・介入",
+   "keys": [
+    "LIPUS"
+   ]
   }
  ],
  "ignore": [
@@ -2023,6 +2033,7 @@
   "OPAL",
   "JSCR",
   "CSAW",
-  "L4"
+  "L4",
+  "TRUST"
  ]
 }
