@@ -32,6 +32,102 @@
   },
   "papers": [
     {
+      "id": "2026-12-23-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-23",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "成人の上腕骨骨幹部骨折：手術 vs 機能的装具（RCTの最新SR）",
+      "titleEn": "Surgical fixation versus functional bracing for closed humeral shaft fractures in adults: an updated systematic review and meta-analysis of randomised controlled trials",
+      "journal": "Orthopedic Reviews（12月1日公開）",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135308/",
+      "summary": "SR&MA、6RCT、n=542（3試験は高バイアスリスク）。12か月後のDASHは差なし（MD −1.9、95%CI −4.5〜0.6。MCID 10点に届かない）。3か月時点は手術が良い可能性（MD −9.2、確実性低）。偽関節は手術1.7% vs 装具16.2%（RR 0.21、NNT 約8）。手術による橈骨神経麻痺は10.9% vs 0.4%（RR 5.75）、手術群の感染は約5%。",
+      "clinical": "「装具でも1年後の機能は手術と同等。ただし6〜7人に1人は偽関節で手術に移る可能性あり」と、早期回復と神経麻痺・感染のリスクをてんびんにかけて説明できる。装具管理中は骨癒合の経過を定期的に確認し、遅延があれば早めに医師へ紹介する。",
+      "limitations": "試験数が少なくCIが広い。最大の試験（カナダ）は学会抄録のみ。盲検化できず、DASHは自己申告。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "機能的装具の臨床研究18本のレビュー（Injury 2010、ほぼ症例集積）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19523625/",
+            "point": "骨癒合率94.5%と、RCTの装具群（偽関節16%）よりかなり良い。"
+          },
+          {
+            "title": "後ろ向き研究（JSES 2015、138例）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25088479/",
+            "point": "偽関節約17%でRCTに近い。"
+          }
+        ],
+        "interpretation": "症例集積は良い結果の例が選ばれやすいので、偽関節率はRCTの数字を基準にするのが妥当。ただし装具管理の質による施設差も大きいと考えられる。"
+      }
+    },
+    {
+      "id": "2026-12-23-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-23",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "保存療法の橈骨遠位端骨折：短上肢（肘下）固定 vs 長上肢（肘上）固定",
+      "titleEn": "Comparison of Short-Arm Immobilization and Long-Arm Immobilization in Conservatively Managed Distal Radius Fractures: A Meta-Analysis and Systematic Review",
+      "journal": "Cureus",
+      "year": "2024",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38590464/",
+      "summary": "SR&MA、9RCT、983骨折。掌側傾斜・橈骨高・橈骨傾斜に差なし。再転位は30% vs 27%（OR 1.19、95%CI 0.84〜1.67）、手術への移行は6.6% vs 9.3%で有意差なし。DASHもSMD −0.40（CIが0をまたぐ）で差は不明確。",
+      "clinical": "整復後に肘まで固める必要は乏しい。肘を自由にして肘のこわばりや高齢者の皮膚トラブルを避けられる。整復の質とモールド（型どり）の方が大事と意識する。",
+      "limitations": "固定法・骨折分類・「再転位」の定義が研究ごとにばらばら。掌側傾斜のI²は65%。可動域や合併症の比較はほぼない。",
+      "opposing": {
+        "status": "なし",
+        "searched": "long-arm superior / above-elbow better / redisplacement",
+        "items": [
+          {
+            "title": "SLA-VER試験（成人280例）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36189333/",
+            "point": "差なし。ただし再転位はどちらの群も7割前後と高い。"
+          },
+          {
+            "title": "成人74例のRCT",
+            "url": "https://doi.org/10.1186/s13018-019-1530-1",
+            "point": "差なし。"
+          }
+        ],
+        "interpretation": "反対の研究は見つからず、見つかった研究（小児の後ろ向き研究を含む）はいずれも「差なし」。ただし「どちらで固定しても再転位しやすい骨折がある」点は見落とさない。"
+      }
+    },
+    {
+      "id": "2026-12-23-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-23",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "LIPUS（低出力超音波パルス）は骨折の回復を早めるか",
+      "titleEn": "Low intensity pulsed ultrasound for bone healing: systematic review of randomized controlled trials",
+      "journal": "BMJ",
+      "year": "2017",
+      "design": "SR（26RCT）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28348110/",
+      "summary": "SR、26RCT。BMJのRapid Recommendationの根拠になったレビュー。LIPUS（低出力超音波パルス）はシャムと比べ、仕事への復帰・4〜6週の痛み・全荷重までの日数のいずれも改善しなかった（痛みと全荷重は「効果なし」の確実性が高い）。X線上の骨癒合も低バイアス試験では差がほぼない。高バイアス試験だけ見ると約33%速く見えるが、バイアスによる見かけの効果と判断されている。",
+      "clinical": "「超音波を当てれば早く治る」と説明するのは控えめに。新鮮骨折では固定・荷重・運動の管理の方が回復への影響が大きいと考える。",
+      "limitations": "主なデータは手術した脛骨・鎖骨の骨折が中心。小児・偽関節・疲労骨折はほぼ未検証。著者の一部は製造元が一部資金を出したTRUST試験の著者でもある。",
+      "whyChallenge": "質の低い試験ほど効果が大きく見える「バイアスで効果が膨らむ」典型例。接骨院でよく使う機器のエビデンスを見直すきっかけになる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "偽関節に対するLIPUSのSR（BMC Musculoskelet Disord 2021）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34116673/",
+            "point": "骨癒合率82〜91%と報告し「保存的選択肢として検討すべき」とする。ただし症例集積中心で対照群がなく、製造元（Bioventus）の資金提供もあり、LIPUSなしと比べた上乗せは分からない。"
+          }
+        ],
+        "interpretation": "エビデンスの強さはBMJのSRが上。現時点では「新鮮骨折にはほぼ効果なし、偽関節などは未確定」と読むのが妥当。"
+      }
+    },
+    {
       "id": "2026-12-22-1",
       "no": 1,
       "challenge": false,
