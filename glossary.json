@@ -1986,6 +1986,26 @@
    "keys": [
     "LIPUS"
    ]
+  },
+  {
+   "abbr": "CBT-I",
+   "full": "Cognitive Behavioral Therapy for Insomnia",
+   "ja": "不眠の認知行動療法",
+   "note": "睡眠習慣（寝床で過ごす時間の調整など）と眠りについての考え方を整える、薬を使わない不眠の治療。慢性痛のある人の睡眠を大きく改善するというSRがある",
+   "section": "治療・介入",
+   "keys": [
+    "CBT-I"
+   ]
+  },
+  {
+   "abbr": "PSE",
+   "full": "Pain Science Education",
+   "ja": "痛みの科学の教育",
+   "note": "痛みは脳と神経の働きで生まれることを教え、痛みへの怖さや思い込みを和らげる教育。PNE（痛みの神経科学教育）とほぼ同じ意味で使われる",
+   "section": "治療・介入",
+   "keys": [
+    "PSE"
+   ]
   }
  ],
  "ignore": [
@@ -2034,6 +2054,7 @@
   "JSCR",
   "CSAW",
   "L4",
-  "TRUST"
+  "TRUST",
+  "WalkBack"
  ]
 }
