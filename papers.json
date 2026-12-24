@@ -32,6 +32,92 @@
   },
   "papers": [
     {
+      "id": "2026-12-25-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-25",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "慢性痛のある人への「薬を使わない睡眠介入」の効果：SR&MA",
+      "titleEn": "The effectiveness of non-pharmacological sleep interventions for people with chronic pain: a systematic review and meta-analysis",
+      "journal": "BMC Musculoskeletal Disorders",
+      "year": "2022",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35546397/",
+      "summary": "SR&MA、42RCT、n=3,346。CBT-I（不眠の認知行動療法）は睡眠を大きく改善（SMD −1.23、95%CI −1.76〜−0.70）。痛みは終了直後のみ小さく改善（SMD −0.24）し、6か月では差なし。睡眠衛生指導だけでは睡眠は改善せず。",
+      "clinical": "問診で睡眠を必ず聞き、悪ければ「寝床で過ごす時間の調整」など行動面の指導や専門家紹介を検討。痛みへの効果は小さく一時的と伝える。",
+      "limitations": "1介入あたりの研究数が少なく、異質性が大きい（I² 80%）。研究の多くはバイアスリスク不明。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "線維筋痛症に絞ったSR&MA（Pain 2025）",
+            "url": "https://doi.org/10.1097/j.pain.0000000000003708",
+            "point": "CBT-I対通常ケアで痛みの差ははっきりせず（MD −4.73、95%CI −10.89〜1.43）、効果ありは薬（オキシベートナトリウム）のみ。"
+          }
+        ],
+        "interpretation": "どちらも小規模研究の寄せ集め。「睡眠は確実に良くなるが、痛みへの波及は小さく不確か」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-25-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-25",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "膝・股関節OAへの痛みの科学の教育＋運動：SR・内容分析・MA",
+      "titleEn": "Pain science education and exercise interventions for people with knee or hip osteoarthritis: a systematic review, content and meta-analysis",
+      "journal": "BMC Musculoskeletal Disorders",
+      "year": "2025",
+      "design": "SR・cNMA",
+      "url": "https://doi.org/10.1186/s12891-025-09313-4",
+      "summary": "SR&cNMA（成分ネットワークメタ分析）、12報告（MAは8研究：RCT 5・非ランダム化3）、各n=20〜103。OAにPSE（痛みの科学の教育）を運動に加えても、痛み（WOMAC）と機能への上乗せはほぼなし。一方、破局的思考・TSK（運動恐怖）・痛みへの自己効力感は改善。",
+      "clinical": "教育は「痛みを下げる道具」ではなく「怖さを減らし運動を続けやすくする道具」として、運動とセットで使う。",
+      "limitations": "研究数が少なく小規模・異質。痛みの95%CIはすべて0をまたぐ（＝差ははっきりしない）。",
+      "opposing": {
+        "status": "なし",
+        "searched": "PNE×膝OA・TKAのRCT、慢性筋骨格系痛のSR",
+        "items": [
+          {
+            "title": "慢性筋骨格系痛のSR&MA（Watson 2019、12RCT・n=755）",
+            "url": "https://www.epistemonikos.org/en/documents/5a1fedd03344eb0998d0fde552760f97c993c26e",
+            "point": "痛みへの効果は臨床的に小さい。術前PNE＋関節モビライゼーションのRCT（Lluch 2017、n=44）でも痛み・障害に差はなく、破局的思考・運動恐怖のみ改善。"
+          }
+        ],
+        "interpretation": "「教育で痛みが下がる」とした研究は今回の検索範囲では見つからず、むしろ同じ方向の結果が多い。"
+      }
+    },
+    {
+      "id": "2026-12-25-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-25",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "急性腰痛への「集中的な患者教育」対「プラセボ教育」：RCT",
+      "titleEn": "Effect of Intensive Patient Education vs Placebo Patient Education on Outcomes in Patients With Acute Low Back Pain: A Randomized Clinical Trial",
+      "journal": "JAMA Neurology（掲載号は2019）",
+      "year": "2018",
+      "design": "RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30398542/",
+      "summary": "評価者盲検・プラセボ対照RCT、n=202（慢性化リスクが高い急性LBP患者）。1時間×2回の痛みの教育を加えても、3か月時点の痛み（NRS）は差なし（MD −0.3、95%CI −1.0〜0.3）。障害（RMDQ）は少しだけ改善したが臨床的に意味のある差に届かず。ただし12か月の再発は少なかった（28.6%対47.1%、OR 0.44）。",
+      "clinical": "急性腰痛には「長い講義」より短い安心づけで十分な可能性。教育の価値は「今の痛み」より「再発・受診行動」に出るかもしれない。",
+      "limitations": "施術者は盲検化できず、副次評価項目は多重比較のため偶然の有意差の可能性あり。",
+      "whyChallenge": "「痛みの教育＝効く」という通説に、どの評価項目に・どの時期に効くのかという切り分けを迫るため。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "WalkBack試験（Lancet 2024、RCT、n=701）",
+            "url": "https://doi.org/10.1016/S0140-6736(24)00755-4",
+            "point": "歩行プログラム＋教育で腰痛の再発までの期間が延びた（HR 0.72、95%CI 0.60〜0.85）。ただし評価しているのは「回復後の再発予防」で、「急性期の痛み」ではない。"
+          }
+        ],
+        "interpretation": "規模はWalkBackが大きい。両方を合わせると「教育だけでは痛みは下がらないが、行動（歩く・受診を減らす）と組み合わせると再発予防に効く」という解釈が妥当。"
+      }
+    },
+    {
       "id": "2026-12-24-1",
       "no": 1,
       "challenge": false,
