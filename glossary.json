@@ -2006,6 +2006,37 @@
    "keys": [
     "PSE"
    ]
+  },
+  {
+   "abbr": "CrI",
+   "full": "Credible Interval",
+   "ja": "信用区間",
+   "note": "ベイズ解析で使う幅。95%CrIなら「真の値がこの範囲にある確率が95%」と考えられる。読み方は95%CIとほぼ同じで、0（比なら1）をまたげば差ははっきりしない",
+   "section": "統計・結果の数値",
+   "keys": [
+    "CrI",
+    "CrIs"
+   ]
+  },
+  {
+   "abbr": "SMDwm",
+   "full": "Weighted Mean Standardized Mean Difference",
+   "ja": "重み付き平均の標準化平均差",
+   "note": "各研究のSMDを研究の大きさなどで重み付けして平均したもの。読み方はSMDと同じ（0.2小・0.5中・0.8大）",
+   "section": "統計・結果の数値",
+   "keys": [
+    "SMDwm"
+   ]
+  },
+  {
+   "abbr": "CWI",
+   "full": "Cold Water Immersion",
+   "ja": "冷水浴",
+   "note": "冷たい水（10〜15℃前後）に体を浸ける回復法。筋痛や疲労の回復には使われるが、筋トレ直後に続けると筋肥大を少し鈍らせる可能性がある",
+   "section": "治療・介入",
+   "keys": [
+    "CWI"
+   ]
   }
  ],
  "ignore": [
