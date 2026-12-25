@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2026-12-26-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-26",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "「上級者向けの筋トレ法」は普通の筋トレより効くのか：ネットワークメタ分析",
+      "titleEn": "The Effects of Advanced Resistance Training Prescription Methods on Strength, Power, Hypertrophy, and Performance Adaptations in Healthy Adults: A Systematic Review and Bayesian Network Meta-analysis",
+      "journal": "Sports Medicine（Cowleyら）",
+      "year": "2026",
+      "design": "SR・ベイズ流NMA",
+      "url": "https://doi.org/10.1007/s40279-026-02428-1",
+      "summary": "SR＋ベイズ流NMA、62研究（参加者の合計人数は確認できず）。ドロップセット、フライホイール、ポテンシエーション・コンプレックス、セット内に休憩を挟む方法など7つを従来法と比べた。全体として、従来法よりはっきり優れた方法は無かった。例外は、跳躍でフライホイールがSMD 0.21（95%CrI 0.01〜0.40）とわずかに上回ったこと。筋力でポテンシエーション・コンプレックスが0.31と出たのは、感度分析の後だけだった。",
+      "clinical": "子どもや患者に特殊な方法は要らない。普通のセット法で、量と漸進（少しずつ負荷を上げること）をきちんと管理するのが基本。特殊な方法は、時間短縮や飽き防止の道具と考えるとよい。",
+      "limitations": "参加者の筋トレ歴は平均約1.9年で、トップ選手には当てはめにくい。多くの研究がバイアスのリスク「やや懸念」〜「高い」で、筋肥大とスプリントはネットワーク解析ができなかった。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Huら（Life 2024、RCT 16件、n=341）",
+            "url": "https://doi.org/10.3390/life14070908",
+            "point": "フライホイールが筋パワーで従来法を上回る（SMD 0.47、95%CI 0.10〜0.84）と報告した。ただし、最大筋力では差が無かった（CIが0をまたぐ）。"
+          }
+        ],
+        "interpretation": "研究数・規模ともにCowleyらのほうが大きく、Huらは I² が54〜74%と高い。現時点では「フライホイールは跳躍・パワーに小さな上乗せがあるかもしれないが、筋力ではほぼ同じ」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-26-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-26",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "ジュニア選手の筋トレ：効果とちょうどよい量（用量反応）のメタ分析",
+      "titleEn": "Effects and dose–response relationships of resistance training on physical performance in youth athletes: a systematic review and meta-analysis",
+      "journal": "BJSM（Lesinskiら）",
+      "year": "2016",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26851290/",
+      "summary": "SR＋MA、43研究、6〜18歳のジュニア選手1,558人。筋トレで筋力（SMDwm 1.09）と垂直跳び（0.80）が中程度に伸び、スプリント（0.58）・アジリティ（0.68）・競技特有の動作（0.75）も小さく改善した。筋力の伸びが最も大きかった条件は、23週以上、1種目5セット、1セット6〜8回、1RMの80〜89%、セット間休息3〜4分。頻度は週1〜3回で差が無かった。",
+      "clinical": "少年野球の子にも、正しいフォームを覚えたうえでの筋トレは「効く」根拠になる。週1回でも積み重ねる価値はある。木曜の指導を半年以上続ける意味づけにも使える。",
+      "limitations": "PEDroスコアが6点以上の研究は43件中4件だけ。ほとんどの研究が成熟度（体の成長段階）を測っていない。「80〜89%」は単変量解析の結果にすぎない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Slimaniら（Front Physiol 2018、15研究）",
+            "url": "https://doi.org/10.3389/fphys.2018.01155",
+            "point": "ジュニア選手の下肢パワーについて、スクワットジャンプには中程度の強度で十分で、頻度の影響は有意でなかったと報告した。"
+          },
+          {
+            "title": "McQuilliamら（Sports Med 2020、ナラティブレビュー）",
+            "url": "https://doi.org/10.1007/s40279-020-01307-7",
+            "point": "PHV（身長が最も伸びる時期）より前の伸びは主に神経の適応なので、高重量よりも軽負荷を速く動かすトレーニングが向く可能性を指摘した。"
+          }
+        ],
+        "interpretation": "どれもエビデンスは強くない。「80〜89%」は、成熟が進みフォームが安定した選手向けの目安と考えるのが妥当。小学生の高学年には、強度よりフォームと継続を優先する読み方が安全。"
+      }
+    },
+    {
+      "id": "2026-12-26-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-26",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "筋トレ直後のアイスバスは筋肥大を邪魔する？",
+      "titleEn": "Throwing cold water on muscle growth: A systematic review with meta-analysis of the effects of postexercise cold water immersion on resistance training-induced hypertrophy",
+      "journal": "Eur J Sport Sci（Piñeroら）",
+      "year": "2024",
+      "design": "SR・ベイズ流MA",
+      "url": "https://doi.org/10.1002/ejsc.12074",
+      "summary": "SR＋ベイズ流MA、無作為化研究8件、合計約116人（主に20〜26歳の男性）、4〜12週。筋トレだけの群では筋肥大がSMD 0.36だったのに対し、トレーニング直後のCWI（冷水浴）を足した群では0.14にとどまった。両群の差は−0.22（95%CrI −0.47〜0.04）で、筋トレだけのほうが大きい確率は約96%。「直後の冷水浴は筋肥大を少し鈍らせる可能性がある」という結論。",
+      "clinical": "筋を太くしたい時期は、筋トレ直後のアイシング・冷水浴を習慣にしない。試合期の疲労回復が目的なら使い分ける。けがの急性期の冷却とは目的が別。",
+      "limitations": "研究は小規模・短期で、質は低め（SMART-LD 平均9.8/20点）。推定幅は0をまたいでいる。対象はほぼ若い男性。",
+      "whyChallenge": "「回復を早める＝良い」とは限らず、炎症や疲労そのものが適応のきっかけになっている可能性を考えさせる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Horganら（Eur J Appl Physiol 2022、ラグビー選手のクロスオーバーRCT）",
+            "url": "https://doi.org/10.1007/s00421-022-05075-2",
+            "point": "筋トレ後の冷水浴（約15℃・15分）をシーズン中に繰り返しても、除脂肪量は対照と変わらなかった。ただし、解析対象は約18人、各条件4週間と短く、筋肥大が起きにくいシーズン中の研究。Fyfeら（2019）も、冷水浴で筋線維の肥大は鈍ったが、筋力の伸びは鈍らなかった（Piñeroらの論文中の記述で確認）。"
+          }
+        ],
+        "interpretation": "現時点では「筋肥大には小さなマイナスの可能性があり、筋力やパフォーマンスへの影響ははっきりしない」が妥当な解釈。12月8日に紹介した回復手段のメタ分析（Dupuy 2018）は筋痛や疲労の「回復」を見た研究で、今回の論文は長期の「適応」を見ているので、結論は矛盾しない。"
+      }
+    },
+    {
       "id": "2026-12-25-1",
       "no": 1,
       "challenge": false,
