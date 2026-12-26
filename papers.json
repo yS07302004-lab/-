@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2026-12-27-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-27",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "急性・亜急性・持続性の腰痛は自然にどう経過するか：SR&MA",
+      "titleEn": "The clinical course of acute, subacute and persistent low back pain: a systematic review and meta-analysis",
+      "journal": "CMAJ",
+      "year": "2024",
+      "design": "SR・MA（コホート）",
+      "url": "https://doi.org/10.1503/cmaj.230542",
+      "summary": "SR&MA。前向きインセプションコホート60コホート・n=17,974（MA対象47コホート）。痛み（0〜100）は急性で6週26→52週21、亜急性で29→31、持続性（12週以上）で48→40。急性・亜急性の多くは6週までに大きく改善するが、その後は横ばいで痛みが残る人も多い。持続性はほぼ改善しない（障害度52週で59）。確実性はGRADEで急性・亜急性が中、持続性は非常に低い。",
+      "clinical": "急性腰痛が施術後2〜6週で良くなっても「施術の効果」と「自然経過」を分けて考える基準になる。6週で改善が鈍い亜急性の人こそ、運動・教育を強める対象。",
+      "limitations": "18歳未満・60歳超がほぼいない。持続性群は3〜4コホートだけ。脱落の報告が不十分な研究が8割超。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Kongstedら（2016, BMC Musculoskelet Disord）",
+            "url": "https://doi.org/10.1186/s12891-016-1071-2",
+            "point": "10件のトラジェクトリー研究（人ごとの経過パターンを統計的に分ける研究）を整理し、「平均の経過は個人を表さない」「多くは軽〜中等度の痛みが続くか波がある」「重い痛みが続くのはプライマリケア患者の約5人に1人」とした。"
+          }
+        ],
+        "interpretation": "規模はCMAJのMAが上で、Kongstedは総説（論説）。矛盾というより補い合う関係で、「平均はCMAJ、個人の見通しは経過パターン」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-27-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-27",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "腰痛へのキネシオテープの効果：SR&MA",
+      "titleEn": "Effectiveness of kinesio tape in people with low back pain. A systematic review with meta-analysis",
+      "journal": "Eur J Phys Rehabil Med（オンライン先行）",
+      "year": "2026",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41874378/",
+      "summary": "SR&MA、54 RCT、n=3,479。慢性腰痛の痛みはVAS（0〜10cm）で、何もしない群より1.93cm、プラセボ（偽）テープより0.70cm減。ODIはプラセボ比2.31％の改善にとどまる。理学療法との比較や神経根症状のある腰痛では差がはっきりしない。著者は「短期には役立つかも、長期・慢性では限定的」。",
+      "clinical": "「何もしない」より良く見える差の大部分は、偽テープとの比較で小さくなる。テープは主役ではなく、運動の前後に動きやすさを出す補助と位置づけて説明する。",
+      "limitations": "抄録ではGRADEや異質性が不明。比較対照がバラバラで、多くの95%CIが0をまたぐ。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Nelson（2016, J Bodyw Mov Ther）のSR（5 RCT, n=306）",
+            "url": "https://doi.org/10.1016/j.jbmt.2016.04.018",
+            "point": "「痛みと障害度で偽テープより優れる根拠は不十分」「通常の理学療法・運動の代わりにはならない」とした。"
+          }
+        ],
+        "interpretation": "今回のSRの方が規模ははるかに大きいが、プラセボ比の差（VAS 0.7cm）は一般的に臨床的に意味のある差とされる幅より小さいと思われ（今回のSRでの閾値は不明）、両者の結論は「効果はあっても小さい」で実質的に一致している。"
+      }
+    },
+    {
+      "id": "2026-12-27-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-27",
+      "weekday": "日",
+      "theme": "自由",
+      "titleJa": "変形性膝・股関節症の運動療法はなぜ効くのか分からない：IPD媒介分析",
+      "titleEn": "Mechanisms of action of therapeutic exercise for knee and hip OA remain a black box phenomenon: an individual patient data mediation study with the OA Trial Bank",
+      "journal": "RMD Open",
+      "year": "2023",
+      "design": "IPD媒介分析（12 RCT）",
+      "url": "https://doi.org/10.1136/rmdopen-2023-003220",
+      "summary": "IPD（個人参加者データ）による媒介分析。12 RCT・n=1,407（膝OA 1,113人、股OA 294人）。運動で膝OAの痛み・機能は確かに改善。しかし膝伸展筋力の向上で説明できたのは効果のわずか約2%。固有感覚・ROMは媒介せず。残り約98%の仕組みは「ブラックボックス」。",
+      "clinical": "「筋力がついたから痛みが減った」と単純に説明しない。運動の効果には、恐怖心の減少・活動量・期待なども絡む可能性があると考え、筋力の数値だけで成否を判断しない。",
+      "limitations": "IPDを出したのは対象91試験中31試験。多くの試験で筋力を結果と同時に測っており因果の順序が崩れている。心理・社会的要因は未解析。",
+      "whyChallenge": "「効く」と「なぜ効くか」は別の問いで、施術の理屈（機序の説明）が正しくなくても効果は出うる、と気づかせてくれる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Juhlら（2014, Arthritis Rheumatol）",
+            "url": "https://doi.org/10.1002/art.38290",
+            "point": "48 RCTのメタ回帰で、大腿四頭筋に特化した運動の方が痛みの効果が大きいことを示した（SMD 0.85 vs 下肢全般0.39）。ただし試験同士の比較で個人の因果は示せず、筋力の変化そのものも扱っていない。"
+          }
+        ],
+        "interpretation": "「四頭筋を狙った運動は有効そうだが、効く理由が筋力だけとは言えない」が現時点の妥当な解釈。"
+      }
+    },
+    {
       "id": "2026-12-26-1",
       "no": 1,
       "challenge": false,
