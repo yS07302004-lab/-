@@ -2037,6 +2037,16 @@
    "keys": [
     "CWI"
    ]
+  },
+  {
+   "abbr": "FIQ",
+   "full": "Fibromyalgia Impact Questionnaire",
+   "ja": "線維筋痛症の影響質問票",
+   "note": "線維筋痛症が日常生活・仕事・痛み・疲労などにどれだけ影響しているかを0〜100点で答える質問票。点数が高いほど支障が大きい",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "FIQ"
+   ]
   }
  ],
  "ignore": [
