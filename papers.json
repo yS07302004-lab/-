@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2026-12-29-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-29",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "頸部・腕の神経由来の痛みに対する、正中神経モビライゼーションと頸椎側方グライドの効果",
+      "titleEn": "Effect of median nerve neural mobilisation and cervical lateral glide on pain, disability and function in patients with nerve-related neck and arm pain: A systematic review and meta-analysis",
+      "journal": "Clinical Rehabilitation",
+      "year": "2025",
+      "design": "SR・MA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40968604/",
+      "summary": "SR&MA・20RCT・n=953。無治療と比べ、頸椎側方グライドで痛みがMD −2.47点、正中神経モビライゼーションで−3.07点（0〜10点の尺度）下がった。他の理学療法と比べた側方グライドの差は−1.29点で、95%CIは−2.54〜−0.05とぎりぎり。障害度の改善はSMD −0.50〜−1.22。確実性は低〜非常に低い。",
+      "clinical": "腕にしびれや放散痛があり、神経の伸張テストで症状が再現される患者には、頸部へのアプローチに加えて神経滑走を選択肢の一つとして足せる。",
+      "limitations": "比較相手の多くが無治療で、期待や接触の効果を差し引けていない。研究間のばらつきも大きい。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Exercise and mobilisation interventions for carpal tunnel syndrome（Cochrane 2022年改訂、16研究・741人）",
+            "url": "https://www.cochrane.org/CD009899/exercise-and-mobilisation-interventions-carpal-tunnel-syndrome",
+            "point": "CTS（手根管症候群）を対象に、神経モビライゼーションを含む運動療法について「エビデンスは限られ、質は非常に低い」と結論。神経滑走を足しても差がはっきりしない小規模試験もある。"
+          }
+        ],
+        "interpretation": "対象（頸部由来か手首か）が違うので単純比較はできないが、どちらも確実性は低い。現時点では「効くかもしれない補助手段」という位置づけが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-29-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-29",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "マッサージは、よくある運動器の症状に短期的な効果がある（無治療との比較）",
+      "titleEn": "Massage therapy has short-term benefits for people with common musculoskeletal disorders compared to no treatment: a systematic review",
+      "journal": "Journal of Physiotherapy",
+      "year": "2015",
+      "design": "SR（26 RCT）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26093806/",
+      "summary": "SR・26RCT・n=2,565（バイアスのリスクが低い研究は10件）。無治療と比べると、マッサージで肩の痛みと膝OAの痛みが短期的に軽くなった。腰痛・首の痛みでは痛みの差がなかった。機能は腰痛・膝OA・肩の痛みで短期的に改善した。鍼・関節モビライゼーション・マニピュレーションなど他の積極的な治療と比べると、はっきりした優位性はなかった。",
+      "clinical": "あん摩マッサージを単独の治療として約束せず、短期的に痛みを和らげ、その間に運動療法を進める入口として使う。",
+      "limitations": "エビデンスの質は低〜中等度。効果は短期のみで、比較相手の多くは無治療。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Massage for low-back pain（Cochrane 2015）",
+            "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001929.pub3/information",
+            "point": "亜急性・慢性腰痛の短期の痛みはSMD −0.75で改善したが、長期では差がなく（SMD 0.02）、GRADEは低〜非常に低い。"
+          }
+        ],
+        "interpretation": "12月8日に紹介した「マッサージ療法と痛み 2018-2023 SR」も確実性の高い結論はほとんど出せていなかった。どれも「短期のみ・確実性は低い」で一致しており、長期効果をうたうのは根拠不足。"
+      }
+    },
+    {
+      "id": "2026-12-29-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-29",
+      "weekday": "火",
+      "theme": "徒手療法・マッサージ",
+      "titleJa": "腰痛患者への触診検査の信頼性と妥当性",
+      "titleEn": "Reliability and validity of manual palpation for the assessment of patients with low back pain: a systematic and critical review",
+      "journal": "Chiropractic & Manual Therapies",
+      "year": "2021",
+      "design": "SR（質的統合）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34446040/",
+      "summary": "SR・2,023件を確認し、バイアスのリスクが低い14研究を質的に統合（数値の合算はなし）。検査者間の一致を表すκは検査によって大きく違った。骨の目印や関節の動きの触診は一致度が低く（PAグライドテスト κ=−0.02、脊椎のレベル特定 κ=0.09）、軟部組織の触診は結果が一定しなかった。腹臥位不安定性テスト（κ=0.87）などは高かった。妥当性（本当に病態を捉えているか）はほとんど分かっていない。",
+      "clinical": "「L4が固い」「ここが硬結」といった触診所見だけで病態や施術部位を決めず、痛みの再現や動作テストと組み合わせて判断する。",
+      "limitations": "数値を合算していない質的なまとめで、研究ごとに検査方法がばらばら。",
+      "whyChallenge": "手技の世界が前提にしている「触って分かる」を疑うことになるから。12月15日に紹介した「脊椎マニピュレーションの部位選択」のSRと合わせると、「当てる場所」と「見つける方法」の両方が揺さぶられる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Seffingerら（Spine 2004、49論文）のSR",
+            "url": "https://escholarship.org/uc/item/5z8886vw",
+            "point": "痛みを誘発する触診検査の64%の研究がκ≥0.4の「まずまず」に届いており、触診がすべて頼りにならないわけではない。ただし同じSRでも、軟部組織の触診がκ≥0.4に届いた研究は0%。"
+          }
+        ],
+        "interpretation": "現時点では「痛みの誘発や一部の検査はまずまず、動きや組織の硬さの触診は弱い」が妥当な解釈。"
+      }
+    },
+    {
       "id": "2026-12-28-1",
       "no": 1,
       "challenge": false,
