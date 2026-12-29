@@ -2057,6 +2057,26 @@
    "keys": [
     "PA"
    ]
+  },
+  {
+   "abbr": "APM",
+   "full": "Arthroscopic Partial Meniscectomy",
+   "ja": "関節鏡視下半月板部分切除術",
+   "note": "関節鏡を使って、傷んだ半月板の一部を切り取る手術。中高年の変性による断裂では、偽手術と比べて5年後も利点がなかったというRCTがある",
+   "section": "治療・介入",
+   "keys": [
+    "APM"
+   ]
+  },
+  {
+   "abbr": "WOMET",
+   "full": "Western Ontario Meniscal Evaluation Tool",
+   "ja": "半月板損傷の評価尺度",
+   "note": "半月板損傷による症状・スポーツや仕事への影響・気持ちの面を本人が答える質問票。点数が高いほど良い",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "WOMET"
+   ]
   }
  ],
  "ignore": [
@@ -2107,6 +2127,8 @@
   "L4",
   "TRUST",
   "WalkBack",
-  "CMAJ"
+  "CMAJ",
+  "FIDELITY",
+  "FORCE"
  ]
 }
