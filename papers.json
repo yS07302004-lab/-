@@ -32,6 +32,92 @@
   },
   "papers": [
     {
+      "id": "2026-12-30-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2026-12-30",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "子どもの橈骨遠位端の隆起骨折（torus骨折）：包帯とギプス固定の比較（FORCE試験）",
+      "titleEn": "Offer of a bandage versus rigid immobilisation in 4- to 15-year-olds with distal radius torus fractures: the FORCE equivalence RCT",
+      "journal": "Health Technology Assessment",
+      "year": "2022",
+      "design": "同等性RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35904496/",
+      "summary": "RCT（同等性を確かめる試験）、英国23施設、4〜15歳 n=965。包帯を渡してすぐ帰宅させる方法と、ギプスやシーネでの固定とで、3日目の痛みは同じだった（差−0.10、95%CI −0.37〜0.17。同等とみなす幅は±1.0）。腕の機能、学校を休んだ日数、合併症（1.0% vs 0.6%）にも差はなく、包帯のほうが安かった。",
+      "clinical": "隆起骨折と確定した子どもには「固くしっかり固定するほど安心」とは言えない。保護者には「包帯で十分。痛みに合わせて使えばよい」と説明できる。",
+      "limitations": "盲検化はなし。保護者はもともとギプスを望む人が多かった。前提は隆起骨折という診断が正しいことで、若木骨折などとの見分けは別に必要。",
+      "opposing": {
+        "status": "なし",
+        "searched": "torus fracture bandage criticism / splint vs cast SR",
+        "items": [
+          {
+            "title": "Cochrane SR 2018",
+            "url": "https://doi.org/10.1002/14651858.CD012470.pub2",
+            "point": "隆起骨折は固定の方法にかかわらず機能が戻り、重い有害事象はないとしている。方向は同じだが、エビデンスの確実性は低〜非常に低い。"
+          }
+        ],
+        "interpretation": "結論が逆の研究は見つからなかった。今のところは、大規模で質の高いFORCEのほうが根拠として強いと解釈するのが妥当。"
+      }
+    },
+    {
+      "id": "2026-12-30-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2026-12-30",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "鎖骨骨幹部骨折のプレート固定で得られる早期の機能改善はわずか：10本のRCTのメタ分析",
+      "titleEn": "Minimal early functional gains after operative treatment of midshaft clavicular fractures: a meta-analysis of 10 randomized controlled trials including 1333 patients",
+      "journal": "JSES International",
+      "year": "2024",
+      "design": "MA（10 RCT）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38707583/",
+      "summary": "MA、10本のRCT、n=1,333（ずれのある骨幹部骨折の成人）。手術群のDASHが良かったのは6週で9.4点、3か月で3.6点、6か月で3.2点。どの時点もMCID（ここでは10点）に届かなかった。手術で得られるのは「少し早く楽になる」程度。",
+      "clinical": "保存療法を選んだ患者に「機能の差はわずか」と説明する根拠になる。一方で偽関節のリスクが手術の利点として残るので、ずれの大きさ、仕事、スポーツ復帰までの期間で個別に判断する。",
+      "limitations": "盲検化なし、研究間のばらつきが大きい。偽関節や再手術の率はこの論文では合算していない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "2025年のSR&MA（Cureus、11研究 n=1,084）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41200602/",
+            "point": "手術で偽関節が減る（OR 0.23）として、手術の利点を強めに書いている。ただしRCT以外の研究を含み、本文の数値に食い違いもある。"
+          }
+        ],
+        "interpretation": "RCTだけをまとめた今回の論文のほうが根拠として強い。妥当な解釈は「機能はほぼ同じで、手術は偽関節を減らす代わりに再手術（抜釘など）や皮膚のしびれのリスクがある」。"
+      }
+    },
+    {
+      "id": "2026-12-30-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2026-12-30",
+      "weekday": "水",
+      "theme": "柔整領域",
+      "titleJa": "変性した半月板の断裂に対する関節鏡での半月板部分切除は、偽手術と比べて5年後も利点がなかった（FIDELITY試験 5年追跡）",
+      "titleEn": "Arthroscopic partial meniscectomy for a degenerative meniscus tear: a 5 year follow-up of the placebo-surgery controlled FIDELITY trial",
+      "journal": "BJSM",
+      "year": "2020",
+      "design": "偽手術対照RCT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32855201/",
+      "summary": "偽手術対照RCT。参加者と評価者に盲検化、n=146（平均52歳、変形性膝関節症のない人）。APM（関節鏡視下半月板部分切除術）群と偽手術群で、5年後のWOMET、Lysholm、運動後の痛みに差はなかった。レントゲンでの膝OAの進行はAPM群で多い傾向（72% vs 60%）。引っかかりなどの機械的症状もAPM群で多かった（29% vs 12%）。",
+      "clinical": "中高年の「半月板が切れている」という画像所見は、痛みの原因と言い切れない。まず運動療法を中心に保存療法で診る、という説明の根拠になる。",
+      "limitations": "偽手術群から手術へ移った人がいて、差が小さく見えている可能性がある。ケガで切れた若い人の断裂は対象外。",
+      "whyChallenge": "「画像で見える損傷を取り除けば治る」という構造中心の考え方を、偽手術との比較が揺さぶるから（12/20に紹介したCSAW試験と同じ構図）。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "ESCAPE試験（JAMA 2018、n=321）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30285177/",
+            "point": "理学療法は24か月全体でAPMに劣らなかった。ただし12・24か月の時点ごとでは「劣らない」と示せず、理学療法群の29%が後で手術を受けていた。このため「保存療法で良くならない一部の人には手術が役立つ余地がある」という見方も残る。"
+          }
+        ],
+        "interpretation": "偽手術で比べたFIDELITYのほうがバイアスは小さい。妥当な解釈は「最初の治療は保存療法。手術は保存療法が効かない人に限って検討する」。"
+      }
+    },
+    {
       "id": "2026-12-29-1",
       "no": 1,
       "challenge": false,
