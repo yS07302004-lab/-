@@ -2077,6 +2077,16 @@
    "keys": [
     "WOMET"
    ]
+  },
+  {
+   "abbr": "MINORS",
+   "full": "Methodological Index for Non-Randomized Studies",
+   "ja": "非ランダム化研究の質評価尺度",
+   "note": "症例集積やコホートなど、くじ引きで群分けしない研究の方法の質を点数で評価する尺度。比較群のない研究は16点満点、ある研究は24点満点で、高いほど質が良い",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "MINORS"
+   ]
   }
  ],
  "ignore": [
@@ -2129,6 +2139,8 @@
   "WalkBack",
   "CMAJ",
   "FIDELITY",
-  "FORCE"
+  "FORCE",
+  "OK",
+  "Part2"
  ]
 }
