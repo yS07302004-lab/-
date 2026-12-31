@@ -32,6 +32,91 @@
   },
   "papers": [
     {
+      "id": "2027-01-01-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2027-01-01",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "慢性の運動器の痛みに「運動＋心理療法」を組み合わせると、神経系の過敏さは変わるか",
+      "titleEn": "The effectiveness of a combined exercise and psychological treatment programme on measures of nervous system sensitisation in adults with chronic musculoskeletal pain - a systematic review and meta-analysis",
+      "journal": "BMC Musculoskeletal Disorders",
+      "year": "2024",
+      "design": "SR・MA（RCT10件統合）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38355438/",
+      "summary": "SR＆MA、13研究（うちRCT10件を統合）。痛む場所の近くのPPT（圧痛閾値）はやや上がった（SMD 0.44、95%CI 0.08〜0.81）。痛み自体も下がった（SMD −0.89）。一方、離れた場所のPPT（SMD 0.04）、TS（時間的加重）、CPM（条件づけ疼痛調節）ははっきりした差なし。CSI（中枢性感作インベントリー）は改善した（SMD −0.69、2研究）。",
+      "clinical": "運動に痛みの説明や不安へのアプローチを足すと、「痛む部位の過敏さ」と痛みは下がる見込みがある。ただし、全身的な痛みの過敏さが「治った」とまでは言えない。",
+      "limitations": "I²が84〜94%と非常に大きい。施術者は全RCTで盲検化されておらず、項目によっては2研究しかない。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "慢性頚部痛の運動による痛みの抑制を扱ったナラティブレビュー（2023）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38463669/",
+            "point": "運動後にPPTが上がった研究と、逆に下がった（過敏になった）研究が混在していた。系統的な手順がなく、エビデンスは弱い。なお、この結論を真っ向から否定するSRは見つからず（検索した範囲：exercise＋CPM/TS/no change、論文名＋criticism）。"
+          }
+        ],
+        "interpretation": "いまのところ妥当な解釈は「局所は変わりうるが、中枢の指標が変わるかは未確定」。"
+      }
+    },
+    {
+      "id": "2027-01-01-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2027-01-01",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "「中枢性感作」を測る質問票はどれが使えるか（COSMIN準拠のSR）",
+      "titleEn": "Psychometric properties of patient-reported outcome measures in chronic pain conditions with central sensitization: a systematic review and meta-analysis",
+      "journal": "Journal of Patient-Reported Outcomes",
+      "year": "2025",
+      "design": "SR・MA（COSMIN準拠）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40643771/",
+      "summary": "SR＆MA、58研究、8種類のPROMを評価、COSMIN準拠。最も評価が高かったのはCSI（37研究）。内容・構造・再現性などが「十分」とされ、再テストのICCは0.93。PSQ（痛覚感受性質問票）は再現性は良い（ICC 0.86）が、構成概念妥当性は不十分。",
+      "clinical": "CSIは「答えがぶれにくい質問票」として、経過を追う指標に使える。初診時に点数を取って変化を見る用途向き。",
+      "limitations": "対象の研究の質は「疑わしい〜不十分」が多い。英語論文・成人のみ。MIC（最小重要変化量）が決まっておらず、何点変われば意味があるかは不明。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "慢性運動器痛の患者267人の横断研究（Joint Bone Spine 2021）",
+            "url": "https://doi.org/10.1016/j.jbspin.2020.105127",
+            "point": "CSIは冷水刺激で測ったCPMの低下とは相関しなかった。カットオフ40点での感度35%・特異度65%、AUC 0.54で、著者は「CPMの障害を見つけるには役に立たない」と結論。"
+          }
+        ],
+        "interpretation": "両者は矛盾しない。SRは「答えが安定しているか」を、こちらは「神経の過敏さを本当に反映するか」を見ている。CSIは安定して測れるが、測っているのは心理的な要素も含めた『感受性の高い症状の多さ』で、中枢性感作そのものの検査ではない。"
+      }
+    },
+    {
+      "id": "2027-01-01-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2027-01-01",
+      "weekday": "金",
+      "theme": "疼痛科学",
+      "titleJa": "腰痛と変形性関節症にパラセタモール（アセトアミノフェン）は効くのか",
+      "titleEn": "Efficacy and safety of paracetamol for spinal pain and osteoarthritis: systematic review and meta-analysis of randomised placebo controlled trials",
+      "journal": "BMJ",
+      "year": "2015",
+      "design": "SR・MA（プラセボ対照RCT13件）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25828856/",
+      "summary": "SR＆MA、プラセボ対照RCT13件、OA 3,541人、LBP 1,825人。LBPでは、痛みも機能障害もプラセボと差なし（短期の痛み：WMD −0.5点／100点、95%CI −2.9〜1.9、GRADEで高）。股・膝OAでは差はあるが−3.7点ほどで、MCID（この論文では9点）に届かない。肝機能検査の異常はRR 3.8倍。",
+      "clinical": "「とりあえず市販の痛み止め」で済ませがちな腰痛の患者には、薬の効果に期待しすぎないよう伝え、運動や活動を続けることを支える根拠になる。ただし服薬の判断は医師・薬剤師の役割なので、施術者が中止を指示しない。",
+      "limitations": "LBPの試験は3件だけで、主に急性腰痛（PACE試験）の影響が大きい。慢性腰痛と頚部痛の検証は不十分。",
+      "whyChallenge": "最も一般的な鎮痛薬でさえ、「飲んだら楽になった気がする」と「プラセボより効く」は別物だと示しており、施術の効果を考えるときの物差しになる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "Hongらの腰痛総説（Asian Spine J 2021）へのMaherらのレター",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35196782/",
+            "point": "Hongらの総説はパラセタモールを推奨したが、Maherらが「急性腰痛には無効、慢性腰痛の根拠は撤回された1試験のみ」と反論（Hongらの総説そのものは未確認）。ほかに数値で反証するRCTは見つからなかった。"
+          }
+        ],
+        "interpretation": "エビデンスはプラセボ対照RCTのMAが強く、「腰痛には効かない、OAにはごく小さい」が現時点の妥当な解釈。"
+      }
+    },
+    {
       "id": "2026-12-31-1",
       "no": 1,
       "challenge": false,
