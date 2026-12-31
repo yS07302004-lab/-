@@ -2087,6 +2087,66 @@
    "keys": [
     "MINORS"
    ]
+  },
+  {
+   "abbr": "COSMIN",
+   "full": "COnsensus-based Standards for the selection of health Measurement INstruments",
+   "ja": "健康測定尺度を選ぶための国際基準",
+   "note": "質問票などの尺度が、信頼できて測りたいものを測れているかを評価するための国際的なチェックリスト。尺度の質を比べるSRでよく使われる",
+   "section": "研究デザイン・エビデンス",
+   "keys": [
+    "COSMIN"
+   ]
+  },
+  {
+   "abbr": "WMD",
+   "full": "Weighted Mean Difference",
+   "ja": "重み付き平均差",
+   "note": "同じ単位で測った複数研究の平均の差を、研究の規模で重みを付けてまとめた値。0なら差なし",
+   "section": "統計・結果の数値",
+   "keys": [
+    "WMD"
+   ]
+  },
+  {
+   "abbr": "MIC",
+   "full": "Minimal Important Change",
+   "ja": "最小重要変化量",
+   "note": "同じ患者の点数がどれだけ変われば、本人が「変わった」と実感できるかの最小の差。MCIDとほぼ同じ考え方",
+   "section": "統計・結果の数値",
+   "keys": [
+    "MIC"
+   ]
+  },
+  {
+   "abbr": "CSI",
+   "full": "Central Sensitization Inventory",
+   "ja": "中枢性感作インベントリー",
+   "note": "中枢の過敏さに関係する症状（疲れやすさ・睡眠・音や光への敏感さなど）の多さを本人が答える質問票。100点満点で40点以上が目安とされるが、神経の過敏さそのものの検査ではない",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "CSI"
+   ]
+  },
+  {
+   "abbr": "PSQ",
+   "full": "Pain Sensitivity Questionnaire",
+   "ja": "痛覚感受性質問票",
+   "note": "日常の場面（指をはさむ・熱いものに触れるなど）でどれくらい痛いと思うかを答えてもらい、痛みの感じやすさを測る質問票",
+   "section": "アウトカム・評価尺度",
+   "keys": [
+    "PSQ"
+   ]
+  },
+  {
+   "abbr": "TS",
+   "full": "Temporal Summation",
+   "ja": "時間的加重",
+   "note": "同じ強さの痛み刺激を繰り返すと、だんだん強く痛く感じる度合い。大きいほど痛みを強める神経の働きが強いと考えられる",
+   "section": "検査・生理指標",
+   "keys": [
+    "TS"
+   ]
   }
  ],
  "ignore": [
@@ -2141,6 +2201,7 @@
   "FIDELITY",
   "FORCE",
   "OK",
-  "Part2"
+  "Part2",
+  "PACE"
  ]
 }
