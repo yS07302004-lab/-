@@ -32,6 +32,96 @@
   },
   "papers": [
     {
+      "id": "2027-01-02-1",
+      "no": 1,
+      "challenge": false,
+      "date": "2027-01-02",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "低負荷の血流制限トレーニングと高負荷トレーニングの比較：筋力・パワー・スピードへの効果",
+      "titleEn": "Effect of blood-flow restricted vs heavy-load resistance training on strength, power, and speed for healthy volunteers: a systematic review and meta-analysis",
+      "journal": "PeerJ",
+      "year": "2025",
+      "design": "SR・MA（41研究）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40124607/",
+      "summary": "SR＆MA、41研究、n=853、GRADEは「中」。LL-BFR（低負荷の血流制限トレーニング）は、HLR（高負荷レジスタンストレーニング）より最大筋力の伸びが少しだけ小さい（ES −0.19、95%CI −0.31〜−0.06）。パワー・ジャンプ・スプリントでは差ははっきりしなかった。年齢・性別・カフの圧などで結果は変わらなかった。",
+      "clinical": "ケガの後で重い負荷をかけられない時期に、代わりの方法として使える。ただし最大筋力を狙うなら、最後は高負荷に戻す前提で組む。",
+      "limitations": "対象は健康な成人のみ。パワーとスピードの研究は6〜10件と少ない。カフの圧の決め方が研究ごとにばらばら。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "血流制限と筋ダメージの指標を調べたSR（21研究、n=352）",
+            "url": "https://doi.org/10.1371/journal.pone.0253521",
+            "point": "24時間後のCKに明らかな上昇はなかった。一方で、1研究で横紋筋融解症を疑うほどCKが高くなった人が2人いた。限界まで追い込むやり方は筋力の低下が長引くとして、患者には避けるよう勧めている。"
+          }
+        ],
+        "interpretation": "効果の面で結果が逆になっているわけではなく、論点は「安全性がまだ確立していない」こと。臨床では、限界まで追い込まない・圧を管理する、の2点を守って使うのが妥当。"
+      }
+    },
+    {
+      "id": "2027-01-02-2",
+      "no": 2,
+      "challenge": false,
+      "date": "2027-01-02",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "総量をそろえた筋トレで、ピリオダイゼーションは筋力と筋肥大に効くか",
+      "titleEn": "Effects of Periodization on Strength and Muscle Hypertrophy in Volume-Equated Resistance Training Programs: A Systematic Review and Meta-analysis",
+      "journal": "Sports Medicine",
+      "year": "2022",
+      "design": "SR・MA（35研究）",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35044672/",
+      "summary": "SR＆MA、35研究。トレーニングの総量をそろえて比べると、ピリオダイゼーションをした方が1RMは少し伸びた（ES 0.31、95%CI 0.04〜0.57）。筋肥大には差がなかった（ES 0.13、95%CI −0.10〜0.36）。DUP（日替わりで負荷を変える）はLP（週単位で少しずつ重くする）より筋力が伸びたが、差が出たのはトレーニング経験者だけだった。",
+      "clinical": "小学生や初心者なら、細かい周期を組むより「総量と少しずつ負荷を上げること」を優先すればよい。筋力を伸ばしたい経験者には、日替わりで刺激を変えることを試す価値がある。",
+      "limitations": "差は小さく、95%CIの下限は0に近い。研究の期間が短いものが多い。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "LPとDUPを比べたMA（JSCR 2015、17研究、n=510）",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25268290/",
+            "point": "上半身・下半身とも筋力に差はなかった。"
+          },
+          {
+            "title": "筋肥大を比べたMA（PeerJ 2017、13研究）",
+            "url": "https://doi.org/10.7717/peerj.3695",
+            "point": "差はなく、SMDは−0.02。"
+          }
+        ],
+        "interpretation": "研究数と新しさでは2022年のMAが上だが、筋力の差は小さいうえに結果が一貫していない。「筋肥大にはほぼ関係ない。筋力には小さな上乗せがあるかもしれない」と読むのが妥当。"
+      }
+    },
+    {
+      "id": "2027-01-02-3",
+      "no": 3,
+      "challenge": true,
+      "date": "2027-01-02",
+      "weekday": "土",
+      "theme": "トレーニング・運動生理",
+      "titleJa": "筋肉が伸びた位置での筋トレは、筋肉の長さ方向の成長を大きくするか",
+      "titleEn": "Does longer-muscle length resistance training cause greater longitudinal growth in humans? A systematic review",
+      "journal": "Sports Medicine and Health Science",
+      "year": "2025",
+      "design": "SR（8研究、統合なし）",
+      "url": "https://doi.org/10.1016/j.smhs.2025.03.001",
+      "summary": "SR（統計的な合算はなし）、8研究、n=120。研究の質は「不良」と「普通」が半分ずつで、「良」はなし。LML（筋肉が伸びた位置でのトレーニング）の方が、SML（筋肉が短い位置でのトレーニング）より筋の太さや筋束長が大きくなる傾向はあった。ただし差は小さく、研究によってばらつく。著者自身も「かなりまちまち」と結論している。",
+      "clinical": "「伸ばしたところで効かせる」は試す価値がある選択肢の一つ。ただ、これが正解と決めつけず、可動域を広く使うことを基本にしておけば十分。",
+      "limitations": "ほとんどが外側広筋の研究で、対象も未経験者が中心。筋束長の測り方も推定に頼っている。",
+      "whyChallenge": "SNSで広まっている「ストレッチポジション最強説」が、実際にはどのくらいの根拠の上に立っているのかを確かめる練習になる。",
+      "opposing": {
+        "status": "あり",
+        "items": [
+          {
+            "title": "トレーニング経験者25人で左右の腕の方法を分けたRCT",
+            "url": "https://doi.org/10.7717/peerj.18904",
+            "point": "LPs（伸びた位置だけを使う部分的な反復）とフルROMで、筋の厚さも筋力の伸びも同じくらいだった。"
+          }
+        ],
+        "interpretation": "どちらも小規模で、エビデンスの強さに大きな差はない。「伸びた位置を含めることは大事そう。ただ、伸びた位置“だけ”が優れているとは言えない」と解釈するのが妥当。"
+      }
+    },
+    {
       "id": "2027-01-01-1",
       "no": 1,
       "challenge": false,
