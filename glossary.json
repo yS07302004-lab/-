@@ -2147,6 +2147,76 @@
    "keys": [
     "TS"
    ]
+  },
+  {
+   "abbr": "LL-BFR",
+   "full": "Low-Load Blood Flow Restriction training",
+   "ja": "低負荷の血流制限トレーニング",
+   "note": "腕や脚の付け根を専用ベルトで締めて血流を制限し、最大の20〜40%ほどの軽い重さで行う筋トレ。重い負荷をかけられない時期の代わりに使われる",
+   "section": "治療・介入",
+   "keys": [
+    "LL-BFR"
+   ]
+  },
+  {
+   "abbr": "HLR",
+   "full": "High-Load Resistance training",
+   "ja": "高負荷レジスタンストレーニング",
+   "note": "最大の70%前後以上の重い負荷で行う、従来型の筋トレ。血流制限トレーニングと比べるときの基準になる",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "HLR"
+   ]
+  },
+  {
+   "abbr": "LP",
+   "full": "Linear Periodization",
+   "ja": "線形ピリオダイゼーション",
+   "note": "数週間ごとに回数を減らし重さを増やしていく、段階的に負荷を上げる計画の立て方",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "LP"
+   ]
+  },
+  {
+   "abbr": "DUP",
+   "full": "Daily Undulating Periodization",
+   "ja": "日替わり波状ピリオダイゼーション",
+   "note": "同じ週の中で、日ごとに重さと回数を変える計画の立て方（例：月は重く少なく、水は軽く多く）",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "DUP"
+   ]
+  },
+  {
+   "abbr": "LML",
+   "full": "Longer-Muscle Length training",
+   "ja": "筋肉が伸びた位置でのトレーニング",
+   "note": "筋肉が長く伸びた関節の角度の範囲で負荷をかける筋トレ。SMLと比べて筋肥大が大きいかが研究されている",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "LML"
+   ]
+  },
+  {
+   "abbr": "SML",
+   "full": "Shorter-Muscle Length training",
+   "ja": "筋肉が縮んだ位置でのトレーニング",
+   "note": "筋肉が短く縮んだ関節の角度の範囲で負荷をかける筋トレ。LMLと比べるときの対照になる",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "SML"
+   ]
+  },
+  {
+   "abbr": "LPs",
+   "full": "Lengthened Partials",
+   "ja": "伸びた位置での部分反復",
+   "note": "動作の全範囲ではなく、筋肉が伸びた側の半分ほどだけを繰り返すやり方。フルROMと比べて差がなかったRCTもある",
+   "section": "運動・スポーツ科学",
+   "keys": [
+    "LPs"
+   ]
   }
  ],
  "ignore": [
